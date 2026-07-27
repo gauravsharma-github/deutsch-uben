@@ -1111,6 +1111,17 @@ const BUCHSTABIEREN = [
  {wort:"Fuß", en:"foot"}
 ];
 /* how each character is said aloud when spelling */
+/* Wie die Buchstabennamen KLINGEN — deutsche Schreibung, damit die
+   Sprachausgabe sie richtig liest. Ein nacktes „A" lässt viele deutsche
+   Stimmen „Großbuchstabe A" ansagen; „Ah" nicht. */
+const SPRECH = {
+ "A":"Ah","B":"Beh","C":"Zeh","D":"Deh","E":"Eh","F":"Eff","G":"Geh","H":"Hah","I":"Ih",
+ "J":"Jott","K":"Kah","L":"Ell","M":"Emm","N":"Enn","O":"Oh","P":"Peh","Q":"Kuh","R":"Err",
+ "S":"Ess","T":"Teh","U":"Uh","V":"Vau","W":"Weh","X":"Iks","Y":"Üpsilon","Z":"Zett",
+ "Ä":"Äh","Ö":"Öh","Ü":"Üh","ß":"Eszett"
+};
+
+/* Wie die Buchstabennamen für Englischsprachige AUSSEHEN — nur Anzeige. */
 const BUCHSTABEN_NAMEN = {
  "A":"Ah","B":"Bay","C":"Tsay","D":"Day","E":"Ay","F":"Eff","G":"Gay","H":"Hah","I":"Ee",
  "J":"Yot","K":"Kah","L":"Ell","M":"Emm","N":"Enn","O":"Oh","P":"Pay","Q":"Koo","R":"Err",
@@ -1198,7 +1209,10 @@ $("#tabs").addEventListener("click", e=>{
 /* ============================================================
    ALPHABET-TAFEL
    ============================================================ */
-function alphaSagText(L){ return (L.b.length>1 || L.b==="ß") ? L.woerter[0].de : L.b; }
+function alphaSagText(L){
+  if(L.b.length > 1) return L.woerter[0].de;   // ch und sch: Beispielwort
+  return SPRECH[L.b] || L.b;
+}
 (function alphaBauen(){
   $("#alphaGitter").innerHTML = ALPHABET.map((L,i)=>
     '<button class="alpha-kachel" data-alpha="'+i+'">'+
@@ -1225,7 +1239,7 @@ $("#alphaGitter").addEventListener("click", e=>{
   sprich(alphaSagText(ALPHABET[i]), null, 0.7);
 });
 $("#alphaAlle").addEventListener("click", ()=>{
-  sprich(ALPHABET.filter(L=>L.b.length===1).map(L=>L.b).join(", "), null, 0.75);
+  sprich(ALPHABET.filter(L=>L.b.length===1).map(L=>SPRECH[L.b]||L.b).join(", "), null, 0.8);
 });
 alphaZeigen(0);
 
@@ -1431,7 +1445,7 @@ matchStart();
    ============================================================ */
 function zeichen(w){ return w.split("").map(c=> c==="ß" ? "ß" : c.toUpperCase()); }
 function namenReihe(w){ return zeichen(w).map(c=>BUCHSTABEN_NAMEN[c]||c).join("  ·  "); }
-function lautReihe(w){ return zeichen(w).join(" "); }
+function lautReihe(w){ return zeichen(w).map(c=>SPRECH[c]||c).join(", "); }
 function falte(s, hart){
   s = String(s).toLowerCase();
   s = hart ? s.replace(/ä/g,"a").replace(/ö/g,"o").replace(/ü/g,"u").replace(/ß/g,"ss")

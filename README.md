@@ -312,7 +312,7 @@ Each chapter page has the same seven tabs:
 
 **Keyboard shortcuts** (Karten tab): <kbd>Space</kbd> flip · <kbd>1</kbd> again · <kbd>2</kbd> got it. <kbd>Enter</kbd> submits in the Tippen tab.
 
-**Audio** — the 🔊 buttons use the browser's built-in speech synthesis with a German voice. Chrome and Edge have the best German voices; Safari and Firefox work but sound flatter. If no German voice is installed the buttons do nothing, which harms nothing else.
+**Audio** — the 🔊 buttons use the browser's built-in speech synthesis with a German voice. Two separate maps drive the alphabet chapter: `BUCHSTABEN_NAMEN` is what you *see* on a tile, transcribed for an English speaker (`bay`, `tsay`, `fow`), while `SPRECH` is what gets *spoken*, written in German orthography (`Beh`, `Zeh`, `Vau`). They must stay separate — a German voice reads "Bay" as /bai/, and handing it a bare capital letter makes many voices announce "Großbuchstabe A" before the sound. Never pass a single character to `sprich()`. Chrome and Edge have the best German voices; Safari and Firefox work but sound flatter. If no German voice is installed the buttons do nothing, which harms nothing else.
 
 ---
 
