@@ -1,0 +1,1604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0E1116">
+<title>Sich vorstellen · Deutsch A1 · Lektion 02</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --beton:#0E1116;
+  --karte:#171B22;
+  --karte-2:#1E232C;
+  --karte-3:#252B35;
+  --tinte:#E9E7E0;
+  --tinte-2:#A4AAB7;
+  --tinte-3:#767D8B;
+  --linie:rgba(190,208,235,.14);
+  --linie-2:rgba(190,208,235,.075);
+  --gelb:#FFC94A;
+  --gelb-weich:rgba(255,201,74,.13);
+  --gelb-tief:#FFD87A;
+  --gelb-rand:rgba(255,201,74,.34);
+  --rot:#FF6E60;
+  --rot-weich:rgba(255,110,96,.13);
+  --gruen:#4FD08C;
+  --gruen-weich:rgba(79,208,140,.12);
+  --stahl:#7FB4EA;
+  --stahl-weich:rgba(127,180,234,.10);
+  --r:10px;
+  --r-gross:18px;
+  --schatten:0 14px 38px rgba(0,0,0,.44);
+  --schatten-klein:0 6px 18px rgba(0,0,0,.34);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth; -webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:'IBM Plex Sans',system-ui,-apple-system,sans-serif;
+  color:var(--tinte);
+  background-color:var(--beton);
+  background-image:
+    radial-gradient(820px 460px at 6% -6%, rgba(255,201,74,.10), transparent 60%),
+    radial-gradient(900px 520px at 102% 1%, rgba(127,180,234,.09), transparent 55%),
+    linear-gradient(rgba(190,208,235,.030) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(190,208,235,.030) 1px, transparent 1px);
+  background-size:100% 100%, 100% 100%, 24px 24px, 24px 24px;
+  background-repeat:no-repeat, no-repeat, repeat, repeat;
+  min-height:100vh;
+  -webkit-font-smoothing:antialiased;
+  line-height:1.5;
+}
+h1,h2,h3,.display{font-family:'Archivo Black',Impact,sans-serif; font-weight:400; letter-spacing:-.02em; line-height:1.04; margin:0}
+.mono{font-family:'IBM Plex Mono',ui-monospace,monospace}
+button{font-family:inherit; color:inherit; cursor:pointer; border:0; background:none}
+input{font-family:inherit; color:inherit}
+:focus-visible{outline:2px solid var(--gelb); outline-offset:3px; border-radius:6px}
+.wrap{max-width:940px; margin:0 auto; padding:0 18px}
+
+/* ============ eyebrow / label ============ */
+.eyebrow{
+  font-family:'IBM Plex Mono',monospace; font-size:11px; font-weight:500;
+  letter-spacing:.16em; text-transform:uppercase; color:var(--tinte-3);
+}
+.marker{
+  background:linear-gradient(180deg, transparent 44%, var(--gelb) 44%, var(--gelb) 94%, transparent 94%);
+  color:var(--beton); padding:0 3px; font-weight:600;
+}
+
+/* ============ header ============ */
+header.site{padding:36px 0 0}
+.kopf{display:flex; gap:20px; align-items:flex-start; justify-content:space-between; flex-wrap:wrap}
+.titelblock{flex:1 1 340px; min-width:280px; display:flex; flex-direction:column; align-items:flex-start}
+.zurueck{
+  display:inline-flex; align-items:center; gap:8px; margin-bottom:16px; padding:7px 15px;
+  font-size:12.5px; font-weight:500; background:var(--karte-2); border:1px solid var(--linie);
+  border-radius:100px; color:var(--tinte-2); text-decoration:none; transition:all .16s;
+}
+.zurueck:hover{background:var(--karte-3); color:var(--tinte)}
+.lektionsnr{
+  display:inline-flex; align-items:center; gap:10px; margin-bottom:14px;
+  background:var(--gelb-weich); border:1px solid var(--gelb-rand);
+  padding:5px 12px; border-radius:100px;
+}
+.lektionsnr b{font-family:'IBM Plex Mono',monospace; font-size:11px; font-weight:600; letter-spacing:.14em; color:var(--gelb)}
+.lektionsnr .eyebrow{color:var(--tinte-2)}
+h1{font-size:clamp(34px,7.4vw,60px)}
+h1 .zeile2{display:block; color:var(--stahl); opacity:.92}
+.untertitel{margin:14px 0 0; color:var(--tinte-2); font-size:15px; max-width:52ch}
+.untertitel em{color:var(--tinte); font-style:italic}
+.xpbox{
+  flex:0 0 auto; background:var(--karte); border:1px solid var(--linie);
+  border-radius:var(--r-gross); padding:13px 18px; box-shadow:var(--schatten-klein);
+  text-align:right; min-width:112px;
+}
+.xpbox .zahl{font-family:'Archivo Black',sans-serif; font-size:28px; line-height:1; display:block; color:var(--gelb)}
+.xpbox .eyebrow{display:block; margin-top:4px}
+
+/* ============ tabs ============ */
+.tableiste{position:sticky; top:0; z-index:40; margin:28px 0 0; background:rgba(14,17,22,.90); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px)}
+.tabs{display:flex; gap:3px; overflow-x:auto; border-bottom:1px solid var(--linie); padding-top:8px; scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{
+  flex:0 0 auto; padding:11px 15px 12px; font-size:13.5px; font-weight:500; color:var(--tinte-2);
+  border-radius:var(--r) var(--r) 0 0; position:relative;
+  white-space:nowrap; transition:background .16s, color .16s;
+}
+.tabs button::after{
+  content:""; position:absolute; left:12px; right:12px; bottom:0; height:2px;
+  background:var(--gelb); border-radius:2px; transform:scaleX(0); transition:transform .2s ease;
+}
+.tabs button:hover{background:var(--karte); color:var(--tinte)}
+.tabs button.on{background:var(--karte); color:var(--tinte)}
+.tabs button.on::after{transform:scaleX(1)}
+.tabs button .ic{margin-right:7px; opacity:.9}
+.panel{display:none; padding:32px 0 90px; animation:auf .3s ease}
+.panel.on{display:block}
+@keyframes auf{from{opacity:0; transform:translateY(8px)} to{opacity:1; transform:none}}
+
+/* ============ generic bits ============ */
+.abschnitt-kopf{display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; margin:0 0 18px}
+.abschnitt-kopf h2{font-size:clamp(20px,3.4vw,26px)}
+.hinweis{font-size:13.5px; color:var(--tinte-2)}
+.hinweis .mono{color:var(--gelb-tief)}
+.karte{background:var(--karte); border:1px solid var(--linie); border-radius:var(--r-gross); box-shadow:var(--schatten)}
+.knopf{
+  display:inline-flex; align-items:center; gap:8px; padding:10px 17px; font-size:13.5px; font-weight:600;
+  background:var(--karte-2); border:1px solid var(--linie); border-radius:100px;
+  transition:transform .12s, background .16s, border-color .16s;
+}
+.knopf:hover{background:var(--karte-3); border-color:var(--linie); transform:translateY(-1px)}
+.knopf:active{transform:translateY(0)}
+.knopf.voll{background:var(--gelb); border-color:var(--gelb); color:var(--beton)}
+.knopf.voll:hover{background:var(--gelb-tief); border-color:var(--gelb-tief)}
+.knopf.klein{padding:7px 13px; font-size:12.5px}
+.hoeren{
+  flex:0 0 auto; width:30px; height:30px; border-radius:50%; border:1px solid var(--linie);
+  background:var(--karte-2); display:inline-flex; align-items:center; justify-content:center;
+  font-size:13px; line-height:1; transition:background .16s, border-color .16s, transform .14s;
+}
+.hoeren:hover{background:var(--gelb); border-color:var(--gelb); transform:scale(1.1)}
+.hoeren.klingt{background:var(--gelb); border-color:var(--gelb)}
+.chips{display:flex; gap:8px; flex-wrap:wrap}
+.chip{
+  padding:7px 14px; font-size:12.5px; font-weight:500; border:1px solid var(--linie);
+  background:var(--karte); border-radius:100px; color:var(--tinte-2); transition:all .16s;
+}
+.chip:hover{background:var(--karte-2); color:var(--tinte)}
+.chip.on{background:var(--gelb); border-color:var(--gelb); color:var(--beton); font-weight:600}
+
+/* ============ LERNEN ============ */
+.intro-notiz{
+  padding:20px 22px; margin:0 0 28px; border:1px solid var(--linie); border-left:3px solid var(--gelb);
+  background:var(--karte); border-radius:var(--r-gross); box-shadow:var(--schatten-klein);
+}
+.intro-notiz p{margin:9px 0 0; font-size:14.5px; color:var(--tinte-2)}
+.intro-notiz p:first-of-type{margin-top:7px}
+.intro-notiz b{color:var(--tinte)}
+.frageliste{display:flex; flex-direction:column; gap:16px}
+.fragekarte{overflow:hidden; scroll-margin-top:70px; transition:border-color .18s}
+.fragekarte:hover{border-color:rgba(190,208,235,.22)}
+.fk-kopf{display:flex; align-items:stretch; border-bottom:1px solid var(--linie-2); background:var(--karte-2)}
+.fk-nr{
+  flex:0 0 56px; display:flex; align-items:center; justify-content:center;
+  font-family:'Archivo Black',sans-serif; font-size:17px;
+  background:var(--gelb); color:var(--beton);
+}
+.fk-frage{flex:1 1 auto; padding:14px 16px; display:flex; align-items:center; gap:11px; flex-wrap:wrap}
+.fk-frage .de{font-family:'Archivo Black',sans-serif; font-size:clamp(17px,3vw,21px)}
+.fk-frage .en{font-size:13px; color:var(--tinte-2); width:100%; margin-top:-2px}
+.fk-koerper{padding:15px 16px 17px}
+.antwort{display:flex; align-items:flex-start; gap:11px; padding:9px 0; border-bottom:1px solid var(--linie-2)}
+.antwort:last-of-type{border-bottom:0}
+.antwort .txt{flex:1 1 auto}
+.antwort .a-de{font-size:15px; font-weight:500}
+.antwort .a-en{font-size:12.5px; color:var(--tinte-3); margin-top:2px}
+.regel{
+  margin:15px 0 0; padding:14px 16px; background:var(--stahl-weich); border-radius:var(--r);
+  border:1px solid rgba(127,180,234,.18); font-size:13.5px; color:var(--tinte-2); line-height:1.6;
+}
+.regel b{color:var(--tinte)}
+.regel .kopfzeile{display:block; font-family:'IBM Plex Mono',monospace; font-size:10.5px; font-weight:600; letter-spacing:.15em; text-transform:uppercase; color:var(--stahl); margin-bottom:6px}
+.regel code{font-family:'IBM Plex Mono',monospace; background:rgba(255,255,255,.06); color:var(--tinte); padding:2px 6px; border-radius:5px; font-size:12.5px; border:1px solid var(--linie-2)}
+.regel code b{color:var(--gelb-tief)}
+
+/* ============ KARTEN ============ */
+.steuerung{display:flex; gap:9px; flex-wrap:wrap; align-items:center; margin-bottom:16px}
+.fortschritt{height:4px; background:var(--karte-2); border-radius:100px; overflow:hidden; margin:2px 0 18px}
+.fortschritt i{display:block; height:100%; background:var(--gelb); width:0; transition:width .35s}
+.fc-buehne{perspective:1400px; margin:0 auto 18px; max-width:620px}
+.fc-karte{
+  position:relative; width:100%; min-height:248px; cursor:pointer;
+  transform-style:preserve-3d; transition:transform .55s cubic-bezier(.4,.1,.2,1);
+}
+.fc-karte.um{transform:rotateY(180deg)}
+.fc-seite{
+  position:absolute; inset:0; backface-visibility:hidden; -webkit-backface-visibility:hidden;
+  display:flex; flex-direction:column; align-items:center; justify-content:center; gap:12px;
+  padding:28px 26px; text-align:center;
+  background:var(--karte); border:1px solid var(--linie); border-radius:var(--r-gross);
+  box-shadow:var(--schatten);
+}
+.fc-rueck{transform:rotateY(180deg); background:#1D1E18; border-color:var(--gelb-rand)}
+.fc-seite .kat{position:absolute; top:14px; left:16px}
+.fc-seite .tipp{position:absolute; bottom:13px; right:16px; font-size:10.5px; color:var(--tinte-3)}
+.fc-text{font-family:'Archivo Black',sans-serif; font-size:clamp(20px,4.3vw,29px); line-height:1.16}
+.fc-rueck .fc-text{color:var(--gelb-tief)}
+.fc-neben{font-size:13.5px; color:var(--tinte-2); max-width:44ch}
+.fc-note{
+  font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--gelb-tief);
+  background:var(--gelb-weich); border:1px solid var(--gelb-rand); padding:5px 10px; border-radius:6px;
+}
+.bewerten{display:flex; gap:10px; justify-content:center; flex-wrap:wrap}
+.leer{text-align:center; padding:44px 20px; color:var(--tinte-2)}
+
+/* ============ QUIZ ============ */
+.q-karte{padding:24px 22px; max-width:660px; margin:0 auto}
+.q-satz{font-size:clamp(17px,3.2vw,22px); font-weight:600; line-height:1.5; margin:8px 0 5px}
+.q-satz .luecke{
+  display:inline-block; min-width:76px; border-bottom:2px solid var(--gelb);
+  text-align:center; font-family:'IBM Plex Mono',monospace; color:var(--gelb-tief);
+}
+.q-en{font-size:13px; color:var(--tinte-3); margin-bottom:18px}
+.opts{display:grid; gap:9px}
+.opt{
+  text-align:left; padding:13px 15px; font-size:14.5px; font-weight:500;
+  background:var(--karte-2); border:1px solid var(--linie); border-radius:var(--r);
+  display:flex; align-items:center; gap:12px; transition:all .14s;
+}
+.opt:hover:not(.aus){border-color:var(--gelb-rand); background:var(--karte-3)}
+.opt .buchst{
+  flex:0 0 25px; height:25px; border-radius:6px; background:var(--karte-3); border:1px solid var(--linie);
+  display:flex; align-items:center; justify-content:center;
+  font-family:'IBM Plex Mono',monospace; font-size:12px; font-weight:600; color:var(--tinte-2);
+}
+.opt.richtig{background:var(--gruen-weich); border-color:rgba(79,208,140,.45)}
+.opt.richtig .buchst{background:var(--gruen); color:var(--beton); border-color:var(--gruen)}
+.opt.falsch{background:var(--rot-weich); border-color:rgba(255,110,96,.45)}
+.opt.falsch .buchst{background:var(--rot); color:var(--beton); border-color:var(--rot)}
+.opt.aus{cursor:default}
+.rueckmeldung{display:none; margin-top:16px; padding:14px 16px; border-radius:var(--r); font-size:14px; border:1px solid; color:var(--tinte-2); line-height:1.6}
+.rueckmeldung.zeig{display:block}
+.rueckmeldung.gut{background:var(--gruen-weich); border-color:rgba(79,208,140,.32)}
+.rueckmeldung.schlecht{background:var(--rot-weich); border-color:rgba(255,110,96,.32)}
+.rueckmeldung b{color:var(--tinte)}
+.rueckmeldung > b:first-child{display:block; margin-bottom:5px}
+.rueckmeldung code{font-family:'IBM Plex Mono',monospace; background:rgba(255,255,255,.06); color:var(--tinte); padding:2px 6px; border-radius:5px; font-size:12.5px}
+.rueckmeldung code{color:var(--gelb-tief)}
+.fuss{display:flex; justify-content:space-between; align-items:center; gap:12px; margin-top:18px; flex-wrap:wrap}
+.punkte{font-family:'IBM Plex Mono',monospace; font-size:12.5px; color:var(--tinte-3)}
+
+/* ============ DRILL ============ */
+.drillbox{max-width:600px; margin:0 auto; text-align:center}
+.drill-frage{
+  padding:34px 24px; margin-bottom:14px; background:var(--karte);
+  border:1px solid var(--linie); border-radius:var(--r-gross); box-shadow:var(--schatten);
+}
+.drill-frage .satz{font-family:'Archivo Black',sans-serif; font-size:clamp(19px,4vw,27px); line-height:1.2}
+.drill-frage .satz em{font-style:normal; color:var(--gelb); border-bottom:3px solid var(--gelb-rand)}
+.drill-frage .hilf{font-size:13px; color:var(--tinte-3); margin-top:11px}
+.grossopts{display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:10px}
+.grossopt{
+  padding:18px 12px; font-family:'Archivo Black',sans-serif; font-size:16px;
+  background:var(--karte-2); border:1px solid var(--linie); border-radius:var(--r);
+  transition:all .14s;
+}
+.grossopt:hover{background:var(--karte-3); border-color:var(--gelb-rand); transform:translateY(-2px)}
+.grossopt.richtig{background:var(--gruen); border-color:var(--gruen); color:var(--beton); transform:none}
+.grossopt.falsch{background:var(--rot); border-color:var(--rot); color:var(--beton); transform:none}
+.streifen{display:flex; justify-content:center; gap:24px; margin-top:18px; font-family:'IBM Plex Mono',monospace; font-size:12.5px; color:var(--tinte-3)}
+.streifen b{color:var(--gelb); font-size:15px}
+
+/* ============ TIPPEN ============ */
+.tippbox{max-width:640px; margin:0 auto; padding:26px 22px}
+.tipp-en{font-size:clamp(18px,3.4vw,24px); font-weight:600; margin-bottom:6px}
+.tipp-hilf{font-size:12.5px; color:var(--tinte-3); margin-bottom:16px}
+.tippfeld{
+  width:100%; padding:15px 16px; font-size:17px; font-weight:500;
+  background:var(--karte-2); border:1px solid var(--linie); border-radius:var(--r);
+  transition:border-color .16s, background .16s;
+}
+.tippfeld::placeholder{color:var(--tinte-3)}
+.tippfeld:focus{outline:none; border-color:var(--gelb); background:var(--karte-3)}
+.tippfeld.gut{border-color:var(--gruen); background:var(--gruen-weich)}
+.tippfeld.schlecht{border-color:var(--rot); background:var(--rot-weich)}
+.umlaute{display:flex; gap:7px; margin-top:10px; flex-wrap:wrap}
+.umlaute button{
+  width:38px; height:36px; border:1px solid var(--linie); border-radius:var(--r);
+  background:var(--karte-2); font-size:15px; font-weight:600; transition:all .14s;
+}
+.umlaute button:hover{background:var(--gelb); border-color:var(--gelb); color:var(--beton)}
+
+/* ============ ZUORDNEN ============ */
+.matchgitter{display:grid; grid-template-columns:1fr 1fr; gap:12px; max-width:680px; margin:0 auto}
+.spalte{display:flex; flex-direction:column; gap:10px}
+.spalte h3{font-family:'IBM Plex Mono',monospace; font-size:11px; font-weight:500; letter-spacing:.15em; text-transform:uppercase; color:var(--tinte-3); text-align:center; margin-bottom:2px}
+.kachel{
+  padding:14px 13px; font-size:14px; font-weight:500; text-align:left; line-height:1.35;
+  background:var(--karte); border:1px solid var(--linie); border-radius:var(--r);
+  transition:all .14s; min-height:54px;
+}
+.kachel:hover:not(.weg){background:var(--karte-2); border-color:var(--gelb-rand)}
+.kachel.gewaehlt{background:var(--gelb); border-color:var(--gelb); color:var(--beton); font-weight:600}
+.kachel.weg{opacity:.22; cursor:default; border-style:dashed}
+.kachel.wackel{animation:wackel .34s}
+@keyframes wackel{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+
+/* ============ STECKBRIEF ============ */
+.sb-lauf{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:24px; align-items:start}
+.sb-blatt{
+  background:var(--karte); border:1px solid var(--linie); border-radius:var(--r-gross);
+  box-shadow:var(--schatten); overflow:hidden;
+}
+.sb-kopf{background:var(--karte-2); border-bottom:1px solid var(--linie); padding:15px 20px; display:flex; align-items:center; justify-content:space-between; gap:10px}
+.sb-kopf .display{font-size:19px; color:var(--gelb); letter-spacing:.04em}
+.sb-felder{padding:18px 20px 22px}
+.feld{display:flex; align-items:baseline; gap:12px; padding:8px 0; border-bottom:1px solid var(--linie-2)}
+.feld:last-child{border-bottom:0}
+.feld label{
+  flex:0 0 108px; font-family:'IBM Plex Mono',monospace; font-size:10.5px; font-weight:500;
+  letter-spacing:.1em; text-transform:uppercase; color:var(--tinte-3);
+}
+.feld input{
+  flex:1 1 auto; min-width:0; border:0; border-bottom:1px solid transparent; background:transparent;
+  font-size:15px; font-weight:500; padding:4px 3px; border-radius:3px 3px 0 0;
+}
+.feld input:hover{border-bottom-color:var(--linie)}
+.feld input:focus{outline:none; border-bottom-color:var(--gelb); background:var(--gelb-weich)}
+.sb-ausgabe{
+  background:var(--karte); border:1px solid var(--linie); border-radius:var(--r-gross);
+  padding:22px; box-shadow:var(--schatten); position:sticky; top:80px;
+}
+.sb-ausgabe .eyebrow{margin-bottom:12px; display:block}
+#sbText{font-size:16px; line-height:1.85; color:var(--tinte-2)}
+#sbText .h{background:var(--gelb-weich); color:var(--gelb-tief); border-bottom:1px solid var(--gelb-rand); padding:1px 3px; border-radius:3px}
+#sbText p{margin:0}
+.sb-aktionen{display:flex; gap:10px; flex-wrap:wrap; margin-top:18px; padding-top:16px; border-top:1px solid var(--linie-2)}
+.sb-tipp{margin-top:16px; font-size:12.5px; color:var(--tinte-3); line-height:1.6}
+
+/* ============ footer ============ */
+footer.site{border-top:1px solid var(--linie); padding:24px 0 48px; margin-top:20px}
+footer.site .zeile{display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; font-size:12.5px; color:var(--tinte-3)}
+footer.site em{color:var(--tinte-2)}
+footer.site .mono{color:var(--gelb-tief)}
+
+@media (max-width:760px){
+  .sb-lauf{grid-template-columns:1fr}
+  .sb-ausgabe{position:static}
+  .matchgitter{gap:9px}
+  .kachel{font-size:13px; padding:12px 11px; min-height:50px}
+  .fk-nr{flex-basis:44px; font-size:15px}
+  .xpbox{min-width:0; padding:10px 14px}
+  .xpbox .zahl{font-size:23px}
+  .feld{flex-wrap:wrap; gap:2px}
+  .feld label{flex-basis:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms !important; transition-duration:.01ms !important}
+}
+
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap kopf">
+    <div class="titelblock">
+      <a class="zurueck" href="index.html">← Alle Lektionen</a>
+    <div class="lektionsnr"><b>LEKTION 02</b><span class="eyebrow">Deutsch A1</span></div>
+      <h1>Sich vorstellen<span class="zeile2">Introducing yourself</span></h1>
+      <p class="untertitel">The 20 questions Germans actually ask when they meet you &mdash; in the order they get asked. Built from the <em>Easy German</em> street interviews, with the real answers people gave.</p>
+    </div>
+    <div class="xpbox">
+      <span class="zahl" id="xpZahl">0</span>
+      <span class="eyebrow">Punkte</span>
+    </div>
+  </div>
+</header>
+
+<div class="tableiste">
+  <div class="wrap">
+    <nav class="tabs" id="tabs" role="tablist">
+      <button class="on" data-tab="lernen" role="tab"><span class="ic">📖</span>Lernen</button>
+      <button data-tab="karten" role="tab"><span class="ic">🃏</span>Karten</button>
+      <button data-tab="quiz" role="tab"><span class="ic">✏️</span>Quiz</button>
+      <button data-tab="drill" role="tab"><span class="ic">⚡</span>Drill</button>
+      <button data-tab="tippen" role="tab"><span class="ic">⌨️</span>Tippen</button>
+      <button data-tab="zuordnen" role="tab"><span class="ic">🔗</span>Zuordnen</button>
+      <button data-tab="steckbrief" role="tab"><span class="ic">🪪</span>Steckbrief</button>
+    </nav>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <!-- ================= LERNEN ================= -->
+  <section class="panel on" id="panel-lernen">
+    <div class="intro-notiz">
+      <span class="eyebrow">So läuft ein Kennenlernen · How a first conversation runs</span>
+      <p>Germans work through this list in roughly this order. Learn the <span class="marker">question</span> and one answer you can actually say, and you can hold a first conversation with anyone.</p>
+      <p>Two shortcuts that carry the whole lesson: a <b>W&#8209;question</b> puts the question word first (<b>Wie</b> heißt du?), and a <b>yes/no question</b> puts the verb first (<b>Hast</b> du Kinder?). After answering, bounce it back with <b>Und du?</b></p>
+      <p>Questions 01&ndash;19 use the casual <b>du</b>. Question 20 shows the formal <b>Sie</b> twin of the same conversation &mdash; which one you need depends on who you're talking to.</p>
+    </div>
+    <div class="frageliste" id="frageListe"></div>
+  </section>
+
+  <!-- ================= KARTEN ================= -->
+  <section class="panel" id="panel-karten">
+    <div class="abschnitt-kopf">
+      <h2>Karten</h2>
+      <span class="hinweis">Click the card to flip &middot; <span class="mono">Space</span> flip &middot; <span class="mono">1</span> again &middot; <span class="mono">2</span> got it</span>
+    </div>
+    <div class="steuerung">
+      <div class="chips" id="fcRichtung">
+        <button class="chip on" data-dir="de-en">DE → EN</button>
+        <button class="chip" data-dir="en-de">EN → DE</button>
+        <button class="chip" data-dir="mix">Gemischt</button>
+      </div>
+    </div>
+    <div class="steuerung">
+      <div class="chips" id="fcKat"></div>
+    </div>
+    <div class="fortschritt"><i id="fcBalken"></i></div>
+    <div class="fc-buehne">
+      <div class="fc-karte" id="fcKarte" tabindex="0" role="button" aria-label="Flip card">
+        <div class="fc-seite fc-vorn">
+          <span class="eyebrow kat" id="fcKat1"></span>
+          <div class="fc-text" id="fcVornText"></div>
+          <span class="tipp mono">click / space</span>
+        </div>
+        <div class="fc-seite fc-rueck">
+          <span class="eyebrow kat" id="fcKat2"></span>
+          <div class="fc-text" id="fcRueckText"></div>
+          <div class="fc-neben" id="fcNeben"></div>
+          <div class="fc-note" id="fcNote" style="display:none"></div>
+        </div>
+      </div>
+    </div>
+    <div class="bewerten">
+      <button class="knopf klein" id="fcHoeren">🔊 Hören</button>
+      <button class="knopf" id="fcNochmal">↺ Nochmal</button>
+      <button class="knopf voll" id="fcKann">✓ Kann ich</button>
+    </div>
+    <p class="hinweis" style="text-align:center; margin-top:14px" id="fcStand"></p>
+  </section>
+
+  <!-- ================= QUIZ ================= -->
+  <section class="panel" id="panel-quiz">
+    <div class="abschnitt-kopf">
+      <h2>Quiz</h2>
+      <span class="hinweis">Fill the gap. Every answer comes with the rule behind it.</span>
+    </div>
+    <div class="karte q-karte">
+      <span class="eyebrow" id="quizZaehler"></span>
+      <div class="q-satz" id="quizSatz"></div>
+      <div class="q-en" id="quizEn"></div>
+      <div class="opts" id="quizOpts"></div>
+      <div class="rueckmeldung" id="quizFeed"></div>
+      <div class="fuss">
+        <span class="punkte" id="quizPunkte"></span>
+        <button class="knopf voll" id="quizWeiter">Weiter →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DRILL ================= -->
+  <section class="panel" id="panel-drill">
+    <div class="abschnitt-kopf">
+      <h2>Drill</h2>
+      <span class="hinweis">Fast rounds. Don't think — react.</span>
+    </div>
+    <div class="steuerung" style="justify-content:center">
+      <div class="chips" id="drillWahl"></div>
+    </div>
+    <div class="drillbox">
+      <div class="drill-frage">
+        <div class="satz" id="drillSatz"></div>
+        <div class="hilf" id="drillHilf"></div>
+      </div>
+      <div class="grossopts" id="drillOpts"></div>
+      <div class="streifen">
+        <span>Serie <b id="drillSerie">0</b></span>
+        <span>Beste <b id="drillBest">0</b></span>
+        <span>Richtig <b id="drillRichtig">0</b>/<b id="drillGesamt" style="font-size:12.5px; color:var(--tinte-2)">0</b></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TIPPEN ================= -->
+  <section class="panel" id="panel-tippen">
+    <div class="abschnitt-kopf">
+      <h2>Tippen</h2>
+      <span class="hinweis">Write it in German. Umlauts are forgiven &mdash; <span class="mono">ue</span> counts as <span class="mono">ü</span>.</span>
+    </div>
+    <div class="karte tippbox">
+      <span class="eyebrow" id="tippZaehler"></span>
+      <div class="tipp-en" id="tippEn"></div>
+      <div class="tipp-hilf" id="tippHilf"></div>
+      <input class="tippfeld" id="tippFeld" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Auf Deutsch tippen…">
+      <div class="umlaute" id="umlaute">
+        <button type="button">ä</button><button type="button">ö</button><button type="button">ü</button>
+        <button type="button">ß</button><button type="button">Ä</button><button type="button">Ö</button><button type="button">Ü</button>
+      </div>
+      <div class="rueckmeldung" id="tippFeed"></div>
+      <div class="fuss">
+        <span class="punkte" id="tippPunkte"></span>
+        <div style="display:flex; gap:9px">
+          <button class="knopf klein" id="tippZeigen">Lösung zeigen</button>
+          <button class="knopf voll" id="tippPruefen">Prüfen</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ZUORDNEN ================= -->
+  <section class="panel" id="panel-zuordnen">
+    <div class="abschnitt-kopf">
+      <h2>Zuordnen</h2>
+      <span class="hinweis">Tap a German line, then its English pair. Five per round.</span>
+    </div>
+    <div class="matchgitter">
+      <div class="spalte"><h3>Deutsch</h3><div class="spalte" id="matchLinks"></div></div>
+      <div class="spalte"><h3>English</h3><div class="spalte" id="matchRechts"></div></div>
+    </div>
+    <div class="streifen">
+      <span>Paare <b id="matchPaare">0</b>/5</span>
+      <span>Fehler <b id="matchFehler">0</b></span>
+    </div>
+    <div style="text-align:center; margin-top:16px">
+      <button class="knopf" id="matchNeu">↺ Neue Runde</button>
+    </div>
+  </section>
+
+  <!-- ================= STECKBRIEF ================= -->
+  <section class="panel" id="panel-steckbrief">
+    <div class="abschnitt-kopf">
+      <h2>Dein Steckbrief</h2>
+      <span class="hinweis">The German school profile sheet. Fill it in, and your own introduction writes itself.</span>
+    </div>
+    <div class="sb-lauf">
+      <div class="sb-blatt">
+        <div class="sb-kopf">
+          <span class="display">STECKBRIEF</span>
+          <span class="eyebrow">Über mich</span>
+        </div>
+        <div class="sb-felder" id="sbFelder"></div>
+      </div>
+      <div class="sb-ausgabe">
+        <span class="eyebrow">So stellst du dich vor</span>
+        <div id="sbText"></div>
+        <div class="sb-aktionen">
+          <button class="knopf voll" id="sbHoeren">🔊 Vorlesen</button>
+          <button class="knopf" id="sbKopieren">⧉ Kopieren</button>
+        </div>
+        <p class="sb-tipp">Say it out loud twice, then cover the text and say it again. That third time is the one that sticks.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap zeile">
+    <span>Lektion 02 · Sich vorstellen · <span class="mono">A1</span></span>
+    <span>Phrases from <em>Easy German</em> 258 and 76 &mdash; spelling tidied up so you drill the correct forms.</span>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   DATEN
+   ============================================================ */
+const FRAGEN = [
+{n:"01", de:"Wie heißt du?", en:"What's your name?", alt:"Wie ist dein Name?",
+ antworten:[
+  {de:"Ich heiße Sorusch.", en:"My name is Sorusch."},
+  {de:"Mein Name ist Manuel.", en:"My name is Manuel."},
+  {de:"Ich bin Leon.", en:"I'm Leon."},
+  {de:"Eckbert Stern.", en:"Eckbert Stern."},
+  {de:"Ich heiße Lydia Löffler.", en:"My name is Lydia Löffler."},
+  {de:"Und wie heißt du?", en:"And what's your name?"}
+ ],
+ regeln:[
+  {kopf:"Drei Wege, dasselbe zu sagen", html:"<code>Ich heiße …</code> is the standard. <code>Mein Name ist …</code> is a shade more formal. <code>Ich bin …</code> is the most casual. The verb <b>heißen</b> goes: ich heiß<b>e</b> · du heiß<b>t</b> · er/sie heiß<b>t</b>."},
+  {kopf:"Oder gar kein Satz", html:"Plenty of people answer with the bare name &mdash; <code>Eckbert Stern.</code> &mdash; and that's completely normal. Worth knowing: <b>der Vorname</b> = first name, <b>der Nachname</b> (also <i>Familienname</i>) = surname. Germans say them in that order, same as English."}
+ ]},
+
+{n:"02", de:"Wie alt bist du?", en:"How old are you?",
+ antworten:[
+  {de:"Ich bin 28 Jahre alt.", en:"I'm 28 years old."},
+  {de:"Ich bin 64.", en:"I'm 64."},
+  {de:"Stolze 37 Jahre alt.", en:"A proud 37 years old."},
+  {de:"Und wie alt bist du?", en:"And how old are you?"}
+ ],
+ regeln:[
+  {kopf:"sein, nicht haben", html:"German uses <b>sein</b> (to be), like English: <code>Ich <b>bin</b> 30.</code> &mdash; never <i>ich habe 30</i> (that's French and Spanish). <code>Jahre alt</code> is optional; leaving it off sounds natural."}
+ ]},
+
+{n:"03", de:"Woher kommst du?", en:"Where are you from?",
+ antworten:[
+  {de:"Ich komme aus Münster.", en:"I'm from Münster."},
+  {de:"Ich komme aus der Schweiz.", en:"I'm from Switzerland."},
+  {de:"Ich komme aus den USA.", en:"I'm from the USA."},
+  {de:"Ich bin halb Mexikaner und halb Deutscher.", en:"I'm half Mexican and half German."},
+  {de:"Ich komme aus Berlin, aber ich bin nicht hier geboren.", en:"I'm from Berlin, but I wasn't born here."},
+  {de:"Ich auch.", en:"Me too."}
+ ],
+ regeln:[
+  {kopf:"kommen aus + Dativ", html:"Most countries take no article: <code>aus Deutschland</code>, <code>aus Indien</code>, <code>aus Polen</code>. A handful do, and then the article shifts to dative: <code>aus <b>der</b> Schweiz</code>, <code>aus <b>der</b> Türkei</code>, <code>aus <b>dem</b> Iran</code>, <code>aus <b>den</b> USA</code>, <code>aus <b>den</b> Niederlanden</code>."},
+  {kopf:"Wenn die Antwort länger ist", html:"Born somewhere else? <code>Ich bin in Thüringen <b>geboren</b>.</code> &mdash; <b>sein</b> + geboren, no extra verb needed. Mixed background? <code><b>halb</b> Mexikaner und <b>halb</b> Deutscher.</code> Nationalities are nouns and take no article: <b>Inder</b>/<b>Inderin</b>, <b>Mexikaner</b>/<b>Mexikanerin</b>. <b>Deutscher</b>/<b>Deutsche</b> is the odd one &mdash; it behaves like an adjective. And the two-word reply you'll use forever: <code>Ich auch.</code> = me too."}
+ ]},
+
+{n:"04", de:"Wo wohnst du?", en:"Where do you live?", alt:"Wo lebst du?",
+ antworten:[
+  {de:"Ich wohne in Berlin.", en:"I live in Berlin."},
+  {de:"Ich lebe in Zürich.", en:"I live in Zurich."},
+  {de:"Momentan lebe ich in Zürich.", en:"At the moment I'm living in Zurich."},
+  {de:"Ich wohne in Berlin-Charlottenburg.", en:"I live in Berlin-Charlottenburg."},
+  {de:"Ich lebe in der Nähe von Berlin, in Brandenburg.", en:"I live near Berlin, in Brandenburg."}
+ ],
+ regeln:[
+  {kopf:"woher ≠ wo", html:"<b>Woher</b> asks where you come <i>from</i>; <b>wo</b> asks where you are <i>now</i>. Germans ask both, because the answers are often different cities. Useful add-on: <code>in der Nähe von …</code> = near …"},
+  {kopf:"wohnen oder leben?", html:"<b>wohnen</b> is the address you sleep at; <b>leben</b> is where your life is. For a city either works and you'll hear both. For a flat, only <b>wohnen</b>: <code>Ich wohne im dritten Stock.</code> Berliners answer with the district: <b>Charlottenburg</b>, <b>Mitte</b>, <b>Kreuzberg</b>. And watch the word order in <code><b>Momentan</b> lebe ich …</code> &mdash; put anything else first and the verb still holds position two, so the subject slides behind it."}
+ ]},
+
+{n:"05", de:"Seit wann wohnst du hier?", en:"How long have you lived here?",
+ antworten:[
+  {de:"Ich wohne seit anderthalb Jahren in Berlin.", en:"I've lived in Berlin for a year and a half."},
+  {de:"Ich wohne seit zehn Jahren in Berlin.", en:"I've lived in Berlin for ten years."},
+  {de:"Ich wohne hier seit 2020.", en:"I've lived here since 2020."},
+  {de:"Ich wohne schon lange in Berlin.", en:"I've lived in Berlin a long time."}
+ ],
+ regeln:[
+  {kopf:"seit + Dativ, Verb im Präsens", html:"Something that started in the past and is <i>still true</i> stays in the present tense in German: <code>Ich <b>wohne</b> seit zwei Jahren hier.</code> English needs a perfect (\"I have lived\"), German doesn't. <b>seit</b> always takes dative: <code>seit ein<b>em</b> Jahr</code>, <code>seit zwei Jahr<b>en</b></code>."}
+ ]},
+
+{n:"06", de:"Bist du in einer Beziehung?", en:"Are you in a relationship?",
+ antworten:[
+  {de:"Ja, ich bin verheiratet.", en:"Yes, I'm married."},
+  {de:"Nein, ich bin Single.", en:"No, I'm single."},
+  {de:"Ja, ich habe einen Freund.", en:"Yes, I have a boyfriend."},
+  {de:"Ich bin verheiratet mit Karina.", en:"I'm married to Karina."}
+ ],
+ regeln:[
+  {kopf:"Freund oder ein Freund?", html:"<code>Ich habe <b>einen</b> Freund</code> = I have a boyfriend. <code>Er ist <b>ein</b> Freund von mir</code> = he's a friend of mine. Same word, and the sentence around it does the work &mdash; Germans hear the difference instantly."}
+ ]},
+
+{n:"07", de:"Bist du verheiratet?", en:"Are you married?",
+ antworten:[
+  {de:"Ich bin verheiratet.", en:"I'm married."},
+  {de:"Nein, ich bin nicht verheiratet.", en:"No, I'm not married."},
+  {de:"Und bist du verheiratet?", en:"And are you married?"}
+ ],
+ regeln:[
+  {kopf:"nicht vor dem Adjektiv", html:"To negate an adjective you use <b>nicht</b>, and it sits right before it: <code>Ich bin <b>nicht</b> verheiratet.</code> Save <b>kein</b> for nouns &mdash; that's the very next question."}
+ ]},
+
+{n:"08", de:"Hast du Kinder?", en:"Do you have children?",
+ antworten:[
+  {de:"Nein, ich habe keine Kinder.", en:"No, I don't have children."},
+  {de:"Ich habe ein Kind.", en:"I have one child."},
+  {de:"Ich habe zwei liebe Töchter.", en:"I have two lovely daughters."}
+ ],
+ regeln:[
+  {kopf:"kein negiert das Nomen", html:"German has a dedicated word for \"not a / no\": <code><b>kein</b> Kind</code>, <code><b>keine</b> Kinder</code>, <code><b>keinen</b> Hund</code>. It takes the same endings as <b>ein</b> &mdash; plus a plural form, which <b>ein</b> doesn't have."}
+ ]},
+
+{n:"09", de:"Hast du Geschwister?", en:"Do you have siblings?",
+ antworten:[
+  {de:"Ich habe eine jüngere Schwester.", en:"I have a younger sister."},
+  {de:"Ich habe keine Geschwister, ich bin Einzelkind.", en:"I have no siblings, I'm an only child."},
+  {de:"Ich habe zwei Stiefgeschwister.", en:"I have two step-siblings."},
+  {de:"Ich habe einen Bruder.", en:"I have a brother."}
+ ],
+ regeln:[
+  {kopf:"Nur Plural", html:"<b>Geschwister</b> exists only in the plural &mdash; there's no singular \"a sibling\". Same story with <b>die Eltern</b> (parents). Handy: <code>Einzelkind</code> = only child."}
+ ]},
+
+{n:"10", de:"Wo wohnt deine Familie?", en:"Where does your family live?",
+ antworten:[
+  {de:"Meine Familie wohnt in Indien.", en:"My family lives in India."},
+  {de:"Meine Eltern wohnen in Münster und meine Schwester wohnt in England.", en:"My parents live in Münster and my sister lives in England."},
+  {de:"Meine Eltern wohnen auf dem Land.", en:"My parents live in the countryside."}
+ ],
+ regeln:[
+  {kopf:"Familie ist Singular", html:"<code>Meine Familie <b>wohnt</b></code> &mdash; one family, singular verb, even though it's several people. But <code>Meine Eltern <b>wohnen</b></code> is plural. Possessives: <code>mein</code> Bruder, <code>meine</code> Schwester, <code>meine</code> Eltern."}
+ ]},
+
+{n:"11", de:"Was hast du studiert oder gelernt?", en:"What did you study or train in?",
+ antworten:[
+  {de:"Ich habe Germanistik studiert.", en:"I studied German language and literature."},
+  {de:"Ich habe Medienproduktion studiert.", en:"I studied media production."},
+  {de:"Ich habe gerade die Schule abgeschlossen.", en:"I've just finished school."},
+  {de:"Ich habe nichts studiert.", en:"I didn't study anything."}
+ ],
+ regeln:[
+  {kopf:"studieren ≠ lernen", html:"<b>studieren</b> is university; <b>lernen</b> here means a vocational apprenticeship (<i>Ausbildung</i>) &mdash; which is why the question offers both. Past tense in speech is the Perfekt: <code>haben</code> + participle: <code>hab<b>e</b> … studier<b>t</b> / gelern<b>t</b></code>. The participle goes to the very end."}
+ ]},
+
+{n:"12", de:"Was machst du beruflich?", en:"What do you do for a living?", alt:"Was ist dein Beruf?",
+ antworten:[
+  {de:"Ich bin Musiker.", en:"I'm a musician."},
+  {de:"Ich arbeite in der IT.", en:"I work in IT."},
+  {de:"Ich schneide Filme.", en:"I edit films."},
+  {de:"Ich bin Student.", en:"I'm a university student."},
+  {de:"Ich gehe noch zur Schule.", en:"I'm still at school."},
+  {de:"Ich studiere.", en:"I'm at university."},
+  {de:"Hauptberuflich bin ich Lehrerin.", en:"My main job is teaching."}
+ ],
+ regeln:[
+  {kopf:"Berufe ohne Artikel", html:"Drop the article with jobs: <code>Ich bin Ingenieur</code>, not <i>ich bin ein Ingenieur</i>. You will occasionally hear people say <i>ein</i> anyway &mdash; it isn't wrong so much as unnecessary, so leave it out. Women's forms add <b>&#8209;in</b>: Lehrer → Lehrer<b>in</b>, Entwickler → Entwickler<b>in</b>."},
+  {kopf:"Student, Schüler oder berufstätig?", html:"<b>der Student</b> is at university; <b>der Schüler</b> is at school &mdash; English blurs both into \"student\", German never does. <code>Ich studiere</code> means you're at university <i>right now</i>; <code>Ich habe studiert</code> means you've finished. For a field rather than a job title: <code>Ich arbeite <b>in der</b> IT</code>, <code>im Marketing</code>, <code>bei einer Bank</code>. And you can simply describe the work: <code>Ich schneide Filme.</code>"}
+ ]},
+
+{n:"13", de:"Was sind deine Hobbys?", en:"What are your hobbies?", alt:"Was ist dein Hobby?",
+ antworten:[
+  {de:"Meine Hobbys sind Zeichnen, Fahrradfahren und Schwimmen.", en:"My hobbies are drawing, cycling and swimming."},
+  {de:"Ich reise gern, ich lese gern und ich trinke gern Kaffee.", en:"I like travelling, reading and drinking coffee."},
+  {de:"Ich gehe gern ins Kino.", en:"I like going to the cinema."},
+  {de:"Ich treffe mich gern mit Freunden.", en:"I like meeting up with friends."},
+  {de:"In der Freizeit gehen wir tanzen.", en:"In our free time we go dancing."},
+  {de:"Ich habe ein riesiges Hobby, und das ist Gitarre spielen.", en:"I have one huge hobby, and that's playing guitar."}
+ ],
+ regeln:[
+  {kopf:"Verben als Nomen", html:"Any German verb becomes a noun by capitalising it: <code>kochen</code> → <code>das <b>K</b>ochen</code>, <code>wandern</code> → <code>das <b>W</b>andern</code>. That's why hobby lists look like this: <code>Kochen, Reisen, Zeichnen, Klettern</code>. Plural of Hobby is <b>Hobbys</b>."},
+  {kopf:"gehen + Infinitiv", html:"For things you go somewhere to do, German stacks two verbs: <code>Ich gehe <b>schwimmen</b></code>, <code>Ich gehe <b>tanzen</b></code>, <code>Ich gehe gern Fahrrad <b>fahren</b></code>. The second verb sits at the end, unchanged. Two more from this answer set: <b>die Freizeit</b> = free time, and <code>sich <b>treffen</b></code> = to meet up, which needs the reflexive: <code>ich treffe <b>mich</b> mit Freunden</code>."}
+ ]},
+
+{n:"14", de:"Machst du Sport?", en:"Do you do sport?",
+ antworten:[
+  {de:"Ja, ich laufe sehr gern.", en:"Yes, I really like running."},
+  {de:"Ich gehe gern klettern und joggen.", en:"I like going climbing and jogging."},
+  {de:"Ich trainiere drei- bis viermal pro Woche im Fitnessstudio.", en:"I train three to four times a week at the gym."},
+  {de:"Ich mache Yoga und Pilates.", en:"I do yoga and pilates."}
+ ],
+ regeln:[
+  {kopf:"gern = to like doing", html:"German has no verb for \"to like doing\". Instead you add <b>gern</b> (or <b>gerne</b>, identical) after the verb: <code>Ich koche <b>gern</b>.</code> = I like cooking. Turn it up with <code>sehr gern</code>, or flip it: <code>Ich koche <b>nicht</b> gern.</code>"}
+ ]},
+
+{n:"15", de:"Was ist dein Lieblingsessen?", en:"What's your favourite food?",
+ antworten:[
+  {de:"Mein Lieblingsessen ist Reis mit Gemüse.", en:"My favourite food is rice with vegetables."},
+  {de:"Mein Lieblingsessen ist vegane Lasagne.", en:"My favourite food is vegan lasagne."},
+  {de:"Mein Lieblingsessen ist die Lasagne von meiner Mutter.", en:"My favourite food is my mother's lasagne."},
+  {de:"Mein Lieblingsessen ist alles mit Kartoffeln.", en:"My favourite food is anything with potatoes."}
+ ],
+ regeln:[
+  {kopf:"Lieblings&#8209; klebt vorn dran", html:"Stick <b>Lieblings&#8209;</b> onto any noun and you get \"favourite …\": <code>Lieblingsfarbe</code>, <code>Lieblingsfilm</code>, <code>Lieblingsmusik</code>, <code>Lieblingsstadt</code>. One word, no space &mdash; German compounds happily."}
+ ]},
+
+{n:"16", de:"Was magst du gar nicht?", en:"What do you not like at all?",
+ antworten:[
+  {de:"Ich mag keinen Lauch.", en:"I don't like leeks."},
+  {de:"Ich mag Sushi leider überhaupt nicht.", en:"Unfortunately I don't like sushi at all."},
+  {de:"Ich mag Rosenkohl nicht so gern.", en:"I'm not so keen on Brussels sprouts."},
+  {de:"Ich esse alles.", en:"I eat everything."}
+ ],
+ regeln:[
+  {kopf:"mögen ist unregelmäßig", html:"ich <b>mag</b> · du <b>magst</b> · er/sie <b>mag</b> · wir <b>mögen</b>. Note the accusative after it: <code>Ich mag <b>keinen</b> Lauch</code> (der Lauch → keinen), <code>Ich mag <b>kein</b> Fleisch</code> (das Fleisch). Intensifiers for dislike: <code>gar nicht</code>, <code>überhaupt nicht</code>."}
+ ]},
+
+{n:"17", de:"Hast du Haustiere?", en:"Do you have pets?",
+ antworten:[
+  {de:"Ja, ich habe einen Hund.", en:"Yes, I have a dog."},
+  {de:"Nein, ich habe leider keine Haustiere.", en:"No, unfortunately I have no pets."},
+  {de:"Nein, aber ich hätte gern einen Papagei.", en:"No, but I'd love to have a parrot."}
+ ],
+ regeln:[
+  {kopf:"ich hätte gern …", html:"<code>Ich <b>hätte</b> gern …</code> is the polite \"I'd like\" &mdash; the same phrase you use to order in a café: <code>Ich hätte gern einen Kaffee.</code> Learn it as a fixed block; the grammar behind it (Konjunktiv II) can wait."}
+ ]},
+
+{n:"18", de:"Welche Musik magst du?", en:"What music do you like?",
+ antworten:[
+  {de:"Ich höre gern Indie-Musik.", en:"I like listening to indie music."},
+  {de:"Ich mag Popmusik und Techno.", en:"I like pop music and techno."},
+  {de:"Ich höre gern deutschen Schlager.", en:"I like listening to German Schlager."},
+  {de:"Ich mache selbst Musik.", en:"I make music myself."}
+ ],
+ regeln:[
+  {kopf:"hören vs. mögen", html:"<code>Ich <b>höre</b> gern …</code> (I like listening to) sounds more natural than <code>Ich mag …</code> for music. And note <b>welche</b>: it changes with the noun &mdash; <code>welch<b>e</b> Musik</code> (die), <code>welch<b>er</b> Film</code> (der), <code>welch<b>es</b> Buch</code> (das)."}
+ ]},
+
+{n:"19", de:"Welche Sprachen sprichst du?", en:"Which languages do you speak?",
+ antworten:[
+  {de:"Ich spreche Deutsch, Englisch und ein bisschen Niederländisch.", en:"I speak German, English and a little Dutch."},
+  {de:"Meine Muttersprache ist Arabisch.", en:"My native language is Arabic."},
+  {de:"Ich spreche Persisch als Muttersprache, Englisch und Deutsch.", en:"Persian is my native language, plus English and German."},
+  {de:"Jetzt lerne ich Französisch.", en:"Right now I'm learning French."}
+ ],
+ regeln:[
+  {kopf:"sprechen wechselt den Stamm", html:"ich spr<b>e</b>che · du spr<b>i</b>chst · er/sie spr<b>i</b>cht · wir spr<b>e</b>chen. The e→i switch happens only in <b>du</b> and <b>er/sie/es</b>. Languages are capitalised nouns: <code>Deutsch</code>, <code>Hindi</code>, <code>Englisch</code>. Softener you'll use constantly: <code>ein bisschen</code>."}
+ ]},
+
+{n:"20", de:"Wie ist Ihr Name?", en:"What is your name?  (formal)", alt:"Und woher kommen Sie?",
+ antworten:[
+  {de:"Mein Name ist Lydia Löffler.", en:"My name is Lydia Löffler."},
+  {de:"Was lehren Sie?", en:"What do you teach?"},
+  {de:"Woher kommen Sie?", en:"Where are you from?"},
+  {de:"Wo wohnen Sie?", en:"Where do you live?"},
+  {de:"Wie alt sind Sie?", en:"How old are you?"}
+ ],
+ regeln:[
+  {kopf:"du oder Sie?", html:"Everything on this page so far has been <b>du</b> &mdash; friends, family, children, classmates, most people under about thirty. With strangers, older people, officials, shop and office situations, and at work, German switches to <b>Sie</b>. Getting it wrong isn't rude so much as noticeable; when in doubt use <b>Sie</b> and let the other person offer <i>du</i>."},
+  {kopf:"Die Formen sind einfach", html:"<b>Sie</b> borrows the plural verb form and is always capitalised: <code>Sie <b>kommen</b></code>, <code>Sie <b>wohnen</b></code>, <code>Sie <b>heißen</b></code>, <code>Sie <b>sind</b></code>. The possessive is <b>Ihr/Ihre</b>, also capitalised: <code>dein Name → <b>Ihr</b> Name</code>, <code>deine Hobbys → <b>Ihre</b> Hobbys</code>. So every question on this page has a twin: <code>Wo wohnst <b>du</b>?</code> → <code>Wo wohnen <b>Sie</b>?</code>"}
+ ]}
+];
+
+/* ---------- Flashcards ---------- */
+const PHRASEN = [
+ // Fragen
+ {de:"Wie heißt du?", en:"What's your name?", kat:"Fragen"},
+ {de:"Wie ist dein Name?", en:"What is your name?", kat:"Fragen"},
+ {de:"Wie alt bist du?", en:"How old are you?", kat:"Fragen"},
+ {de:"Woher kommst du?", en:"Where are you from?", kat:"Fragen"},
+ {de:"Wo wohnst du?", en:"Where do you live?", kat:"Fragen"},
+ {de:"Wo lebst du?", en:"Where do you live?", kat:"Fragen", note:"leben and wohnen both work for a city"},
+ {de:"Seit wann wohnst du hier?", en:"How long have you lived here?", kat:"Fragen", note:"literally: since when"},
+ {de:"Bist du in einer Beziehung?", en:"Are you in a relationship?", kat:"Fragen"},
+ {de:"Bist du verheiratet?", en:"Are you married?", kat:"Fragen"},
+ {de:"Hast du Kinder?", en:"Do you have children?", kat:"Fragen"},
+ {de:"Hast du Geschwister?", en:"Do you have siblings?", kat:"Fragen"},
+ {de:"Wo wohnt deine Familie?", en:"Where does your family live?", kat:"Fragen"},
+ {de:"Was hast du studiert?", en:"What did you study?", kat:"Fragen"},
+ {de:"Was machst du beruflich?", en:"What do you do for a living?", kat:"Fragen"},
+ {de:"Was ist dein Beruf?", en:"What's your job?", kat:"Fragen"},
+ {de:"Was sind deine Hobbys?", en:"What are your hobbies?", kat:"Fragen"},
+ {de:"Was ist dein Hobby?", en:"What's your hobby?", kat:"Fragen"},
+ {de:"Machst du Sport?", en:"Do you do sport?", kat:"Fragen"},
+ {de:"Was ist dein Lieblingsessen?", en:"What's your favourite food?", kat:"Fragen"},
+ {de:"Was magst du gar nicht?", en:"What don't you like at all?", kat:"Fragen"},
+ {de:"Hast du Haustiere?", en:"Do you have pets?", kat:"Fragen"},
+ {de:"Welche Musik magst du?", en:"What music do you like?", kat:"Fragen"},
+ {de:"Welche Sprachen sprichst du?", en:"Which languages do you speak?", kat:"Fragen"},
+ {de:"Und du?", en:"And you?", kat:"Fragen", note:"the fastest way to keep a conversation alive"},
+ {de:"Freut mich!", en:"Nice to meet you!", kat:"Fragen"},
+ // Sie-Formen
+ {de:"Wie ist Ihr Name?", en:"What is your name?  (formal)", kat:"Sie-Form", note:"Ihr is always capitalised"},
+ {de:"Woher kommen Sie?", en:"Where are you from?  (formal)", kat:"Sie-Form"},
+ {de:"Wo wohnen Sie?", en:"Where do you live?  (formal)", kat:"Sie-Form"},
+ {de:"Wie alt sind Sie?", en:"How old are you?  (formal)", kat:"Sie-Form"},
+ {de:"Was sind Ihre Hobbys?", en:"What are your hobbies?  (formal)", kat:"Sie-Form"},
+ {de:"Was lehren Sie?", en:"What do you teach?", kat:"Sie-Form"},
+ {de:"Sprechen Sie Englisch?", en:"Do you speak English?  (formal)", kat:"Sie-Form"},
+ // Antworten
+ {de:"Ich heiße …", en:"My name is …", kat:"Antworten"},
+ {de:"Ich bin 34 Jahre alt.", en:"I'm 34 years old.", kat:"Antworten"},
+ {de:"Ich komme aus Indien.", en:"I'm from India.", kat:"Antworten"},
+ {de:"Ich komme aus den USA.", en:"I'm from the USA.", kat:"Antworten", note:"aus den USA — plural, dative"},
+ {de:"Ich komme aus der Schweiz.", en:"I'm from Switzerland.", kat:"Antworten", note:"die Schweiz → aus der"},
+ {de:"Ich bin in Indien geboren.", en:"I was born in India.", kat:"Antworten", note:"sein + geboren, no extra verb"},
+ {de:"Ich bin halb Inder und halb Deutscher.", en:"I'm half Indian and half German.", kat:"Antworten"},
+ {de:"Ich auch.", en:"Me too.", kat:"Antworten"},
+ {de:"Ich wohne in Bangalore.", en:"I live in Bangalore.", kat:"Antworten"},
+ {de:"Momentan lebe ich in Berlin.", en:"At the moment I'm living in Berlin.", kat:"Antworten", note:"fronted adverb → verb still second"},
+ {de:"Ich wohne in der Nähe von Berlin.", en:"I live near Berlin.", kat:"Antworten"},
+ {de:"Ich wohne seit zwei Jahren hier.", en:"I've lived here for two years.", kat:"Antworten", note:"present tense in German"},
+ {de:"Ich wohne hier seit 2020.", en:"I've lived here since 2020.", kat:"Antworten"},
+ {de:"Ich bin verheiratet.", en:"I'm married.", kat:"Antworten"},
+ {de:"Ich bin nicht verheiratet.", en:"I'm not married.", kat:"Antworten"},
+ {de:"Ich bin Single.", en:"I'm single.", kat:"Antworten"},
+ {de:"Ich habe keine Kinder.", en:"I don't have children.", kat:"Antworten"},
+ {de:"Ich habe ein Kind.", en:"I have one child.", kat:"Antworten"},
+ {de:"Ich habe eine jüngere Schwester.", en:"I have a younger sister.", kat:"Antworten"},
+ {de:"Ich bin Einzelkind.", en:"I'm an only child.", kat:"Antworten"},
+ {de:"Meine Eltern wohnen in Indien.", en:"My parents live in India.", kat:"Antworten", note:"Eltern → plural verb"},
+ {de:"Ich habe Informatik studiert.", en:"I studied computer science.", kat:"Antworten"},
+ {de:"Ich studiere.", en:"I'm at university.", kat:"Antworten", note:"present = still studying"},
+ {de:"Ich gehe noch zur Schule.", en:"I'm still at school.", kat:"Antworten"},
+ {de:"Ich bin Softwareentwickler.", en:"I'm a software developer.", kat:"Antworten", note:"no article with jobs"},
+ {de:"Ich arbeite in der IT.", en:"I work in IT.", kat:"Antworten", note:"arbeiten in + dative for a field"},
+ {de:"Ich koche gern.", en:"I like cooking.", kat:"Antworten"},
+ {de:"Ich gehe gern ins Kino.", en:"I like going to the cinema.", kat:"Antworten"},
+ {de:"Ich treffe mich gern mit Freunden.", en:"I like meeting up with friends.", kat:"Antworten", note:"reflexive: treffe mich"},
+ {de:"Ich gehe gern schwimmen.", en:"I like going swimming.", kat:"Antworten", note:"gehen + infinitive"},
+ {de:"Ich mag Sushi überhaupt nicht.", en:"I don't like sushi at all.", kat:"Antworten"},
+ {de:"Ich hätte gern einen Hund.", en:"I'd like to have a dog.", kat:"Antworten"},
+ {de:"Ich spreche ein bisschen Deutsch.", en:"I speak a little German.", kat:"Antworten"},
+ {de:"Meine Muttersprache ist Hindi.", en:"My native language is Hindi.", kat:"Antworten"},
+ // Wortschatz
+ {de:"der Vorname / der Nachname", en:"first name / surname", kat:"Wortschatz"},
+ {de:"das Alter", en:"the age", kat:"Wortschatz"},
+ {de:"geboren", en:"born", kat:"Wortschatz"},
+ {de:"halb", en:"half", kat:"Wortschatz"},
+ {de:"momentan", en:"at the moment", kat:"Wortschatz"},
+ {de:"zurzeit", en:"currently", kat:"Wortschatz"},
+ {de:"die Beziehung", en:"the relationship", kat:"Wortschatz"},
+ {de:"verheiratet", en:"married", kat:"Wortschatz"},
+ {de:"ledig", en:"unmarried, single", kat:"Wortschatz", note:"the word on forms; Single in speech"},
+ {de:"die Geschwister", en:"the siblings", kat:"Wortschatz", note:"plural only"},
+ {de:"das Einzelkind", en:"the only child", kat:"Wortschatz"},
+ {de:"die Eltern", en:"the parents", kat:"Wortschatz", note:"plural only"},
+ {de:"die Tochter / der Sohn", en:"the daughter / the son", kat:"Wortschatz"},
+ {de:"der Beruf", en:"the profession", kat:"Wortschatz"},
+ {de:"beruflich", en:"professionally, for a living", kat:"Wortschatz"},
+ {de:"hauptberuflich", en:"as a main job", kat:"Wortschatz"},
+ {de:"der Student", en:"the university student", kat:"Wortschatz", note:"university only"},
+ {de:"der Schüler", en:"the school pupil", kat:"Wortschatz", note:"school only — not a Student"},
+ {de:"der Lehrer / die Lehrerin", en:"the teacher", kat:"Wortschatz"},
+ {de:"das Abitur", en:"the school leaving exam", kat:"Wortschatz", note:"shortened to Abi in speech"},
+ {de:"der Quereinsteiger", en:"the career changer", kat:"Wortschatz"},
+ {de:"das Hobby / die Hobbys", en:"the hobby / the hobbies", kat:"Wortschatz"},
+ {de:"die Freizeit", en:"free time", kat:"Wortschatz"},
+ {de:"zeichnen", en:"to draw", kat:"Wortschatz"},
+ {de:"malen", en:"to paint", kat:"Wortschatz"},
+ {de:"klettern", en:"to climb", kat:"Wortschatz"},
+ {de:"joggen", en:"to jog", kat:"Wortschatz"},
+ {de:"tanzen", en:"to dance", kat:"Wortschatz"},
+ {de:"reisen", en:"to travel", kat:"Wortschatz"},
+ {de:"wandern", en:"to hike", kat:"Wortschatz"},
+ {de:"das Fitnessstudio", en:"the gym", kat:"Wortschatz"},
+ {de:"das Lieblingsessen", en:"the favourite food", kat:"Wortschatz"},
+ {de:"das Haustier", en:"the pet", kat:"Wortschatz"},
+ {de:"die Muttersprache", en:"the native language", kat:"Wortschatz"},
+ {de:"ein bisschen", en:"a little", kat:"Wortschatz"},
+ {de:"gern / gerne", en:"gladly — marks what you like doing", kat:"Wortschatz"},
+ {de:"leider", en:"unfortunately", kat:"Wortschatz"},
+ {de:"anderthalb", en:"one and a half", kat:"Wortschatz"},
+ {de:"schon lange", en:"for a long time already", kat:"Wortschatz"}
+];
+
+/* ---------- Quiz ---------- */
+const QUIZ = [
+ {vor:"", nach:" kommst du? — Ich komme aus Indien.", en:"Where are you from?",
+  opts:["Woher","Wo","Wohin","Wer"], a:0,
+  erklaer:"<b>Woher</b> = from where. <b>Wo</b> asks where you are now, <b>wohin</b> where you're going."},
+ {vor:"Ich komme aus ", nach:" USA.", en:"I'm from the USA.",
+  opts:["den","der","dem","—"], a:0,
+  erklaer:"<b>die USA</b> is plural, and <b>aus</b> takes dative → <code>aus den USA</code>. Most countries need no article at all (aus Indien, aus Polen)."},
+ {vor:"Ich komme aus ", nach:" Schweiz.", en:"I'm from Switzerland.",
+  opts:["der","dem","den","die"], a:0,
+  erklaer:"<b>die</b> Schweiz is feminine, and <b>aus</b> takes dative → <code>aus <b>der</b> Schweiz</code>. Same pattern as <i>aus der Türkei</i>."},
+ {vor:"Ich bin in Indien ", nach:".", en:"I was born in India.",
+  opts:["geboren","geburt","gebort","geboret"], a:0,
+  erklaer:"<code>Ich bin … <b>geboren</b></code> — just <b>sein</b> plus the participle. No extra verb, and no <i>ich war geboren</i>."},
+ {vor:"Ich bin halb Inder und halb ", nach:".", en:"I'm half Indian and half German.",
+  opts:["Deutscher","Deutschland","deutsch","Deutsche"], a:0,
+  erklaer:"Nationalities are nouns: <b>Inder</b>, <b>Mexikaner</b>, <b>Deutscher</b>. <i>Deutschland</i> is the country, <i>deutsch</i> the adjective. A woman would say <b>Deutsche</b>."},
+ {vor:"Momentan ", nach:" in Berlin.", en:"At the moment I'm living in Berlin.",
+  opts:["lebe ich","ich lebe","ich wohnen","lebe"], a:0,
+  erklaer:"Put anything other than the subject first and the verb still holds position two, so the subject moves behind it: <code>Momentan <b>lebe ich</b> …</code> Never <i>Momentan ich lebe</i>."},
+ {vor:"Ich wohne seit zwei ", nach:" in Berlin.", en:"I've lived in Berlin for two years.",
+  opts:["Jahren","Jahre","Jahr","Jahres"], a:0,
+  erklaer:"<b>seit</b> takes the dative, and the dative plural adds <b>&#8209;n</b>: die Jahre → <code>seit zwei Jahr<b>en</b></code>."},
+ {vor:"Ich bin ", nach:" verheiratet.", en:"I'm not married.",
+  opts:["nicht","kein","keine","nichts"], a:0,
+  erklaer:"<b>nicht</b> negates adjectives and verbs. <b>kein</b> is only for nouns: <i>kein</i> Kind, <i>keine</i> Kinder."},
+ {vor:"Ich habe ", nach:" Kinder.", en:"I don't have children.",
+  opts:["keine","kein","nicht","keinen"], a:0,
+  erklaer:"Plural noun → <b>keine</b>. Singular would be <code>kein Kind</code>; masculine accusative would be <code>keinen Hund</code>."},
+ {vor:"Ich bin ", nach:" Lehrerin.", en:"I'm a teacher.  (— means: no article at all)",
+  opts:["—","eine","ein","die"], a:0,
+  erklaer:"Professions take no article in German: <code>Ich bin Lehrerin.</code> Adding <i>eine</i> is the single most common English-speaker slip here."},
+ {vor:"Meine Tochter geht zur Schule. Sie ist ", nach:".", en:"My daughter is at school. She's a pupil.",
+  opts:["Schülerin","Studentin","Lehrerin","Studium"], a:0,
+  erklaer:"<b>Schüler/Schülerin</b> = at school. <b>Student/Studentin</b> = at university. English says \"student\" for both; German keeps them strictly apart."},
+ {vor:"Ich arbeite ", nach:" IT.", en:"I work in IT.",
+  opts:["in der","in die","in den","im"], a:0,
+  erklaer:"<b>die</b> IT, and location takes the dative → <code>in <b>der</b> IT</code>. Compare <code><b>im</b> Marketing</code> (in dem) and <code><b>bei</b> einer Bank</code>."},
+ {vor:"Meine Eltern ", nach:" in Münster.", en:"My parents live in Münster.",
+  opts:["wohnen","wohnt","wohne","wohnst"], a:0,
+  erklaer:"<b>die Eltern</b> is plural → plural verb. Compare <code>Meine Familie <b>wohnt</b></code>, which is grammatically singular."},
+ {vor:"Ich habe Germanistik ", nach:".", en:"I studied German studies.",
+  opts:["studiert","studieren","gestudiert","studierte"], a:0,
+  erklaer:"Verbs ending in <b>&#8209;ieren</b> build their participle without <i>ge&#8209;</i>: studieren → <b>studiert</b>. The participle lands at the end of the sentence."},
+ {vor:"Du ", nach:" sehr gut Deutsch!", en:"You speak German very well!",
+  opts:["sprichst","sprechst","spreche","spricht"], a:0,
+  erklaer:"<b>sprechen</b> changes its stem vowel in du and er/sie: ich spr<b>e</b>che, du spr<b>i</b>chst, er spr<b>i</b>cht."},
+ {vor:"Wie ", nach:" du?", en:"What's your name?",
+  opts:["heißt","heiße","heißen","heißst"], a:0,
+  erklaer:"After a stem ending in <b>ß</b>, the du-ending is just <b>&#8209;t</b>: <code>du heißt</code>. Never <i>heißst</i>."},
+ {vor:"Woher ", nach:" Sie?", en:"Where are you from?  (formal)",
+  opts:["kommen","kommst","kommt","komme"], a:0,
+  erklaer:"<b>Sie</b> borrows the plural form: <code>Sie kommen</code>, <code>Sie wohnen</code>, <code>Sie sind</code>. And it's always capitalised, even mid-sentence."},
+ {vor:"Wie ist ", nach:" Name?", en:"What is your name?  (formal)",
+  opts:["Ihr","dein","euer","ihre"], a:0,
+  erklaer:"The formal possessive is <b>Ihr/Ihre</b>, capitalised: <code>dein Name → <b>Ihr</b> Name</code>, <code>deine Hobbys → <b>Ihre</b> Hobbys</code>."},
+ {vor:"Ich gehe gern ", nach:" Kino.", en:"I like going to the cinema.",
+  opts:["ins","in","im","zum"], a:0,
+  erklaer:"Movement into a place takes the accusative: <b>ins</b> Kino (in das). <code>Im Kino</code> would mean you're already sitting inside it."},
+ {vor:"Ich ", nach:" mich gern mit Freunden.", en:"I like meeting up with friends.",
+  opts:["treffe","treffen","trifft","triffst"], a:0,
+  erklaer:"<b>sich treffen</b> is reflexive: ich treffe <b>mich</b>, du triffst <b>dich</b>, er trifft <b>sich</b>. The reflexive pronoun is not optional."},
+ {vor:"Ich ", nach:" gern Fahrrad.", en:"I like cycling.",
+  opts:["fahre","fährt","fahren","fahrst"], a:0,
+  erklaer:"ich fahr<b>e</b>. And <b>gern</b> is what turns a plain action into something you enjoy &mdash; there's no separate verb for \"to like doing\"."},
+ {vor:"Ich mag ", nach:" Fleisch.", en:"I don't eat meat.",
+  opts:["kein","keinen","keine","nicht"], a:0,
+  erklaer:"<b>das</b> Fleisch → neuter accusative → <b>kein</b>. Masculine would be <code>keinen Lauch</code>, feminine <code>keine Milch</code>."},
+ {vor:"", nach:" Musik magst du?", en:"What music do you like?",
+  opts:["Welche","Welcher","Welches","Was für"], a:0,
+  erklaer:"<b>die</b> Musik → <b>welche</b>. It agrees with the noun: welcher Film (der), welches Buch (das), welche Sprachen (plural)."},
+ {vor:"Seit wann ", nach:" du in Berlin?", en:"How long have you been in Berlin?",
+  opts:["wohnst","gewohnt","wohnen","hast gewohnt"], a:0,
+  erklaer:"Still true today → present tense. German says <code>Seit wann wohnst du …?</code> where English reaches for a perfect."},
+ {vor:"Ich habe ", nach:" Bruder.", en:"I have a brother.",
+  opts:["einen","ein","eine","einem"], a:0,
+  erklaer:"<b>der</b> Bruder, and <b>haben</b> takes the accusative → <b>einen</b> Bruder. Compare <code>eine Schwester</code>, <code>ein Kind</code>."},
+ {vor:"Meine Hobbys ", nach:" Kochen und Wandern.", en:"My hobbies are cooking and hiking.",
+  opts:["sind","ist","seid","bin"], a:0,
+  erklaer:"Plural subject → <b>sind</b>. And note both hobbies are capitalised: German turns verbs into nouns just by capitalising them."},
+ {vor:"Ich wohne ", nach:" der Nähe von Köln.", en:"I live near Cologne.",
+  opts:["in","an","bei","aus"], a:0,
+  erklaer:"<code>in der Nähe von …</code> is a fixed phrase &mdash; learn it whole. <b>bei</b> also means near, but is used differently: <code>Ich arbeite bei Siemens.</code>"},
+ {vor:"Er ist 40 Jahre ", nach:".", en:"He is 40 years old.",
+  opts:["alt","alte","älter","alter"], a:0,
+  erklaer:"After a noun, the adjective takes no ending: <code>40 Jahre <b>alt</b></code>. You can also just say <code>Er ist 40.</code>"}
+];
+
+/* ---------- Drills ---------- */
+const DRILLS = [
+ {titel:"W-Frage oder Ja/Nein-Frage?", hilf:"Question word first, or verb first?",
+  opts:["W-Frage","Ja/Nein-Frage"],
+  items:[
+   ["Wie heißt du?",0],["Hast du Kinder?",1],["Woher kommst du?",0],["Bist du verheiratet?",1],
+   ["Was machst du beruflich?",0],["Machst du Sport?",1],["Wo wohnt deine Familie?",0],
+   ["Sprichst du Deutsch?",1],["Welche Musik magst du?",0],["Hast du Geschwister?",1],
+   ["Seit wann wohnst du hier?",0],["Wohnst du in Berlin?",1],["Wie alt bist du?",0],
+   ["Magst du Sushi?",1],["Was ist dein Hobby?",0],["Kommst du aus Indien?",1],
+   ["Wer ist das?",0],["Bist du Single?",1]
+  ]},
+ {titel:"du oder Sie?", hilf:"Casual or formal address?",
+  opts:["du","Sie"],
+  items:[
+   ["Wie heißt du?",0],["Woher kommen Sie?",1],["Wo wohnst du?",0],["Was lehren Sie?",1],
+   ["Wie ist Ihr Name?",1],["Wie ist dein Name?",0],["Hast du Kinder?",0],["Sind Sie verheiratet?",1],
+   ["Was sind Ihre Hobbys?",1],["Was sind deine Hobbys?",0],["Sprechen Sie Englisch?",1],
+   ["Sprichst du Englisch?",0],["Wie alt sind Sie?",1],["Wie alt bist du?",0]
+  ]},
+ {titel:"kein oder nicht?", hilf:"Negating a noun, or something else?",
+  opts:["kein-","nicht"],
+  items:[
+   ["Ich habe ___ Kinder.",0],["Ich bin ___ verheiratet.",1],["Ich habe ___ Haustiere.",0],
+   ["Ich mag ___ Fleisch.",0],["Ich koche ___ gern.",1],["Ich habe ___ Geschwister.",0],
+   ["Das ist ___ mein Bruder.",1],["Ich spreche ___ Französisch.",0],["Ich habe ___ Hund.",0],
+   ["Ich wohne ___ in Berlin.",1],["Ich habe ___ Zeit.",0],["Sie ist ___ meine Schwester.",1],
+   ["Ich trinke ___ Kaffee.",0],["Ich arbeite heute ___.",1]
+  ]},
+ {titel:"aus · in · seit", hilf:"Origin, place, or length of time?",
+  opts:["aus","in","seit"],
+  items:[
+   ["Ich komme ___ Indien.",0],["Ich wohne ___ Berlin.",1],["Ich wohne ___ zwei Jahren hier.",2],
+   ["Sie kommt ___ der Türkei.",0],["Meine Familie wohnt ___ Bangalore.",1],["Ich lerne ___ 2023 Deutsch.",2],
+   ["Er kommt ___ den USA.",0],["Wir arbeiten ___ München.",1],["Ich bin ___ Montag hier.",2],
+   ["Kommst du ___ Polen?",0],["Wohnst du ___ der Nähe?",1],["Ich kenne ihn ___ einem Jahr.",2],
+   ["Ich komme ___ der Schweiz.",0],["Ich arbeite ___ der IT.",1]
+  ]}
+];
+
+/* ---------- Tippen ---------- */
+const TIPPEN = [
+ {en:"What's your name?", de:"Wie heißt du?", alt:["Wie ist dein Name?"]},
+ {en:"What is your name?  (formal)", de:"Wie ist Ihr Name?", alt:["Wie heißen Sie?"], hilf:"Sie-form"},
+ {en:"I'm 30 years old.", de:"Ich bin 30 Jahre alt.", alt:["Ich bin 30."]},
+ {en:"Where are you from?", de:"Woher kommst du?", alt:[]},
+ {en:"Where are you from?  (formal)", de:"Woher kommen Sie?", alt:[], hilf:"Sie takes the plural verb form"},
+ {en:"I'm from India.", de:"Ich komme aus Indien.", alt:["Ich bin aus Indien."]},
+ {en:"I was born in India.", de:"Ich bin in Indien geboren.", alt:[]},
+ {en:"Me too.", de:"Ich auch.", alt:[]},
+ {en:"Where do you live?", de:"Wo wohnst du?", alt:["Wo lebst du?"]},
+ {en:"At the moment I'm living in Berlin.", de:"Momentan wohne ich in Berlin.", alt:["Momentan lebe ich in Berlin."], hilf:"verb stays in position two"},
+ {en:"I've lived here for two years.", de:"Ich wohne seit zwei Jahren hier.", alt:["Ich wohne hier seit zwei Jahren.","Ich lebe seit zwei Jahren hier."], hilf:"present tense + seit"},
+ {en:"Are you married?", de:"Bist du verheiratet?", alt:[]},
+ {en:"I don't have children.", de:"Ich habe keine Kinder.", alt:[]},
+ {en:"Do you have siblings?", de:"Hast du Geschwister?", alt:[]},
+ {en:"My parents live in India.", de:"Meine Eltern wohnen in Indien.", alt:["Meine Eltern leben in Indien."]},
+ {en:"What's your job?", de:"Was ist dein Beruf?", alt:["Was machst du beruflich?"]},
+ {en:"I work in IT.", de:"Ich arbeite in der IT.", alt:[]},
+ {en:"I'm at university.", de:"Ich studiere.", alt:[], hilf:"one word does it"},
+ {en:"I'm still at school.", de:"Ich gehe noch zur Schule.", alt:[]},
+ {en:"I'm a software developer.", de:"Ich bin Softwareentwickler.", alt:["Ich bin Softwareentwicklerin."], hilf:"no article before the job"},
+ {en:"What are your hobbies?", de:"Was sind deine Hobbys?", alt:["Was ist dein Hobby?"]},
+ {en:"I like cooking.", de:"Ich koche gern.", alt:["Ich koche gerne."], hilf:"use gern"},
+ {en:"I like going to the cinema.", de:"Ich gehe gern ins Kino.", alt:["Ich gehe gerne ins Kino."]},
+ {en:"I like meeting up with friends.", de:"Ich treffe mich gern mit Freunden.", alt:["Ich treffe mich gerne mit Freunden."], hilf:"reflexive"},
+ {en:"What's your favourite food?", de:"Was ist dein Lieblingsessen?", alt:[]},
+ {en:"I don't like sushi at all.", de:"Ich mag Sushi gar nicht.", alt:["Ich mag Sushi überhaupt nicht."]},
+ {en:"Do you have pets?", de:"Hast du Haustiere?", alt:[]},
+ {en:"I speak a little German.", de:"Ich spreche ein bisschen Deutsch.", alt:[]},
+ {en:"Which languages do you speak?", de:"Welche Sprachen sprichst du?", alt:[]},
+ {en:"And you?", de:"Und du?", alt:[]}
+];
+
+/* ---------- Steckbrief ---------- */
+const SB_FELDER = [
+ {k:"name",   label:"Name",          wert:"Gaurav"},
+ {k:"alter",  label:"Alter",         wert:"34"},
+ {k:"land",   label:"Herkunft",      wert:"Indien"},
+ {k:"geboren",label:"Geboren in",    wert:"Delhi"},
+ {k:"stadt",  label:"Wohnort",       wert:"Bangalore"},
+ {k:"seit",   label:"Wohnt seit",    wert:"zehn Jahren"},
+ {k:"beruf",  label:"Beruf",         wert:"IT-Berater"},
+ {k:"firma",  label:"Firma",         wert:"einer IT-Firma"},
+ {k:"familie",label:"Familie",       wert:"eine Tochter"},
+ {k:"hobby",  label:"Hobbys",        wert:"Lesen, Kochen und Radfahren"},
+ {k:"sport",  label:"Sport",         wert:"Yoga"},
+ {k:"essen",  label:"Lieblingsessen",wert:"Dal mit Reis"},
+ {k:"nichtmag",label:"Mag gar nicht",wert:"Rosenkohl"},
+ {k:"sprachen",label:"Sprachen",     wert:"Hindi, Englisch und ein bisschen Deutsch"}
+];
+/* countries that need an article after aus */
+const LAND_ARTIKEL = {
+ "iran":"dem Iran","irak":"dem Irak","sudan":"dem Sudan","libanon":"dem Libanon","jemen":"dem Jemen",
+ "türkei":"der Türkei","turkei":"der Türkei","schweiz":"der Schweiz","ukraine":"der Ukraine",
+ "slowakei":"der Slowakei","mongolei":"der Mongolei","usa":"den USA","niederlande":"den Niederlanden",
+ "philippinen":"den Philippinen","vereinigte staaten":"den Vereinigten Staaten"
+};
+
+/* ============================================================
+   LOGIK
+   ============================================================ */
+const $ = (s,r)=> (r||document).querySelector(s);
+const $$ = (s,r)=> Array.from((r||document).querySelectorAll(s));
+const mischen = a => { const b=a.slice(); for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1)); [b[i],b[j]]=[b[j],b[i]];} return b; };
+const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+
+/* ---------- Punkte ---------- */
+let xp = 0;
+function punkte(n){ xp += n; const el=$("#xpZahl"); if(el) el.textContent = xp; }
+
+/* ---------- Sprachausgabe ---------- */
+let deStimme = null;
+function stimmenLaden(){
+  if(typeof speechSynthesis === "undefined") return;
+  const vs = speechSynthesis.getVoices() || [];
+  deStimme = vs.find(v=>v.lang && v.lang.toLowerCase().indexOf("de")===0) || null;
+}
+if(typeof speechSynthesis !== "undefined"){
+  stimmenLaden();
+  speechSynthesis.onvoiceschanged = stimmenLaden;
+}
+function sprich(text, knopf){
+  if(typeof speechSynthesis === "undefined" || !text) return;
+  try{
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = "de-DE"; u.rate = 0.88;
+    if(deStimme) u.voice = deStimme;
+    if(knopf){
+      knopf.classList.add("klingt");
+      u.onend = ()=> knopf.classList.remove("klingt");
+      u.onerror = ()=> knopf.classList.remove("klingt");
+    }
+    speechSynthesis.speak(u);
+  }catch(e){}
+}
+function hoerKnopf(text){
+  return '<button class="hoeren" data-sprich="'+esc(text)+'" aria-label="Vorlesen" title="Vorlesen">🔊</button>';
+}
+document.addEventListener("click", e=>{
+  const b = e.target.closest("[data-sprich]");
+  if(b){ e.stopPropagation(); sprich(b.getAttribute("data-sprich"), b); }
+});
+
+/* ---------- Tabs ---------- */
+$("#tabs").addEventListener("click", e=>{
+  const b = e.target.closest("button[data-tab]");
+  if(!b) return;
+  $$("#tabs button").forEach(x=>x.classList.remove("on"));
+  b.classList.add("on");
+  $$(".panel").forEach(p=>p.classList.remove("on"));
+  const p = document.getElementById("panel-"+b.dataset.tab);
+  if(p) p.classList.add("on");
+  window.scrollTo({top:0, behavior:"smooth"});
+});
+
+/* ============================================================
+   LERNEN
+   ============================================================ */
+(function lernenBauen(){
+  const ziel = $("#frageListe");
+  ziel.innerHTML = FRAGEN.map(f=>{
+    const antworten = f.antworten.map(a=>
+      '<div class="antwort">'+hoerKnopf(a.de)+
+        '<div class="txt"><div class="a-de">'+esc(a.de)+'</div><div class="a-en">'+esc(a.en)+'</div></div>'+
+      '</div>').join("");
+    const alt = f.alt ? '<span class="eyebrow">auch: '+esc(f.alt)+'</span>' : "";
+    const regeln = f.regeln.map(r=>
+      '<div class="regel"><span class="kopfzeile">'+r.kopf+'</span>'+r.html+'</div>').join("");
+    return '<article class="karte fragekarte" id="f'+f.n+'">'+
+      '<div class="fk-kopf">'+
+        '<div class="fk-nr">'+f.n+'</div>'+
+        '<div class="fk-frage">'+hoerKnopf(f.de)+'<span class="de">'+esc(f.de)+'</span>'+alt+
+          '<span class="en">'+esc(f.en)+'</span></div>'+
+      '</div>'+
+      '<div class="fk-koerper">'+antworten+regeln+
+      '</div></article>';
+  }).join("");
+})();
+
+/* ============================================================
+   KARTEN
+   ============================================================ */
+const fc = { dir:"de-en", kats:new Set(), stapel:[], i:0, um:false, fertig:0 };
+(function katChips(){
+  const kats = [...new Set(PHRASEN.map(p=>p.kat))];
+  kats.forEach(k=>fc.kats.add(k));
+  $("#fcKat").innerHTML = kats.map(k=>'<button class="chip on" data-kat="'+k+'">'+k+'</button>').join("");
+})();
+function fcStapelBauen(){
+  const pool = PHRASEN.filter(p=>fc.kats.has(p.kat));
+  fc.stapel = mischen(pool);
+  fc.i = 0; fc.um = false; fc.fertig = 0;
+  fcZeigen();
+}
+function fcSeite(){ return fc.stapel[fc.i]; }
+function fcZeigen(){
+  const karte = $("#fcKarte");
+  karte.classList.remove("um"); fc.um = false;
+  const p = fcSeite();
+  const balken = $("#fcBalken");
+  if(!p){
+    $("#fcVornText").textContent = "Stapel leer";
+    $("#fcRueckText").textContent = "";
+    $("#fcNeben").textContent = "Wähle mindestens eine Kategorie.";
+    $("#fcKat1").textContent = ""; $("#fcKat2").textContent = "";
+    $("#fcNote").style.display = "none";
+    $("#fcStand").textContent = "";
+    balken.style.width = "0%";
+    return;
+  }
+  let vorn, hinten;
+  const deZuerst = fc.dir==="de-en" ? true : fc.dir==="en-de" ? false : (fc.i % 2 === 0);
+  vorn = deZuerst ? p.de : p.en;
+  hinten = deZuerst ? p.en : p.de;
+  $("#fcVornText").textContent = vorn;
+  $("#fcRueckText").textContent = hinten;
+  $("#fcNeben").style.display = "none";
+  $("#fcKat1").textContent = p.kat;
+  $("#fcKat2").textContent = p.kat;
+  const note = $("#fcNote");
+  if(p.note){ note.textContent = p.note; note.style.display = ""; } else { note.style.display = "none"; }
+  $("#fcStand").textContent = "Karte "+(fc.i+1)+" von "+fc.stapel.length+" · "+fc.fertig+" gekonnt";
+  balken.style.width = (fc.stapel.length ? (fc.fertig/fc.stapel.length*100) : 0)+"%";
+}
+function fcDrehen(){ fc.um = !fc.um; $("#fcKarte").classList.toggle("um", fc.um); }
+function fcWeiter(gekonnt){
+  const p = fcSeite();
+  if(!p) return;
+  if(gekonnt){ fc.fertig++; punkte(2); fc.stapel.splice(fc.i,1); }
+  else { fc.stapel.splice(fc.i,1); fc.stapel.push(p); fc.i++; }
+  if(fc.i >= fc.stapel.length) fc.i = 0;
+  fcZeigen();
+}
+$("#fcKarte").addEventListener("click", fcDrehen);
+$("#fcKarte").addEventListener("keydown", e=>{ if(e.key==="Enter"){ e.preventDefault(); fcDrehen(); } });
+$("#fcNochmal").addEventListener("click", ()=>fcWeiter(false));
+$("#fcKann").addEventListener("click", ()=>fcWeiter(true));
+$("#fcHoeren").addEventListener("click", ()=>{ const p=fcSeite(); if(p) sprich(p.de); });
+$("#fcRichtung").addEventListener("click", e=>{
+  const b=e.target.closest("button[data-dir]"); if(!b) return;
+  $$("#fcRichtung .chip").forEach(x=>x.classList.remove("on")); b.classList.add("on");
+  fc.dir = b.dataset.dir; fcZeigen();
+});
+$("#fcKat").addEventListener("click", e=>{
+  const b=e.target.closest("button[data-kat]"); if(!b) return;
+  const k=b.dataset.kat;
+  if(fc.kats.has(k)){ if(fc.kats.size>1){ fc.kats.delete(k); b.classList.remove("on"); } }
+  else { fc.kats.add(k); b.classList.add("on"); }
+  fcStapelBauen();
+});
+document.addEventListener("keydown", e=>{
+  if(!$("#panel-karten").classList.contains("on")) return;
+  if(e.target.tagName==="INPUT") return;
+  if(e.code==="Space"){ e.preventDefault(); fcDrehen(); }
+  if(e.key==="1"){ fcWeiter(false); }
+  if(e.key==="2"){ fcWeiter(true); }
+});
+fcStapelBauen();
+
+/* ============================================================
+   QUIZ
+   ============================================================ */
+const qz = { reihe:[], i:0, richtig:0, offen:true };
+function quizStart(){
+  qz.reihe = mischen(QUIZ.map((q,idx)=>idx));
+  qz.i = 0; qz.richtig = 0;
+  quizZeigen();
+}
+function quizZeigen(){
+  const q = QUIZ[qz.reihe[qz.i]];
+  qz.offen = true;
+  $("#quizZaehler").textContent = "Frage "+(qz.i+1)+" / "+qz.reihe.length;
+  $("#quizSatz").innerHTML = esc(q.vor)+'<span class="luecke">?</span>'+esc(q.nach);
+  $("#quizEn").textContent = q.en;
+  const buchst = ["A","B","C","D"];
+  const reihenfolge = mischen(q.opts.map((o,i)=>i));
+  const box = $("#quizOpts");
+  box.innerHTML = reihenfolge.map((oi,pos)=>
+    '<button class="opt" data-oi="'+oi+'"><span class="buchst">'+buchst[pos]+'</span><span>'+esc(q.opts[oi])+'</span></button>'
+  ).join("");
+  const feed = $("#quizFeed"); feed.className="rueckmeldung"; feed.innerHTML="";
+  $("#quizPunkte").textContent = qz.richtig+" richtig von "+qz.i;
+  $("#quizWeiter").style.visibility = "hidden";
+}
+$("#quizOpts").addEventListener("click", e=>{
+  const b = e.target.closest(".opt"); if(!b || !qz.offen) return;
+  qz.offen = false;
+  const q = QUIZ[qz.reihe[qz.i]];
+  const gewaehlt = +b.dataset.oi;
+  const ok = gewaehlt === q.a;
+  $$("#quizOpts .opt").forEach(o=>{
+    o.classList.add("aus");
+    if(+o.dataset.oi === q.a) o.classList.add("richtig");
+  });
+  if(!ok) b.classList.add("falsch");
+  $("#quizSatz").innerHTML = esc(q.vor)+'<span class="luecke" style="color:'+(ok?"var(--gruen)":"var(--rot)")+'">'+esc(q.opts[q.a])+'</span>'+esc(q.nach);
+  const feed = $("#quizFeed");
+  feed.className = "rueckmeldung zeig "+(ok?"gut":"schlecht");
+  feed.innerHTML = "<b>"+(ok?"Richtig! ✓":"Nicht ganz — richtig ist: "+esc(q.opts[q.a]))+"</b>"+q.erklaer;
+  if(ok){ qz.richtig++; punkte(3); }
+  $("#quizPunkte").textContent = qz.richtig+" richtig von "+(qz.i+1);
+  $("#quizWeiter").style.visibility = "visible";
+  const satz = (q.vor + q.opts[q.a] + q.nach).replace(/—/g,"").replace(/\s+/g," ").trim();
+  sprich(satz);
+});
+$("#quizWeiter").addEventListener("click", ()=>{
+  qz.i++;
+  if(qz.i >= qz.reihe.length){
+    $("#quizSatz").innerHTML = "Runde fertig — "+qz.richtig+" von "+qz.reihe.length+" richtig.";
+    $("#quizEn").textContent = "";
+    $("#quizOpts").innerHTML = "";
+    $("#quizFeed").className="rueckmeldung";
+    $("#quizWeiter").textContent = "↺ Neue Runde";
+    $("#quizWeiter").onclick = ()=>{ $("#quizWeiter").textContent="Weiter →"; $("#quizWeiter").onclick=null; quizStart(); };
+    return;
+  }
+  quizZeigen();
+});
+quizStart();
+
+/* ============================================================
+   DRILL
+   ============================================================ */
+const dr = { nr:0, reihe:[], i:0, serie:0, best:0, richtig:0, gesamt:0, offen:true };
+$("#drillWahl").innerHTML = DRILLS.map((d,i)=>
+  '<button class="chip'+(i===0?' on':'')+'" data-drill="'+i+'">'+esc(d.titel)+'</button>').join("");
+function drillStart(nr){
+  dr.nr = nr;
+  dr.reihe = mischen(DRILLS[nr].items.map((_,i)=>i));
+  dr.i = 0; dr.serie = 0; dr.richtig = 0; dr.gesamt = 0;
+  drillZeigen();
+}
+function drillZeigen(){
+  const d = DRILLS[dr.nr];
+  if(dr.i >= dr.reihe.length){ dr.reihe = mischen(d.items.map((_,i)=>i)); dr.i = 0; }
+  const it = d.items[dr.reihe[dr.i]];
+  dr.offen = true;
+  $("#drillSatz").innerHTML = esc(it[0]).replace(/___/g,'<em>___</em>');
+  $("#drillHilf").textContent = d.hilf;
+  $("#drillOpts").innerHTML = d.opts.map((o,i)=>'<button class="grossopt" data-i="'+i+'">'+esc(o)+'</button>').join("");
+  $("#drillSerie").textContent = dr.serie;
+  $("#drillBest").textContent = dr.best;
+  $("#drillRichtig").textContent = dr.richtig;
+  $("#drillGesamt").textContent = dr.gesamt;
+}
+$("#drillOpts").addEventListener("click", e=>{
+  const b = e.target.closest(".grossopt"); if(!b || !dr.offen) return;
+  dr.offen = false;
+  const d = DRILLS[dr.nr];
+  const it = d.items[dr.reihe[dr.i]];
+  const ok = +b.dataset.i === it[1];
+  dr.gesamt++;
+  if(ok){
+    b.classList.add("richtig"); dr.richtig++; dr.serie++; punkte(1);
+    if(dr.serie > dr.best) dr.best = dr.serie;
+  } else {
+    b.classList.add("falsch"); dr.serie = 0;
+    const richtige = $$("#drillOpts .grossopt")[it[1]];
+    if(richtige) richtige.classList.add("richtig");
+  }
+  $("#drillSerie").textContent = dr.serie;
+  $("#drillBest").textContent = dr.best;
+  $("#drillRichtig").textContent = dr.richtig;
+  $("#drillGesamt").textContent = dr.gesamt;
+  setTimeout(()=>{ dr.i++; drillZeigen(); }, ok ? 420 : 1050);
+});
+$("#drillWahl").addEventListener("click", e=>{
+  const b = e.target.closest("button[data-drill]"); if(!b) return;
+  $$("#drillWahl .chip").forEach(x=>x.classList.remove("on")); b.classList.add("on");
+  dr.best = 0;
+  drillStart(+b.dataset.drill);
+});
+drillStart(0);
+
+/* ============================================================
+   TIPPEN
+   ============================================================ */
+const tp = { reihe:[], i:0, richtig:0, offen:true };
+function falte(s, hart){
+  s = String(s).toLowerCase();
+  s = hart
+    ? s.replace(/ä/g,"a").replace(/ö/g,"o").replace(/ü/g,"u").replace(/ß/g,"ss")
+    : s.replace(/ä/g,"ae").replace(/ö/g,"oe").replace(/ü/g,"ue").replace(/ß/g,"ss");
+  return s.replace(/[.,!?;:'"„“”‚‘’\-–—()]/g," ").replace(/\s+/g," ").trim();
+}
+function abstand(a,b){
+  const m=a.length, n=b.length;
+  const d = Array.from({length:m+1},(_,i)=>[i].concat(Array(n).fill(0)));
+  for(let j=0;j<=n;j++) d[0][j]=j;
+  for(let i=1;i<=m;i++) for(let j=1;j<=n;j++)
+    d[i][j] = Math.min(d[i-1][j]+1, d[i][j-1]+1, d[i-1][j-1] + (a[i-1]===b[j-1]?0:1));
+  return d[m][n];
+}
+function tippTreffer(eingabe, ziele){
+  for(const z of ziele){
+    if(falte(eingabe,false)===falte(z,false) || falte(eingabe,true)===falte(z,true)) return {ok:true, nah:false, ziel:z};
+  }
+  for(const z of ziele){
+    if(abstand(falte(eingabe,true), falte(z,true)) <= 2) return {ok:true, nah:true, ziel:z};
+  }
+  return {ok:false, nah:false, ziel:ziele[0]};
+}
+function tippStart(){
+  tp.reihe = mischen(TIPPEN.map((_,i)=>i));
+  tp.i = 0; tp.richtig = 0;
+  tippZeigen();
+}
+function tippZeigen(){
+  const t = TIPPEN[tp.reihe[tp.i]];
+  tp.offen = true;
+  $("#tippZaehler").textContent = "Satz "+(tp.i+1)+" / "+tp.reihe.length;
+  $("#tippEn").textContent = t.en;
+  $("#tippHilf").textContent = t.hilf || "";
+  const feld = $("#tippFeld");
+  feld.value = ""; feld.className = "tippfeld"; feld.disabled = false;
+  const feed = $("#tippFeed"); feed.className = "rueckmeldung"; feed.innerHTML = "";
+  $("#tippPunkte").textContent = tp.richtig+" richtig von "+tp.i;
+  $("#tippPruefen").textContent = "Prüfen";
+}
+function tippPruefen(){
+  const feld = $("#tippFeld");
+  if(!tp.offen){ tp.i++; if(tp.i>=tp.reihe.length){ tippEnde(); return; } tippZeigen(); feld.focus(); return; }
+  const t = TIPPEN[tp.reihe[tp.i]];
+  const eingabe = feld.value.trim();
+  if(!eingabe) return;
+  const ziele = [t.de].concat(t.alt||[]);
+  const r = tippTreffer(eingabe, ziele);
+  tp.offen = false;
+  const feed = $("#tippFeed");
+  if(r.ok){
+    tp.richtig++; punkte(r.nah?2:4);
+    feld.classList.add("gut");
+    feed.className = "rueckmeldung zeig gut";
+    feed.innerHTML = "<b>"+(r.nah? "Fast perfekt ✓" : "Richtig! ✓")+"</b>"+
+      (r.nah ? "Schreibweise: <b>"+esc(r.ziel)+"</b>" : esc(r.ziel));
+  } else {
+    feld.classList.add("schlecht");
+    feed.className = "rueckmeldung zeig schlecht";
+    feed.innerHTML = "<b>Noch nicht.</b>Richtig: <b>"+esc(t.de)+"</b>"+
+      ((t.alt&&t.alt.length) ? " &nbsp;·&nbsp; auch möglich: "+esc(t.alt.join(" / ")) : "");
+  }
+  sprich(t.de);
+  $("#tippPunkte").textContent = tp.richtig+" richtig von "+(tp.i+1);
+  $("#tippPruefen").textContent = "Weiter →";
+}
+function tippEnde(){
+  $("#tippEn").textContent = "Runde fertig — "+tp.richtig+" von "+tp.reihe.length+" richtig.";
+  $("#tippHilf").textContent = "";
+  $("#tippFeld").disabled = true;
+  $("#tippFeed").className = "rueckmeldung";
+  $("#tippPruefen").textContent = "↺ Neue Runde";
+  tp.offen = false;
+  $("#tippPruefen").onclick = ()=>{ $("#tippPruefen").onclick = null; tippStart(); };
+}
+$("#tippPruefen").addEventListener("click", ()=>{ if(!$("#tippPruefen").onclick) tippPruefen(); });
+$("#tippZeigen").addEventListener("click", ()=>{
+  const t = TIPPEN[tp.reihe[tp.i]];
+  $("#tippFeld").value = t.de;
+  sprich(t.de);
+});
+$("#tippFeld").addEventListener("keydown", e=>{ if(e.key==="Enter"){ e.preventDefault(); tippPruefen(); } });
+$("#umlaute").addEventListener("click", e=>{
+  const b = e.target.closest("button"); if(!b) return;
+  const feld = $("#tippFeld");
+  const s = feld.selectionStart ?? feld.value.length;
+  feld.value = feld.value.slice(0,s) + b.textContent + feld.value.slice(feld.selectionEnd ?? s);
+  feld.focus();
+  try{ feld.setSelectionRange(s+1, s+1); }catch(e){}
+});
+tippStart();
+
+/* ============================================================
+   ZUORDNEN
+   ============================================================ */
+const mt = { paare:[], gewaehlt:null, gefunden:0, fehler:0 };
+function matchStart(){
+  const pool = mischen(PHRASEN.filter(p=>p.kat!=="Wortschatz")).slice(0,5);
+  mt.paare = pool; mt.gewaehlt = null; mt.gefunden = 0; mt.fehler = 0;
+  const links = mischen(pool.map((p,i)=>({p,i})));
+  const rechts = mischen(pool.map((p,i)=>({p,i})));
+  $("#matchLinks").innerHTML = links.map(o=>'<button class="kachel" data-seite="de" data-i="'+o.i+'">'+esc(o.p.de)+'</button>').join("");
+  $("#matchRechts").innerHTML = rechts.map(o=>'<button class="kachel" data-seite="en" data-i="'+o.i+'">'+esc(o.p.en)+'</button>').join("");
+  $("#matchPaare").textContent = "0";
+  $("#matchFehler").textContent = "0";
+}
+function matchKlick(e){
+  const b = e.target.closest(".kachel"); if(!b || b.classList.contains("weg")) return;
+  if(b.dataset.seite === "de") sprich(mt.paare[+b.dataset.i].de);
+  if(!mt.gewaehlt){
+    $$(".kachel.gewaehlt").forEach(x=>x.classList.remove("gewaehlt"));
+    b.classList.add("gewaehlt"); mt.gewaehlt = b; return;
+  }
+  if(mt.gewaehlt === b){ b.classList.remove("gewaehlt"); mt.gewaehlt = null; return; }
+  if(mt.gewaehlt.dataset.seite === b.dataset.seite){
+    mt.gewaehlt.classList.remove("gewaehlt"); b.classList.add("gewaehlt"); mt.gewaehlt = b; return;
+  }
+  if(mt.gewaehlt.dataset.i === b.dataset.i){
+    b.classList.add("weg"); mt.gewaehlt.classList.add("weg");
+    b.classList.remove("gewaehlt"); mt.gewaehlt.classList.remove("gewaehlt");
+    mt.gewaehlt = null; mt.gefunden++; punkte(2);
+    $("#matchPaare").textContent = mt.gefunden;
+    if(mt.gefunden === 5) setTimeout(matchStart, 900);
+  } else {
+    const a = mt.gewaehlt;
+    b.classList.add("wackel"); a.classList.add("wackel");
+    setTimeout(()=>{ b.classList.remove("wackel"); a.classList.remove("wackel"); a.classList.remove("gewaehlt"); }, 340);
+    mt.gewaehlt = null; mt.fehler++;
+    $("#matchFehler").textContent = mt.fehler;
+  }
+}
+$("#matchLinks").addEventListener("click", matchKlick);
+$("#matchRechts").addEventListener("click", matchKlick);
+$("#matchNeu").addEventListener("click", matchStart);
+matchStart();
+
+/* ============================================================
+   STECKBRIEF
+   ============================================================ */
+(function sbBauen(){
+  $("#sbFelder").innerHTML = SB_FELDER.map(f=>
+    '<div class="feld"><label for="sb-'+f.k+'">'+f.label+'</label>'+
+    '<input id="sb-'+f.k+'" data-k="'+f.k+'" type="text" value="'+esc(f.wert)+'" autocomplete="off"></div>'
+  ).join("");
+  $("#sbFelder").addEventListener("input", sbBauenText);
+  sbBauenText();
+})();
+function sbWert(k){ const el=$("#sb-"+k); return el ? el.value.trim() : ""; }
+function sbHerkunft(land){
+  const key = land.toLowerCase();
+  return LAND_ARTIKEL[key] ? LAND_ARTIKEL[key] : land;
+}
+function sbSaetze(){
+  const v = k=>sbWert(k);
+  const S = [];
+  const name = v("name") || "…";
+  const alter = v("alter");
+  S.push("Hallo! Ich heiße "+name+(alter ? " und ich bin "+alter+" Jahre alt." : "."));
+  const land = v("land"), geboren = v("geboren"), stadt = v("stadt"), seit = v("seit");
+  if(land && geboren) S.push("Ich komme aus "+sbHerkunft(land)+" und bin in "+geboren+" geboren.");
+  else if(land) S.push("Ich komme aus "+sbHerkunft(land)+".");
+  else if(geboren) S.push("Ich bin in "+geboren+" geboren.");
+  if(stadt && seit) S.push("Seit "+seit+" wohne ich in "+stadt+".");
+  else if(stadt) S.push("Ich wohne in "+stadt+".");
+  const beruf = v("beruf"), firma = v("firma");
+  if(beruf && firma) S.push("Ich bin "+beruf+" und arbeite bei "+firma+".");
+  else if(beruf) S.push("Ich bin "+beruf+".");
+  else if(firma) S.push("Ich arbeite bei "+firma+".");
+  const familie = v("familie");
+  if(familie) S.push("Ich habe "+familie+".");
+  const hobby = v("hobby"), sport = v("sport");
+  if(hobby) S.push("Meine Hobbys sind "+hobby+".");
+  if(sport) S.push("Ich mache "+sport+".");
+  const essen = v("essen"), nichtmag = v("nichtmag");
+  if(essen && nichtmag) S.push("Mein Lieblingsessen ist "+essen+", aber "+nichtmag+" mag ich gar nicht.");
+  else if(essen) S.push("Mein Lieblingsessen ist "+essen+".");
+  else if(nichtmag) S.push(nichtmag+" mag ich gar nicht.");
+  const spr = v("sprachen");
+  if(spr) S.push("Ich spreche "+spr+".");
+  S.push("Und du?");
+  return S;
+}
+function sbBauenText(){
+  const S = sbSaetze();
+  const werte = SB_FELDER.map(f=>sbWert(f.k)).filter(Boolean).sort((a,b)=>b.length-a.length);
+  const html = S.map(s=>{
+    let t = esc(s);
+    werte.forEach(w=>{
+      const e = esc(w);
+      if(e && t.indexOf(e)>-1 && t.indexOf('<span class="h">'+e+'</span>')===-1){
+        t = t.split(e).join('<span class="h">'+e+'</span>');
+      }
+    });
+    return t;
+  }).join(" ");
+  $("#sbText").innerHTML = "<p>"+html+"</p>";
+}
+$("#sbHoeren").addEventListener("click", ()=> sprich(sbSaetze().join(" ")));
+$("#sbKopieren").addEventListener("click", async ()=>{
+  const text = sbSaetze().join(" ");
+  const b = $("#sbKopieren");
+  try{
+    if(navigator.clipboard && navigator.clipboard.writeText) await navigator.clipboard.writeText(text);
+    else { const ta=document.createElement("textarea"); ta.value=text; document.body.appendChild(ta); ta.select(); document.execCommand("copy"); ta.remove(); }
+    b.textContent = "✓ Kopiert";
+  }catch(e){ b.textContent = "Kopieren fehlgeschlagen"; }
+  setTimeout(()=>{ b.textContent = "⧉ Kopieren"; }, 1600);
+});
+
+</script>
+</body>
+</html>

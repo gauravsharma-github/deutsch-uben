@@ -1,0 +1,1701 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0E1116">
+<title>Die A1-Prüfung · Deutsch A1 · Lektion 00</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+
+:root{
+  --beton:#0E1116;
+  --karte:#171B22;
+  --karte-2:#1E232C;
+  --karte-3:#252B35;
+  --tinte:#E9E7E0;
+  --tinte-2:#A4AAB7;
+  --tinte-3:#767D8B;
+  --linie:rgba(190,208,235,.14);
+  --linie-2:rgba(190,208,235,.075);
+  --gelb:#FFC94A;
+  --gelb-weich:rgba(255,201,74,.13);
+  --gelb-tief:#FFD87A;
+  --gelb-rand:rgba(255,201,74,.34);
+  --rot:#FF6E60;
+  --rot-weich:rgba(255,110,96,.13);
+  --gruen:#4FD08C;
+  --gruen-weich:rgba(79,208,140,.12);
+  --stahl:#7FB4EA;
+  --stahl-weich:rgba(127,180,234,.10);
+  --r:10px;
+  --r-gross:18px;
+  --schatten:0 14px 38px rgba(0,0,0,.44);
+  --schatten-klein:0 6px 18px rgba(0,0,0,.34);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth; -webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:'IBM Plex Sans',system-ui,-apple-system,sans-serif;
+  color:var(--tinte);
+  background-color:var(--beton);
+  background-image:
+    radial-gradient(820px 460px at 6% -6%, rgba(255,201,74,.10), transparent 60%),
+    radial-gradient(900px 520px at 102% 1%, rgba(127,180,234,.09), transparent 55%),
+    linear-gradient(rgba(190,208,235,.030) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(190,208,235,.030) 1px, transparent 1px);
+  background-size:100% 100%, 100% 100%, 24px 24px, 24px 24px;
+  background-repeat:no-repeat, no-repeat, repeat, repeat;
+  min-height:100vh;
+  -webkit-font-smoothing:antialiased;
+  line-height:1.5;
+}
+h1,h2,h3,.display{font-family:'Archivo Black',Impact,sans-serif; font-weight:400; letter-spacing:-.02em; line-height:1.04; margin:0}
+.mono{font-family:'IBM Plex Mono',ui-monospace,monospace}
+button{font-family:inherit; color:inherit; cursor:pointer; border:0; background:none}
+input{font-family:inherit; color:inherit}
+:focus-visible{outline:2px solid var(--gelb); outline-offset:3px; border-radius:6px}
+.wrap{max-width:940px; margin:0 auto; padding:0 18px}
+
+/* ============ eyebrow / label ============ */
+.eyebrow{
+  font-family:'IBM Plex Mono',monospace; font-size:11px; font-weight:500;
+  letter-spacing:.16em; text-transform:uppercase; color:var(--tinte-3);
+}
+.marker{
+  background:linear-gradient(180deg, transparent 44%, var(--gelb) 44%, var(--gelb) 94%, transparent 94%);
+  color:var(--beton); padding:0 3px; font-weight:600;
+}
+
+/* ============ header ============ */
+header.site{padding:36px 0 0}
+.kopf{display:flex; gap:20px; align-items:flex-start; justify-content:space-between; flex-wrap:wrap}
+.titelblock{flex:1 1 340px; min-width:280px; display:flex; flex-direction:column; align-items:flex-start}
+.zurueck{
+  display:inline-flex; align-items:center; gap:8px; margin-bottom:16px; padding:7px 15px;
+  font-size:12.5px; font-weight:500; background:var(--karte-2); border:1px solid var(--linie);
+  border-radius:100px; color:var(--tinte-2); text-decoration:none; transition:all .16s;
+}
+.zurueck:hover{background:var(--karte-3); color:var(--tinte)}
+.lektionsnr{
+  display:inline-flex; align-items:center; gap:10px; margin-bottom:14px;
+  background:var(--gelb-weich); border:1px solid var(--gelb-rand);
+  padding:5px 12px; border-radius:100px;
+}
+.lektionsnr b{font-family:'IBM Plex Mono',monospace; font-size:11px; font-weight:600; letter-spacing:.14em; color:var(--gelb)}
+.lektionsnr .eyebrow{color:var(--tinte-2)}
+h1{font-size:clamp(34px,7.4vw,60px)}
+h1 .zeile2{display:block; color:var(--stahl); opacity:.92}
+.untertitel{margin:14px 0 0; color:var(--tinte-2); font-size:15px; max-width:52ch}
+.untertitel em{color:var(--tinte); font-style:italic}
+.xpbox{
+  flex:0 0 auto; background:var(--karte); border:1px solid var(--linie);
+  border-radius:var(--r-gross); padding:13px 18px; box-shadow:var(--schatten-klein);
+  text-align:right; min-width:112px;
+}
+.xpbox .zahl{font-family:'Archivo Black',sans-serif; font-size:28px; line-height:1; display:block; color:var(--gelb)}
+.xpbox .eyebrow{display:block; margin-top:4px}
+
+/* ============ tabs ============ */
+.tableiste{position:sticky; top:0; z-index:40; margin:28px 0 0; background:rgba(14,17,22,.90); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px)}
+.tabs{display:flex; gap:3px; overflow-x:auto; border-bottom:1px solid var(--linie); padding-top:8px; scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{
+  flex:0 0 auto; padding:11px 15px 12px; font-size:13.5px; font-weight:500; color:var(--tinte-2);
+  border-radius:var(--r) var(--r) 0 0; position:relative;
+  white-space:nowrap; transition:background .16s, color .16s;
+}
+.tabs button::after{
+  content:""; position:absolute; left:12px; right:12px; bottom:0; height:2px;
+  background:var(--gelb); border-radius:2px; transform:scaleX(0); transition:transform .2s ease;
+}
+.tabs button:hover{background:var(--karte); color:var(--tinte)}
+.tabs button.on{background:var(--karte); color:var(--tinte)}
+.tabs button.on::after{transform:scaleX(1)}
+.tabs button .ic{margin-right:7px; opacity:.9}
+.panel{display:none; padding:32px 0 90px; animation:auf .3s ease}
+.panel.on{display:block}
+@keyframes auf{from{opacity:0; transform:translateY(8px)} to{opacity:1; transform:none}}
+
+/* ============ generic bits ============ */
+.abschnitt-kopf{display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; margin:0 0 18px}
+.abschnitt-kopf h2{font-size:clamp(20px,3.4vw,26px)}
+.hinweis{font-size:13.5px; color:var(--tinte-2)}
+.hinweis .mono{color:var(--gelb-tief)}
+.karte{background:var(--karte); border:1px solid var(--linie); border-radius:var(--r-gross); box-shadow:var(--schatten)}
+.knopf{
+  display:inline-flex; align-items:center; gap:8px; padding:10px 17px; font-size:13.5px; font-weight:600;
+  background:var(--karte-2); border:1px solid var(--linie); border-radius:100px;
+  transition:transform .12s, background .16s, border-color .16s;
+}
+.knopf:hover{background:var(--karte-3); border-color:var(--linie); transform:translateY(-1px)}
+.knopf:active{transform:translateY(0)}
+.knopf.voll{background:var(--gelb); border-color:var(--gelb); color:var(--beton)}
+.knopf.voll:hover{background:var(--gelb-tief); border-color:var(--gelb-tief)}
+.knopf.klein{padding:7px 13px; font-size:12.5px}
+.hoeren{
+  flex:0 0 auto; width:30px; height:30px; border-radius:50%; border:1px solid var(--linie);
+  background:var(--karte-2); display:inline-flex; align-items:center; justify-content:center;
+  font-size:13px; line-height:1; transition:background .16s, border-color .16s, transform .14s;
+}
+.hoeren:hover{background:var(--gelb); border-color:var(--gelb); transform:scale(1.1)}
+.hoeren.klingt{background:var(--gelb); border-color:var(--gelb)}
+.chips{display:flex; gap:8px; flex-wrap:wrap}
+.chip{
+  padding:7px 14px; font-size:12.5px; font-weight:500; border:1px solid var(--linie);
+  background:var(--karte); border-radius:100px; color:var(--tinte-2); transition:all .16s;
+}
+.chip:hover{background:var(--karte-2); color:var(--tinte)}
+.chip.on{background:var(--gelb); border-color:var(--gelb); color:var(--beton); font-weight:600}
+
+/* ============ LERNEN ============ */
+.intro-notiz{
+  padding:20px 22px; margin:0 0 28px; border:1px solid var(--linie); border-left:3px solid var(--gelb);
+  background:var(--karte); border-radius:var(--r-gross); box-shadow:var(--schatten-klein);
+}
+.intro-notiz p{margin:9px 0 0; font-size:14.5px; color:var(--tinte-2)}
+.intro-notiz p:first-of-type{margin-top:7px}
+.intro-notiz b{color:var(--tinte)}
+.frageliste{display:flex; flex-direction:column; gap:16px}
+.fragekarte{overflow:hidden; scroll-margin-top:70px; transition:border-color .18s}
+.fragekarte:hover{border-color:rgba(190,208,235,.22)}
+.fk-kopf{display:flex; align-items:stretch; border-bottom:1px solid var(--linie-2); background:var(--karte-2)}
+.fk-nr{
+  flex:0 0 56px; display:flex; align-items:center; justify-content:center;
+  font-family:'Archivo Black',sans-serif; font-size:17px;
+  background:var(--gelb); color:var(--beton);
+}
+.fk-frage{flex:1 1 auto; padding:14px 16px; display:flex; align-items:center; gap:11px; flex-wrap:wrap}
+.fk-frage .de{font-family:'Archivo Black',sans-serif; font-size:clamp(17px,3vw,21px)}
+.fk-frage .en{font-size:13px; color:var(--tinte-2); width:100%; margin-top:-2px}
+.fk-koerper{padding:15px 16px 17px}
+.antwort{display:flex; align-items:flex-start; gap:11px; padding:9px 0; border-bottom:1px solid var(--linie-2)}
+.antwort:last-of-type{border-bottom:0}
+.antwort .txt{flex:1 1 auto}
+.antwort .a-de{font-size:15px; font-weight:500}
+.antwort .a-en{font-size:12.5px; color:var(--tinte-3); margin-top:2px}
+.regel{
+  margin:15px 0 0; padding:14px 16px; background:var(--stahl-weich); border-radius:var(--r);
+  border:1px solid rgba(127,180,234,.18); font-size:13.5px; color:var(--tinte-2); line-height:1.6;
+}
+.regel b{color:var(--tinte)}
+.regel .kopfzeile{display:block; font-family:'IBM Plex Mono',monospace; font-size:10.5px; font-weight:600; letter-spacing:.15em; text-transform:uppercase; color:var(--stahl); margin-bottom:6px}
+.regel code{font-family:'IBM Plex Mono',monospace; background:rgba(255,255,255,.06); color:var(--tinte); padding:2px 6px; border-radius:5px; font-size:12.5px; border:1px solid var(--linie-2)}
+.regel code b{color:var(--gelb-tief)}
+
+/* ============ KARTEN ============ */
+.steuerung{display:flex; gap:9px; flex-wrap:wrap; align-items:center; margin-bottom:16px}
+.fortschritt{height:4px; background:var(--karte-2); border-radius:100px; overflow:hidden; margin:2px 0 18px}
+.fortschritt i{display:block; height:100%; background:var(--gelb); width:0; transition:width .35s}
+.fc-buehne{perspective:1400px; margin:0 auto 18px; max-width:620px}
+.fc-karte{
+  position:relative; width:100%; min-height:248px; cursor:pointer;
+  transform-style:preserve-3d; transition:transform .55s cubic-bezier(.4,.1,.2,1);
+}
+.fc-karte.um{transform:rotateY(180deg)}
+.fc-seite{
+  position:absolute; inset:0; backface-visibility:hidden; -webkit-backface-visibility:hidden;
+  display:flex; flex-direction:column; align-items:center; justify-content:center; gap:12px;
+  padding:28px 26px; text-align:center;
+  background:var(--karte); border:1px solid var(--linie); border-radius:var(--r-gross);
+  box-shadow:var(--schatten);
+}
+.fc-rueck{transform:rotateY(180deg); background:#1D1E18; border-color:var(--gelb-rand)}
+.fc-seite .kat{position:absolute; top:14px; left:16px}
+.fc-seite .tipp{position:absolute; bottom:13px; right:16px; font-size:10.5px; color:var(--tinte-3)}
+.fc-text{font-family:'Archivo Black',sans-serif; font-size:clamp(20px,4.3vw,29px); line-height:1.16}
+.fc-rueck .fc-text{color:var(--gelb-tief)}
+.fc-neben{font-size:13.5px; color:var(--tinte-2); max-width:44ch}
+.fc-note{
+  font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--gelb-tief);
+  background:var(--gelb-weich); border:1px solid var(--gelb-rand); padding:5px 10px; border-radius:6px;
+}
+.bewerten{display:flex; gap:10px; justify-content:center; flex-wrap:wrap}
+.leer{text-align:center; padding:44px 20px; color:var(--tinte-2)}
+
+/* ============ QUIZ ============ */
+.q-karte{padding:24px 22px; max-width:660px; margin:0 auto}
+.q-satz{font-size:clamp(17px,3.2vw,22px); font-weight:600; line-height:1.5; margin:8px 0 5px}
+.q-satz .luecke{
+  display:inline-block; min-width:76px; border-bottom:2px solid var(--gelb);
+  text-align:center; font-family:'IBM Plex Mono',monospace; color:var(--gelb-tief);
+}
+.q-en{font-size:13px; color:var(--tinte-3); margin-bottom:18px}
+.opts{display:grid; gap:9px}
+.opt{
+  text-align:left; padding:13px 15px; font-size:14.5px; font-weight:500;
+  background:var(--karte-2); border:1px solid var(--linie); border-radius:var(--r);
+  display:flex; align-items:center; gap:12px; transition:all .14s;
+}
+.opt:hover:not(.aus){border-color:var(--gelb-rand); background:var(--karte-3)}
+.opt .buchst{
+  flex:0 0 25px; height:25px; border-radius:6px; background:var(--karte-3); border:1px solid var(--linie);
+  display:flex; align-items:center; justify-content:center;
+  font-family:'IBM Plex Mono',monospace; font-size:12px; font-weight:600; color:var(--tinte-2);
+}
+.opt.richtig{background:var(--gruen-weich); border-color:rgba(79,208,140,.45)}
+.opt.richtig .buchst{background:var(--gruen); color:var(--beton); border-color:var(--gruen)}
+.opt.falsch{background:var(--rot-weich); border-color:rgba(255,110,96,.45)}
+.opt.falsch .buchst{background:var(--rot); color:var(--beton); border-color:var(--rot)}
+.opt.aus{cursor:default}
+.rueckmeldung{display:none; margin-top:16px; padding:14px 16px; border-radius:var(--r); font-size:14px; border:1px solid; color:var(--tinte-2); line-height:1.6}
+.rueckmeldung.zeig{display:block}
+.rueckmeldung.gut{background:var(--gruen-weich); border-color:rgba(79,208,140,.32)}
+.rueckmeldung.schlecht{background:var(--rot-weich); border-color:rgba(255,110,96,.32)}
+.rueckmeldung b{color:var(--tinte)}
+.rueckmeldung > b:first-child{display:block; margin-bottom:5px}
+.rueckmeldung code{font-family:'IBM Plex Mono',monospace; background:rgba(255,255,255,.06); color:var(--tinte); padding:2px 6px; border-radius:5px; font-size:12.5px}
+.rueckmeldung code{color:var(--gelb-tief)}
+.fuss{display:flex; justify-content:space-between; align-items:center; gap:12px; margin-top:18px; flex-wrap:wrap}
+.punkte{font-family:'IBM Plex Mono',monospace; font-size:12.5px; color:var(--tinte-3)}
+
+/* ============ DRILL ============ */
+.drillbox{max-width:600px; margin:0 auto; text-align:center}
+.drill-frage{
+  padding:34px 24px; margin-bottom:14px; background:var(--karte);
+  border:1px solid var(--linie); border-radius:var(--r-gross); box-shadow:var(--schatten);
+}
+.drill-frage .satz{font-family:'Archivo Black',sans-serif; font-size:clamp(19px,4vw,27px); line-height:1.2}
+.drill-frage .satz em{font-style:normal; color:var(--gelb); border-bottom:3px solid var(--gelb-rand)}
+.drill-frage .hilf{font-size:13px; color:var(--tinte-3); margin-top:11px}
+.grossopts{display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:10px}
+.grossopt{
+  padding:18px 12px; font-family:'Archivo Black',sans-serif; font-size:16px;
+  background:var(--karte-2); border:1px solid var(--linie); border-radius:var(--r);
+  transition:all .14s;
+}
+.grossopt:hover{background:var(--karte-3); border-color:var(--gelb-rand); transform:translateY(-2px)}
+.grossopt.richtig{background:var(--gruen); border-color:var(--gruen); color:var(--beton); transform:none}
+.grossopt.falsch{background:var(--rot); border-color:var(--rot); color:var(--beton); transform:none}
+.streifen{display:flex; justify-content:center; gap:24px; margin-top:18px; font-family:'IBM Plex Mono',monospace; font-size:12.5px; color:var(--tinte-3)}
+.streifen b{color:var(--gelb); font-size:15px}
+
+/* ============ TIPPEN ============ */
+.tippbox{max-width:640px; margin:0 auto; padding:26px 22px}
+.tipp-en{font-size:clamp(18px,3.4vw,24px); font-weight:600; margin-bottom:6px}
+.tipp-hilf{font-size:12.5px; color:var(--tinte-3); margin-bottom:16px}
+.tippfeld{
+  width:100%; padding:15px 16px; font-size:17px; font-weight:500;
+  background:var(--karte-2); border:1px solid var(--linie); border-radius:var(--r);
+  transition:border-color .16s, background .16s;
+}
+.tippfeld::placeholder{color:var(--tinte-3)}
+.tippfeld:focus{outline:none; border-color:var(--gelb); background:var(--karte-3)}
+.tippfeld.gut{border-color:var(--gruen); background:var(--gruen-weich)}
+.tippfeld.schlecht{border-color:var(--rot); background:var(--rot-weich)}
+.umlaute{display:flex; gap:7px; margin-top:10px; flex-wrap:wrap}
+.umlaute button{
+  width:38px; height:36px; border:1px solid var(--linie); border-radius:var(--r);
+  background:var(--karte-2); font-size:15px; font-weight:600; transition:all .14s;
+}
+.umlaute button:hover{background:var(--gelb); border-color:var(--gelb); color:var(--beton)}
+
+/* ============ ZUORDNEN ============ */
+.matchgitter{display:grid; grid-template-columns:1fr 1fr; gap:12px; max-width:680px; margin:0 auto}
+.spalte{display:flex; flex-direction:column; gap:10px}
+.spalte h3{font-family:'IBM Plex Mono',monospace; font-size:11px; font-weight:500; letter-spacing:.15em; text-transform:uppercase; color:var(--tinte-3); text-align:center; margin-bottom:2px}
+.kachel{
+  padding:14px 13px; font-size:14px; font-weight:500; text-align:left; line-height:1.35;
+  background:var(--karte); border:1px solid var(--linie); border-radius:var(--r);
+  transition:all .14s; min-height:54px;
+}
+.kachel:hover:not(.weg){background:var(--karte-2); border-color:var(--gelb-rand)}
+.kachel.gewaehlt{background:var(--gelb); border-color:var(--gelb); color:var(--beton); font-weight:600}
+.kachel.weg{opacity:.22; cursor:default; border-style:dashed}
+.kachel.wackel{animation:wackel .34s}
+@keyframes wackel{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+
+/* ============ STECKBRIEF ============ */
+.sb-lauf{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:24px; align-items:start}
+.sb-blatt{
+  background:var(--karte); border:1px solid var(--linie); border-radius:var(--r-gross);
+  box-shadow:var(--schatten); overflow:hidden;
+}
+.sb-kopf{background:var(--karte-2); border-bottom:1px solid var(--linie); padding:15px 20px; display:flex; align-items:center; justify-content:space-between; gap:10px}
+.sb-kopf .display{font-size:19px; color:var(--gelb); letter-spacing:.04em}
+.sb-felder{padding:18px 20px 22px}
+.feld{display:flex; align-items:baseline; gap:12px; padding:8px 0; border-bottom:1px solid var(--linie-2)}
+.feld:last-child{border-bottom:0}
+.feld label{
+  flex:0 0 108px; font-family:'IBM Plex Mono',monospace; font-size:10.5px; font-weight:500;
+  letter-spacing:.1em; text-transform:uppercase; color:var(--tinte-3);
+}
+.feld input{
+  flex:1 1 auto; min-width:0; border:0; border-bottom:1px solid transparent; background:transparent;
+  font-size:15px; font-weight:500; padding:4px 3px; border-radius:3px 3px 0 0;
+}
+.feld input:hover{border-bottom-color:var(--linie)}
+.feld input:focus{outline:none; border-bottom-color:var(--gelb); background:var(--gelb-weich)}
+.sb-ausgabe{
+  background:var(--karte); border:1px solid var(--linie); border-radius:var(--r-gross);
+  padding:22px; box-shadow:var(--schatten); position:sticky; top:80px;
+}
+.sb-ausgabe .eyebrow{margin-bottom:12px; display:block}
+#sbText{font-size:16px; line-height:1.85; color:var(--tinte-2)}
+#sbText .h{background:var(--gelb-weich); color:var(--gelb-tief); border-bottom:1px solid var(--gelb-rand); padding:1px 3px; border-radius:3px}
+#sbText p{margin:0}
+.sb-aktionen{display:flex; gap:10px; flex-wrap:wrap; margin-top:18px; padding-top:16px; border-top:1px solid var(--linie-2)}
+.sb-tipp{margin-top:16px; font-size:12.5px; color:var(--tinte-3); line-height:1.6}
+
+/* ============ footer ============ */
+footer.site{border-top:1px solid var(--linie); padding:24px 0 48px; margin-top:20px}
+footer.site .zeile{display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; font-size:12.5px; color:var(--tinte-3)}
+footer.site em{color:var(--tinte-2)}
+footer.site .mono{color:var(--gelb-tief)}
+
+@media (max-width:760px){
+  .sb-lauf{grid-template-columns:1fr}
+  .sb-ausgabe{position:static}
+  .matchgitter{gap:9px}
+  .kachel{font-size:13px; padding:12px 11px; min-height:50px}
+  .fk-nr{flex-basis:44px; font-size:15px}
+  .xpbox{min-width:0; padding:10px 14px}
+  .xpbox .zahl{font-size:23px}
+  .feld{flex-wrap:wrap; gap:2px}
+  .feld label{flex-basis:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms !important; transition-duration:.01ms !important}
+}
+
+
+/* ============ Kann-Check ============ */
+.chk-kopf{display:flex; align-items:center; gap:20px; padding:20px 22px; margin-bottom:16px;
+  background:var(--karte); border:1px solid var(--linie); border-radius:var(--r-gross); box-shadow:var(--schatten); flex-wrap:wrap}
+.chk-ring{flex:0 0 auto; width:78px; height:78px; border-radius:50%; display:flex; align-items:center; justify-content:center;
+  background:conic-gradient(var(--gelb) 0%, var(--karte-2) 0); position:relative}
+.chk-ring::after{content:""; position:absolute; inset:7px; border-radius:50%; background:var(--karte)}
+.chk-ring span{position:relative; z-index:1; font-family:'Archivo Black',sans-serif; font-size:18px; color:var(--gelb)}
+.chk-kopf .txt{flex:1 1 220px; min-width:0}
+.chk-kopf .txt b{display:block; font-size:15.5px}
+.chk-warn{font-size:12px; color:var(--tinte-3)}
+
+.chk-uebersicht{display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:9px; margin-bottom:20px}
+.chk-u-karte{display:flex; flex-direction:column; align-items:flex-start; gap:3px; padding:13px 15px; text-align:left;
+  background:var(--karte); border:1px solid var(--linie); border-radius:var(--r); transition:all .15s}
+.chk-u-karte:hover{background:var(--karte-2); border-color:var(--gelb-rand)}
+.chk-u-karte.on{border-color:var(--gelb); background:var(--karte-2)}
+.chk-u-karte .ic{font-size:16px}
+.chk-u-karte .nm{font-size:13.5px; font-weight:600}
+.chk-u-karte .zz{font-family:'IBM Plex Mono',monospace; font-size:11px; color:var(--tinte-3)}
+.chk-u-karte .bar{display:block; width:100%; height:3px; margin-top:6px; background:var(--karte-3); border-radius:100px; overflow:hidden}
+.chk-u-karte .bar i{display:block; height:100%; background:var(--gelb); transition:width .3s}
+
+.chk-sektion{margin-bottom:30px}
+.chk-sk{display:flex; align-items:baseline; gap:11px; flex-wrap:wrap; padding-bottom:11px; margin-bottom:4px; border-bottom:1px solid var(--linie)}
+.chk-sk .ic{font-size:18px}
+.chk-sk h3{font-size:19px}
+.chk-sk .zaehler{font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--gelb); margin-left:auto}
+.chk-hinweis{font-size:13.5px; color:var(--tinte-3); line-height:1.6; margin:0 0 16px}
+
+.chk-item{display:flex; align-items:flex-start; gap:9px; border-top:1px solid var(--linie-2)}
+.chk-item.weg{display:none}
+.chk-toggle{flex:1 1 auto; display:flex; align-items:flex-start; gap:11px; padding:9px 0; text-align:left; min-width:0}
+.chk-item .txt{flex:1 1 auto; font-size:14px; color:var(--tinte-2); line-height:1.55}
+.chk-item.an .txt{color:var(--tinte-3); text-decoration:line-through; text-decoration-color:var(--linie)}
+.chk-item:hover .kann-box{border-color:var(--gelb)}
+.chk-lek{flex:0 0 auto; align-self:center; font-family:'IBM Plex Mono',monospace; font-size:10.5px; font-weight:500;
+  color:var(--gelb-tief); background:var(--gelb-weich); border:1px solid var(--gelb-rand);
+  padding:3px 8px; border-radius:100px; text-decoration:none; white-space:nowrap; transition:all .15s}
+.chk-lek:hover{background:var(--gelb); color:var(--beton); border-color:var(--gelb)}
+.kann-gruppe.weg{display:none}
+
+/* ============ Prüfungs-Kapitel ============ */
+.fakten{display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:0 26px; margin-bottom:6px}
+.fakt{display:flex; gap:12px; padding:10px 0; border-bottom:1px solid var(--linie-2)}
+.fakt dt{flex:0 0 120px; font-family:'IBM Plex Mono',monospace; font-size:10.5px; font-weight:500; letter-spacing:.09em; text-transform:uppercase; color:var(--tinte-3); padding-top:3px}
+.fakt dd{flex:1 1 auto; margin:0; font-size:14.5px; font-weight:500}
+
+.punktleiste{display:flex; gap:4px; margin:22px 0 8px; border-radius:var(--r); overflow:hidden}
+.pl-teil{flex:1 1 0; padding:13px 10px; text-align:center; background:var(--karte-2); border:1px solid var(--linie)}
+.pl-teil b{display:block; font-family:'Archivo Black',sans-serif; font-size:19px; color:var(--gelb)}
+.pl-teil span{display:block; font-size:11.5px; color:var(--tinte-3); margin-top:3px}
+.pl-hinweis{font-size:12.5px; color:var(--tinte-3); text-align:center}
+
+.noten{display:flex; flex-direction:column; gap:6px; margin-top:6px}
+.note{display:flex; align-items:center; gap:14px; padding:11px 15px; border-radius:var(--r); background:var(--karte-2); border:1px solid var(--linie)}
+.note .p{font-family:'IBM Plex Mono',monospace; font-size:13px; font-weight:600; flex:0 0 76px}
+.note .n{font-size:14.5px; font-weight:600; flex:1 1 auto}
+.note .balken{flex:0 0 92px; height:6px; background:var(--beton); border-radius:100px; overflow:hidden}
+.note .balken i{display:block; height:100%; background:var(--gruen)}
+.note.durch{border-color:rgba(255,110,96,.4); background:var(--rot-weich)}
+.note.durch .balken i{background:var(--rot)}
+
+.regelkarten{display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:12px}
+.regelkarte{padding:16px 18px; background:var(--karte); border:1px solid var(--linie); border-left:3px solid var(--gelb); border-radius:var(--r)}
+.regelkarte b{display:block; font-size:14.5px; margin-bottom:5px}
+.regelkarte p{margin:0; font-size:13.5px; color:var(--tinte-2); line-height:1.6}
+
+.modul{margin-bottom:18px; overflow:hidden; scroll-margin-top:74px}
+.mod-kopf{display:flex; align-items:center; gap:14px; padding:16px 20px; background:var(--karte-2); border-bottom:1px solid var(--linie)}
+.mod-icon{font-size:24px; line-height:1}
+.mod-titel{flex:1 1 auto; min-width:0}
+.mod-titel h3{font-size:20px}
+.mod-titel span{font-size:12.5px; color:var(--tinte-3)}
+.mod-zahlen{flex:0 0 auto; text-align:right; font-family:'IBM Plex Mono',monospace; font-size:11.5px; color:var(--tinte-3); line-height:1.6}
+.mod-zahlen b{color:var(--gelb); font-size:14px}
+.mod-koerper{padding:18px 20px 20px}
+.mod-ziel{font-size:14.5px; color:var(--tinte-2); line-height:1.65; margin:0 0 6px}
+.mod-aufbau{font-size:13px; color:var(--tinte-3); line-height:1.6; margin:0 0 16px}
+.teil{padding:14px 0; border-top:1px solid var(--linie-2)}
+.teil-kopf{display:flex; align-items:baseline; gap:11px; flex-wrap:wrap; margin-bottom:7px}
+.teil-nr{font-family:'IBM Plex Mono',monospace; font-size:10.5px; font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:var(--beton); background:var(--gelb); padding:3px 9px; border-radius:100px}
+.teil-kopf h4{font-family:'Archivo Black',sans-serif; font-weight:400; font-size:15.5px; margin:0}
+.teil-meta{font-family:'IBM Plex Mono',monospace; font-size:11px; color:var(--tinte-3); margin-left:auto}
+.teil p{margin:0 0 5px; font-size:13.5px; color:var(--tinte-2); line-height:1.65}
+.teil .form{color:var(--tinte-2)}
+.teil .form b{color:var(--tinte)}
+.hoermal{display:inline-block; font-family:'IBM Plex Mono',monospace; font-size:10.5px; padding:2px 8px; border-radius:100px; margin-top:4px}
+.hoermal.zwei{background:var(--gruen-weich); color:var(--gruen); border:1px solid rgba(79,208,140,.35)}
+.hoermal.eins{background:var(--rot-weich); color:var(--rot); border:1px solid rgba(255,110,96,.35)}
+.mod-bewertung{margin-top:16px; padding:14px 16px; background:var(--stahl-weich); border:1px solid rgba(127,180,234,.18); border-radius:var(--r)}
+.mod-bewertung .kopfzeile{display:block; font-family:'IBM Plex Mono',monospace; font-size:10.5px; font-weight:600; letter-spacing:.15em; text-transform:uppercase; color:var(--stahl); margin-bottom:7px}
+.mod-bewertung li{font-size:13px; color:var(--tinte-2); line-height:1.6; margin-bottom:5px}
+.mod-bewertung ul{margin:0; padding-left:18px}
+.mod-tipp{margin-top:12px; padding:13px 16px; background:var(--gelb-weich); border:1px solid var(--gelb-rand); border-radius:var(--r); font-size:13.5px; color:var(--tinte-2); line-height:1.6}
+.mod-tipp b{color:var(--gelb-tief)}
+
+.sprungmarken{display:flex; gap:8px; flex-wrap:wrap; margin-bottom:20px}
+
+.inv-gitter{display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:12px}
+.inv-karte{padding:16px 18px; background:var(--karte); border:1px solid var(--linie); border-radius:var(--r-gross)}
+.inv-karte h4{font-family:'Archivo Black',sans-serif; font-weight:400; font-size:15px; margin:0 0 2px}
+.inv-karte .en{font-size:11.5px; color:var(--tinte-3); margin-bottom:10px}
+.inv-karte ul{margin:0; padding:0; list-style:none}
+.inv-karte li{font-size:13.5px; color:var(--tinte-2); padding:4px 0 4px 15px; position:relative; line-height:1.5}
+.inv-karte li::before{content:"·"; position:absolute; left:3px; color:var(--gelb); font-weight:700}
+.inv-nr{float:right; font-family:'IBM Plex Mono',monospace; font-size:11px; color:var(--tinte-3)}
+
+.gram-gruppe{margin-bottom:14px}
+.gram-gruppe h4{font-family:'Archivo Black',sans-serif; font-weight:400; font-size:16px; margin:0 0 9px; color:var(--gelb)}
+.gram-zeile{display:flex; gap:14px; padding:9px 0; border-bottom:1px solid var(--linie-2); flex-wrap:wrap}
+.gram-zeile .s{flex:1 1 240px; font-size:14px; font-weight:500}
+.gram-zeile .b{flex:1 1 240px; font-family:'IBM Plex Mono',monospace; font-size:12.5px; color:var(--gelb-tief)}
+
+.wg-zeile{display:flex; gap:14px; padding:10px 0; border-bottom:1px solid var(--linie-2); flex-wrap:wrap}
+.wg-zeile .n{flex:0 0 190px; font-size:14px; font-weight:600}
+.wg-zeile .d{flex:1 1 260px; font-size:13.5px; color:var(--tinte-2); line-height:1.6}
+
+.kann-kopf{display:flex; align-items:center; gap:18px; padding:18px 20px; margin-bottom:18px; background:var(--karte); border:1px solid var(--linie); border-radius:var(--r-gross); box-shadow:var(--schatten); flex-wrap:wrap}
+.kann-zahl{font-family:'Archivo Black',sans-serif; font-size:38px; line-height:1; color:var(--gelb)}
+.kann-kopf .txt{flex:1 1 200px}
+.kann-kopf .txt b{display:block; font-size:15px}
+.kann-kopf .txt span{font-size:13px; color:var(--tinte-3)}
+.kann-gruppe{margin-bottom:16px; padding:16px 18px; background:var(--karte); border:1px solid var(--linie); border-radius:var(--r-gross)}
+.kann-gruppe .gk{display:flex; align-items:baseline; gap:11px; margin-bottom:10px; flex-wrap:wrap}
+.kann-gruppe h4{font-family:'Archivo Black',sans-serif; font-weight:400; font-size:16px; margin:0}
+.kann-gruppe .zaehler{font-family:'IBM Plex Mono',monospace; font-size:11.5px; color:var(--tinte-3); margin-left:auto}
+.kann-item{display:flex; align-items:flex-start; gap:11px; padding:9px 0; border-top:1px solid var(--linie-2); cursor:pointer; text-align:left; width:100%}
+.kann-box{
+  flex:0 0 20px; width:20px; height:20px; border-radius:5px; border:1.5px solid var(--linie);
+  background:var(--karte-2); display:flex; align-items:center; justify-content:center;
+  font-size:12px; color:transparent; transition:all .15s; margin-top:1px;
+}
+.kann-item.an .kann-box{background:var(--gruen); border-color:var(--gruen); color:var(--beton)}
+.kann-item .txt{flex:1 1 auto; font-size:14px; color:var(--tinte-2); line-height:1.55}
+.kann-item.an .txt{color:var(--tinte-3); text-decoration:line-through; text-decoration-color:var(--linie)}
+.kann-item:hover .kann-box{border-color:var(--gelb)}
+
+.ablauf{display:flex; flex-direction:column; gap:12px}
+.ab-schritt{padding:16px 18px; background:var(--karte); border:1px solid var(--linie); border-radius:var(--r-gross)}
+.ab-phase{display:inline-block; font-family:'IBM Plex Mono',monospace; font-size:10.5px; font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:var(--beton); background:var(--gelb); padding:3px 10px; border-radius:100px; margin-bottom:11px}
+.ab-zeile{display:flex; gap:12px; padding:8px 0; align-items:flex-start}
+.ab-wer{flex:0 0 74px; font-family:'IBM Plex Mono',monospace; font-size:10.5px; letter-spacing:.06em; text-transform:uppercase; color:var(--tinte-3); padding-top:3px}
+.ab-was{flex:1 1 auto; font-size:14px; line-height:1.6}
+.ab-zeile.pr .ab-was{color:var(--tinte-2); font-style:italic}
+.ab-zeile.du .ab-was{color:var(--gelb-tief); font-weight:500}
+.ab-hinweis{margin-top:9px; padding-top:10px; border-top:1px solid var(--linie-2); font-size:12.5px; color:var(--tinte-3); line-height:1.6}
+
+.quelle{margin-top:26px; padding:15px 18px; background:var(--karte-2); border:1px solid var(--linie); border-radius:var(--r); font-size:12.5px; color:var(--tinte-3); line-height:1.65}
+.quelle a{color:var(--stahl)}
+.quelle b{color:var(--tinte-2)}
+
+@media (max-width:640px){
+  .punktleiste{flex-wrap:wrap}
+  .pl-teil{flex:1 1 44%}
+  .fakt dt{flex-basis:96px}
+  .mod-zahlen{display:none}
+}
+
+
+/* ============ Sprachumschalter ============ */
+.sprachwahl{display:inline-flex; gap:2px; padding:3px; background:var(--karte-2); border:1px solid var(--linie); border-radius:100px}
+.sprachwahl button{
+  padding:5px 14px; font-family:'IBM Plex Mono',monospace; font-size:11px; font-weight:600;
+  letter-spacing:.1em; color:var(--tinte-3); border-radius:100px; transition:all .16s;
+}
+.sprachwahl button.on{background:var(--gelb); color:var(--beton)}
+.sprachwahl button:not(.on):hover{color:var(--tinte)}
+.kopf-rechts{flex:0 0 auto; display:flex; flex-direction:column; align-items:flex-end; gap:10px}
+
+/* ============ A1 → A2 ============ */
+.wandel{display:flex; flex-direction:column; gap:2px}
+.wandel-zeile{
+  display:grid; grid-template-columns:1fr 24px 1fr; gap:10px; align-items:center;
+  padding:12px 16px; background:var(--karte); border:1px solid var(--linie); border-radius:var(--r);
+  position:relative;
+}
+.wandel-zeile .wl{font-size:13.5px; color:var(--tinte-3); text-align:right}
+.wandel-zeile .wp{text-align:center; color:var(--gelb); font-size:15px}
+.wandel-zeile .wr{font-size:13.5px; font-weight:600; color:var(--tinte)}
+.wandel-zeile .ww{
+  position:absolute; top:-8px; left:16px; font-family:'IBM Plex Mono',monospace; font-size:9.5px;
+  font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:var(--tinte-3);
+  background:var(--beton); padding:0 6px;
+}
+.wandel-kopf{display:grid; grid-template-columns:1fr 24px 1fr; gap:10px; padding:0 16px 8px; }
+.wandel-kopf span{font-family:'Archivo Black',sans-serif; font-size:13px; color:var(--tinte-3)}
+.wandel-kopf .l{text-align:right}
+.wandel-kopf .r{color:var(--gelb)}
+@media (max-width:620px){
+  .wandel-zeile, .wandel-kopf{grid-template-columns:1fr; gap:4px}
+  .wandel-zeile .wl{text-align:left}
+  .wandel-zeile .wp{text-align:left}
+  .wandel-kopf{display:none}
+}
+
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap kopf">
+    <div class="titelblock">
+      <a class="zurueck" href="index.html" data-bi="← Alle Lektionen||← All chapters">← Alle Lektionen</a>
+      <div class="lektionsnr"><b>LEKTION 00</b><span class="eyebrow">Deutsch A1</span></div>
+      <h1 id="hTitel"></h1>
+      <p class="untertitel" id="hUnter"></p>
+    </div>
+    <div class="kopf-rechts">
+      <div class="sprachwahl" id="sprache">
+        <button data-lang="de" class="on">DE</button>
+        <button data-lang="en">EN</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="tableiste">
+  <div class="wrap">
+    <nav class="tabs" id="tabs" role="tablist">
+      <button class="on" data-tab="ueberblick" role="tab"><span class="ic">📋</span><span data-bi="Überblick||Overview">Überblick</span></button>
+      <button data-tab="module" role="tab"><span class="ic">🎧</span><span data-bi="Die vier Module||The four modules">Die vier Module</span></button>
+      <button data-tab="themen" role="tab"><span class="ic">📚</span><span data-bi="Themen||Topics">Themen</span></button>
+      <button data-tab="grammatik" role="tab"><span class="ic">🔤</span><span data-bi="Grammatik||Grammar">Grammatik</span></button>
+      <button data-tab="kann" role="tab"><span class="ic">✅</span><span data-bi="Kann-Check||Can-do check">Kann-Check</span></button>
+      <button data-tab="pruefungstag" role="tab"><span class="ic">🗣️</span><span data-bi="Prüfungstag||Exam day">Prüfungstag</span></button>
+    </nav>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <section class="panel on" id="panel-ueberblick">
+    <div class="intro-notiz">
+      <span class="eyebrow" data-bi="Was diese Prüfung ist||What this exam is">Was diese Prüfung ist</span>
+      <p id="hIntro1"></p>
+      <p id="hIntro2"></p>
+    </div>
+
+    <div class="abschnitt-kopf"><h2 data-bi="Eckdaten||Key facts">Eckdaten</h2><span class="hinweis" data-bi="Die Fakten, die sich nicht ändern||The facts that don't change">Die Fakten, die sich nicht ändern</span></div>
+    <div class="karte" style="padding:18px 22px; margin-bottom:28px"><dl class="fakten" id="fakten"></dl></div>
+
+    <div class="abschnitt-kopf"><h2 data-bi="Wie sich die 100 Punkte verteilen||How the 100 points are split">Wie sich die 100 Punkte verteilen</h2><span class="hinweis" data-bi="Vier Module, gleiches Gewicht||Four modules, equal weight">Vier Module, gleiches Gewicht</span></div>
+    <div class="punktleiste" id="punktleiste"></div>
+    <p class="pl-hinweis" data-bi="Jedes Modul bringt intern 15 Rohpunkte, die auf 25 Zeugnispunkte hochgerechnet werden. 75 Punkte kommen aus dem schriftlichen, 25 aus dem mündlichen Teil.||Each module yields 15 raw points internally, scaled to 25 certificate points. 75 points come from the written part, 25 from the oral.">Jedes Modul bringt intern 15 Rohpunkte, die auf 25 Zeugnispunkte hochgerechnet werden.</p>
+
+    <div class="abschnitt-kopf" style="margin-top:30px"><h2 data-bi="Notenskala||Grade bands">Notenskala</h2><span class="hinweis" data-bi="Bestanden ab 60 Punkten||Pass mark: 60 points">Bestanden ab 60 Punkten</span></div>
+    <div class="noten" id="noten"></div>
+
+    <div class="abschnitt-kopf" style="margin-top:30px"><h2 data-bi="Regeln, die man kennen sollte||Rules worth knowing">Regeln, die man kennen sollte</h2><span class="hinweis" data-bi="Die Regeln, über die viele stolpern||The rules that catch people out">Die Regeln, über die viele stolpern</span></div>
+    <div class="regelkarten" id="regeln"></div>
+
+    <div class="quelle" data-bi="<b>Quelle:</b> Goethe-Zertifikat A1 · Start Deutsch 1 — <em>Prüfungsziele · Testbeschreibung</em>, 4. aktualisierte Auflage 2022, Michaela Perlmann-Balme und Peter Kiefer, Goethe-Institut. Gebühren, Termine und Anmeldeformalitäten legt das jeweilige Prüfungszentrum fest und stehen auf <a href='https://www.goethe.de' target='_blank' rel='noopener'>goethe.de</a>.||<b>Source:</b> Goethe-Zertifikat A1 · Start Deutsch 1 — <em>Prüfungsziele · Testbeschreibung</em>, 4th updated edition 2022, Michaela Perlmann-Balme and Peter Kiefer, Goethe-Institut. Fees, dates and registration are set by each exam centre and are listed at <a href='https://www.goethe.de' target='_blank' rel='noopener'>goethe.de</a>."></div>
+  </section>
+
+  <section class="panel" id="panel-module">
+    <div class="abschnitt-kopf">
+      <h2 data-bi="Die vier Module||The four modules">Die vier Module</h2>
+      <span class="hinweis" data-bi="Jeder Teil, jeder Aufgabentyp, jeder Punkt.||Every part, every task type, every point.">Jeder Teil, jeder Aufgabentyp, jeder Punkt.</span>
+    </div>
+    <div class="sprungmarken chips" id="modSprung"></div>
+    <div id="modulListe"></div>
+  </section>
+
+  <section class="panel" id="panel-themen">
+    <div class="intro-notiz">
+      <span class="eyebrow" data-bi="Themen und Sprachhandlungen||Topics and language functions">Themen und Sprachhandlungen</span>
+      <p id="themenHinweis"></p>
+    </div>
+    <div class="abschnitt-kopf"><h2 data-bi="Themenbereiche||Topic areas">Themenbereiche</h2><span class="hinweis"><span data-bi="10 Bereiche,||10 areas,">10 Bereiche,</span> <span id="themenZahl"></span> <span data-bi="Unterpunkte||subtopics">Unterpunkte</span></span></div>
+    <div class="inv-gitter" id="themenGitter" style="margin-bottom:30px"></div>
+    <div class="abschnitt-kopf"><h2 data-bi="Sprachhandlungen||Language functions">Sprachhandlungen</h2><span class="hinweis" data-bi="Was Sie mit der Sprache tun können müssen||What you have to be able to do with the language">Was Sie mit der Sprache tun können müssen</span></div>
+    <div class="inv-gitter" id="handlungGitter" style="margin-bottom:30px"></div>
+    <div class="abschnitt-kopf"><h2 data-bi="Allgemeine Begriffe||General notions">Allgemeine Begriffe</h2><span class="hinweis" data-bi="Notionen — nicht an ein Thema gebunden||Notions — not tied to any one topic">Notionen — nicht an ein Thema gebunden</span></div>
+    <div class="inv-gitter" id="notionGitter" style="margin-bottom:30px"></div>
+    <div class="abschnitt-kopf"><h2 data-bi="Strategien||Strategies">Strategien</h2><span class="hinweis" data-bi="Die Reparaturformeln — auf A1 besonders stark gewichtet||The repair phrases — heavily weighted at A1">Die Reparaturformeln — auf A1 besonders stark gewichtet</span></div>
+    <div class="inv-gitter" id="strategieGitter" style="margin-bottom:30px"></div>
+    <div class="abschnitt-kopf"><h2 data-bi="Textsorten||Text types">Textsorten</h2><span class="hinweis" data-bi="Die Textarten, die tatsächlich vorkommen||The kinds of text that actually appear">Die Textarten, die tatsächlich vorkommen</span></div>
+    <div class="inv-gitter" id="textsortenGitter"></div>
+  </section>
+
+  <section class="panel" id="panel-grammatik">
+    <div class="intro-notiz">
+      <span class="eyebrow" data-bi="Grammatik im A2-Rahmen||Grammar within the A2 scope">Grammatik im A2-Rahmen</span>
+      <p id="gramHinweis"></p>
+    </div>
+    <div class="karte" style="padding:20px 22px; margin-bottom:28px" id="gramListe"></div>
+    <div class="abschnitt-kopf"><h2 data-bi="Wortschatz||Vocabulary">Wortschatz</h2><span class="hinweis" data-bi="ca. 650 Einträge — davon etwa die Hälfte aktiv||approx. 650 entries — about half of them actively">ca. 650 Einträge — davon etwa die Hälfte aktiv</span></div>
+    <div class="intro-notiz" style="margin-bottom:18px">
+      <p data-bi="Die offizielle Wortliste hat zwei Teile: dreizehn <b>Wortgruppen</b> — geschlossene Mengen, die man schlicht auswendig können muss — und danach rund 650 alphabetische Einträge. Ableitbare Formen zählen nicht separat: <em>telefonieren / das Telefon</em> ist ein Eintrag, und weibliche Formen wie <em>die Kundin</em> sind mitgemeint.||The official word list has two parts: thirteen <b>word groups</b> — closed sets you simply have to know by heart — and then around 650 alphabetical entries. Derivable forms don't count separately: <em>telefonieren / das Telefon</em> is one entry, and feminine forms like <em>die Kundin</em> are included."></p>
+    </div>
+    <div class="karte" style="padding:18px 22px" id="wgListe"></div>
+  </section>
+
+  <section class="panel" id="panel-kann">
+    <div class="abschnitt-kopf">
+      <h2 data-bi="Kann-Check||Can-do check">Kann-Check</h2>
+      <span class="hinweis" data-bi="Der komplette A1-Lehrplan als Checkliste.||The whole A1 syllabus as a checklist.">Der komplette A1-Lehrplan als Checkliste.</span>
+    </div>
+    <div class="chk-kopf">
+      <div class="chk-ring" id="kannRing"><span id="kannZahl">0%</span></div>
+      <div class="txt">
+        <b id="kannText"></b>
+        <div class="fortschritt" style="margin:9px 0 7px"><i id="kannBalken"></i></div>
+        <span class="chk-warn" data-bi="Seien Sie ehrlich — das ist ein Planungswerkzeug, keine Prüfung. Der Fortschritt wird beim Neuladen zurückgesetzt.||Be honest — this is a planning tool, not a test. Progress resets when you reload."></span>
+      </div>
+      <button class="knopf klein" id="kannReset">↺ Zurücksetzen</button>
+    </div>
+    <div class="chk-uebersicht" id="chkUebersicht"></div>
+    <div class="steuerung"><div class="chips" id="chkFilter"></div></div>
+    <div class="steuerung"><button class="chip" id="chkOffen"></button></div>
+    <div id="kannListe"></div>
+  </section>
+
+  <section class="panel" id="panel-pruefungstag">
+    <div class="intro-notiz">
+      <span class="eyebrow" data-bi="Die mündliche Prüfung, Schritt für Schritt||The oral exam, step by step">Die mündliche Prüfung, Schritt für Schritt</span>
+      <p data-bi="Die mündliche Prüfung ist der Teil, vor dem viele Angst haben — und zugleich der einzige, der komplett durchskriptet ist. Die unten zitierten Sätze stammen aus den offiziellen Prüferblättern.||The oral is the part people fear, and also the only one that is completely scripted. The lines quoted below come from the official examiner sheets."></p>
+      <p data-bi="Sie sitzen mit bis zu drei weiteren Teilnehmenden und zwei Prüfenden im Kreis. Eine Person moderiert, die andere füllt den Bewertungsbogen aus. <b>Es gibt keine Vorbereitungszeit</b>.||You sit in a circle with up to three other candidates and two examiners. One moderates, the other fills in the score sheet. <b>There is no preparation time</b>."></p>
+    </div>
+    <div class="ablauf" id="ablauf"></div>
+    <div class="quelle" data-bi="<b>Bewertet wird die Verständlichkeit, nicht die Fehlerzahl.</b> Auch nicht ganz korrekte Sätze bekommen die volle Punktzahl, solange klar ist, was gemeint ist. Wenn jemand sprachlich nicht weiterkommt, greift die moderierende Person helfend ein — das ist ausdrücklich vorgesehen und kostet keine Punkte.||<b>You are marked on comprehensibility, not on the number of mistakes.</b> Even not-quite-correct sentences get full marks as long as the meaning is clear. If a candidate gets stuck, the moderating examiner steps in to help — that is explicitly provided for and costs no points."></div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap zeile">
+    <span data-bi="Lektion 00 · Die A1-Prüfung · <span class='mono'>A1</span>||Chapter 00 · The A1 exam · <span class='mono'>A1</span>"></span>
+    <span data-bi="Nach <em>Prüfungsziele · Testbeschreibung</em>, Goethe-Institut, 4. Auflage 2022.||After <em>Prüfungsziele · Testbeschreibung</em>, Goethe-Institut, 4th edition 2022."></span>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   DATEN A1 — nach: Goethe-Zertifikat A1 · Start Deutsch 1,
+   Prüfungsziele · Testbeschreibung, 4. aktualisierte Auflage 2022
+   (Perlmann-Balme / Kiefer, Goethe-Institut), Stand VS_08_190422.
+   Bilinguale Strings als ["Deutsch","English"].
+   ============================================================ */
+
+const KOPF = {
+  titel:  ["Die A1-Prüfung","The A1 exam"],
+  zeile2: ["The official syllabus","Der offizielle Lehrplan"],
+  unter:  ["Alles, was das Goethe-Institut zu <em>Start Deutsch 1</em> veröffentlicht: jedes Modul, jeder Teil, jede Bewertungsregel — und die vollständigen amtlichen Inventare für Themen, Wortschatz und Grammatik. Das ist die Landkarte; der Rest von A1 ist das Gelände.",
+           "Everything the Goethe-Institut publishes about <em>Start Deutsch 1</em>: every module, every part, every marking rule, and the complete official topic, vocabulary and grammar inventories. This is the map — the rest of A1 is the territory."],
+  intro1: ["<b>Start Deutsch 1</b> ist die erste Stufe der GER-Leiter und das Zertifikat, das deutsche Auslandsvertretungen am häufigsten als Nachweis einfacher Deutschkenntnisse für den Ehegattennachzug nennen. Es wurde gemeinsam vom Goethe-Institut und telc entwickelt — deshalb ist <b>telc Deutsch A1</b> dieselbe Prüfung mit einem anderen Logo.",
+           "<b>Start Deutsch 1</b> is the first rung of the CEFR ladder and the certificate German missions most often name as proof of basic German for a spouse or family-reunification visa. It was developed jointly by the Goethe-Institut and telc — which is why <b>telc Deutsch A1</b> is the same exam with a different logo."],
+  intro2: ["Alles auf dieser Seite stammt aus den <em>Prüfungszielen · Testbeschreibung</em> des Goethe-Instituts, also aus dem Handbuch, mit dem die Prüfenden selbst arbeiten. Näher an einen Lehrplan kommt man auf A1 nicht.",
+           "Everything on this page comes from the Goethe-Institut's own <em>Prüfungsziele · Testbeschreibung</em>, the handbook the examiners themselves work from. It's the closest thing to a syllabus that exists for A1."]
+};
+
+const ECKDATEN = [
+ {k:["Voller Name","Full name"],      v:["Goethe-Zertifikat A1: Start Deutsch 1","Goethe-Zertifikat A1: Start Deutsch 1"]},
+ {k:["Niveau","Level"],               v:["A1 — die unterste der sechs GER-Stufen","A1 — the lowest of the six CEFR levels"]},
+ {k:["Träger","Awarding bodies"],     v:["Goethe-Institut gemeinsam mit telc GmbH","Goethe-Institut together with telc GmbH"]},
+ {k:["Dauer","Duration"],             v:["ca. 80 Minuten (65 schriftlich + 15 mündlich)","approx. 80 minutes (65 written + 15 oral)"]},
+ {k:["Punkte","Points"],              v:["100 — davon 75 schriftlich, 25 mündlich","100 — of which 75 written, 25 oral"]},
+ {k:["Bestanden ab","Pass mark"],     v:["60 Punkte (60 %) und alle Teile abgelegt","60 points (60%) with all parts taken"]},
+ {k:["Mindestalter","Minimum age"],   v:["16 Jahre","16"]},
+ {k:["Voraussetzung","Requirement"],  v:["Kenntnis der lateinischen Schrift. Kein Kurs nötig.","Knowledge of the Latin alphabet. No course required."]},
+ {k:["Wortschatz","Vocabulary"],      v:["ca. 650 Einträge — die Hälfte davon aktiv","approx. 650 entries — half of them actively"]},
+ {k:["Hilfsmittel","Aids"],           v:["Keine. Wörterbücher sind nicht erlaubt.","None. Dictionaries are not allowed."]}
+];
+
+const NOTEN = [
+ {p:"90 – 100", n:["sehr gut","very good"],        stufe:4},
+ {p:"80 – 89",  n:["gut","good"],                  stufe:3},
+ {p:"70 – 79",  n:["befriedigend","satisfactory"], stufe:2},
+ {p:"60 – 69",  n:["ausreichend","sufficient"],    stufe:1},
+ {p:"0 – 59",   n:["nicht bestanden","fail"],      stufe:0}
+];
+
+const REGELN_HART = [
+ {t:["Die 35-Punkte-Klippe","The 35-point cliff"],
+  d:["Wer im schriftlichen Teil unter 35 Punkte bleibt, kann die 60 selbst mit einer perfekten mündlichen Prüfung nicht mehr erreichen. Der schriftliche Teil trägt drei Viertel der Note.",
+     "If you score under 35 in the written part, you can no longer reach 60 even with a perfect oral. The written part carries three quarters of the result."]},
+ {t:["Kein Mindestwert pro Modul","No minimum per module"],
+  d:["Es zählt nur die Gesamtsumme. Ein schwaches Modul lässt sich durch ein starkes ausgleichen — anders als bei A2 und höher, wo einzeln bestanden wird.",
+     "Only the total counts. A weak module can be balanced by a strong one — unlike A2 and above, where parts are passed individually."]},
+ {t:["Nur als Ganzes wiederholbar","Repeatable only as a whole"],
+  d:["Man kann kein einzelnes Modul nachholen. Fällt man durch, wiederholt man alle vier Teile.",
+     "You cannot retake a single module. Fail and you repeat all four parts."]},
+ {t:["Zwei Termine, 14 Tage","Two sittings, 14 days"],
+  d:["Schriftlicher und mündlicher Teil finden in der Regel innerhalb von zwei Wochen statt — nicht zwingend am selben Tag.",
+     "The written and oral parts normally take place within a fortnight — not necessarily on the same day."]},
+ {t:["Zwei Prüfende, unabhängig","Two examiners, independently"],
+  d:["Schriftliche Arbeiten und die mündliche Leistung werden von je zwei geschulten Prüfenden getrennt bewertet und dann abgeglichen.",
+     "Written work and oral performance are each marked separately by two trained examiners, then reconciled."]},
+ {t:["Weltweit identisch","Identical worldwide"],
+  d:["Die Prüfung wird nach einheitlichen Standards durchgeführt und ausgewertet — in Bangalore genauso wie in Berlin.",
+     "The exam is administered and marked to uniform standards — in Bangalore exactly as in Berlin."]}
+];
+
+/* ---------- Die vier Module ---------- */
+const MODULE = [
+{id:"hoeren", icon:"🎧", name:["Hören","Listening"], dauer:["ca. 20 Minuten","approx. 20 minutes"], roh:["15 Punkte","15 raw points"], skaliert:["25 Punkte","25 points"],
+ ziel:["Sie zeigen, dass Sie kurze Hörtexte global verstehen und einzelne Informationen — Zeitpunkt, Ort, Preis — gezielt heraushören können.",
+       "You show that you grasp short listening texts as a whole and can pick out individual details — a time, a place, a price."],
+ aufbau:["Drei Teile, insgesamt 15 Aufgaben. Am Anfang läuft ein Beispiel. Die Texte werden in natürlichem Sprechtempo gesprochen.",
+         "Three parts, 15 items in total. An example plays first. The texts are spoken at natural speed."],
+ teile:[
+  {nr:["Teil 1","Part 1"], titel:["Kurze Alltagsgespräche","Short everyday conversations"], aufgaben:["6 Aufgaben","6 items"],
+   was:["Kurze Gespräche zwischen zwei Personen — auf der Straße, privat, in der Schule oder im Beruf.",
+        "Short conversations between two people — in the street, at home, at school or at work."],
+   form:["Dreigliedrige Mehrfachwahl mit Bildern. Die Bilder allein reichen nicht: zu jedem Motiv gehört auch eine verbale Antwort.",
+         "Three-option multiple choice with pictures. The pictures alone aren't enough: each one comes with a verbal answer too."], mal:"zwei"},
+  {nr:["Teil 2","Part 2"], titel:["Öffentliche Lautsprecherdurchsagen","Public announcements"], aufgaben:["4 Aufgaben","4 items"],
+   was:["Kurze Durchsagen, wie man sie am Flughafen, im Supermarkt oder im U-Bahnhof hört. Die Handlungsanweisung darin soll global verstanden werden.",
+        "Short announcements of the kind you hear at an airport, in a supermarket or on the underground. You need the gist of what you're being told to do."],
+   form:["Richtig oder falsch ankreuzen.","Tick true or false."], mal:"ein"},
+  {nr:["Teil 3","Part 3"], titel:["Telefonansagen","Answerphone messages"], aufgaben:["5 Aufgaben","5 items"],
+   was:["Ansagen und Nachrichten auf dem Anrufbeantworter — teils privat, teils offiziell, etwa aus einer Arztpraxis oder einer Firma.",
+        "Recorded messages — some private, some official, from a doctor's surgery or a company."],
+   form:["Dreigliedrige Mehrfachwahl.","Three-option multiple choice."], mal:"zwei"}
+ ],
+ bewertung:[["Jede richtige Lösung bringt einen Punkt — maximal 15.","Each correct answer scores one point — 15 maximum."],
+            ["Zum Übertragen der Lösungen auf den Antwortbogen gibt es am Ende etwa 3 Minuten extra.","You get about 3 extra minutes at the end to transfer answers to the answer sheet."],
+            ["Die 20 Minuten schließen Ansagen, Wiederholungen und Pausen bereits ein.","The 20 minutes already include instructions, repeats and pauses."]],
+ tipp:["Teil 2 läuft nur einmal. Das ist die einzige Stelle der ganzen Prüfung ohne zweite Chance — hier lohnt sich die volle Konzentration.",
+       "Part 2 plays only once. It's the one place in the whole exam with no second chance, so it deserves your full attention."]},
+
+{id:"lesen", icon:"📖", name:["Lesen","Reading"], dauer:["25 Minuten","25 minutes"], roh:["15 Punkte","15 raw points"], skaliert:["25 Punkte","25 points"],
+ ziel:["Sie zeigen, dass Sie einfache Kurztexte global verstehen und relevante Details — Zeit- und Ortsangaben, einzelne Informationen — auch selektiv herausziehen können.",
+       "You show that you grasp simple short texts as a whole and can also extract specific details — times, places, individual facts."],
+ aufbau:["Drei Teile, insgesamt 15 Aufgaben. Am Anfang jedes Teils steht ein Beispiel. Es sind durchgehend Alltagstexte.",
+         "Three parts, 15 items in total. Each part opens with an example. Everything is everyday text."],
+ teile:[
+  {nr:["Teil 1","Part 1"], titel:["Kurznotizen","Short notes"], aufgaben:["5 Aufgaben","5 items"],
+   was:["Zwei kurze Texte als Notizzettel oder E-Mail aus dem privaten oder beruflichen Alltag: Mitteilungen, Handlungsanweisungen, Einladungen.",
+        "Two short texts as notes or emails from private or working life: messages, instructions, invitations."],
+   form:["Zu jeder Aussage entscheiden: richtig oder falsch?","Decide for each statement: true or false?"]},
+  {nr:["Teil 2","Part 2"], titel:["Kleinanzeigen","Classified ads"], aufgaben:["5 Aufgaben","5 items"],
+   was:["Zehn Kleinanzeigen, paarweise fünf Situationen zugeordnet. Zu jeder Situation stehen zwei Anzeigen zur Wahl.",
+        "Ten small ads, paired against five situations. Each situation offers a choice of two ads."],
+   form:["Ankreuzen: a oder b — welche Anzeige passt zur Situation?","Tick a or b — which ad fits the situation?"]},
+  {nr:["Teil 3","Part 3"], titel:["Hinweisschilder und Aushänge","Signs and notices"], aufgaben:["5 Aufgaben","5 items"],
+   was:["Fünf sehr kurze Texte, wie sie an öffentlichen Orten hängen.","Five very short texts of the kind posted in public places."],
+   form:["Zu jeder Aussage entscheiden: richtig oder falsch?","Decide for each statement: true or false?"]}
+ ],
+ bewertung:[["Jede richtige Lösung bringt einen Punkt — maximal 15.","Each correct answer scores one point — 15 maximum."],
+            ["Keine Hilfsmittel, keine Wörterbücher.","No aids, no dictionaries."]],
+ tipp:["In Teil 2 geht es nicht ums Verstehen jeder Zeile, sondern ums Wiederfinden: Suchen Sie das eine Wort aus der Situation in einer der beiden Anzeigen.",
+       "Part 2 isn't about understanding every line, it's about matching: find the one word from the situation in one of the two ads."]},
+
+{id:"schreiben", icon:"✍️", name:["Schreiben","Writing"], dauer:["20 Minuten","20 minutes"], roh:["15 Punkte","15 raw points"], skaliert:["25 Punkte","25 points"],
+ ziel:["Sie zeigen, dass Sie Alltagstextsorten — Formulare und kurze Mitteilungen — sprachlich angemessen und verständlich bewältigen.",
+       "You show that you can handle everyday text types — forms and short messages — appropriately and comprehensibly."],
+ aufbau:["Zwei Teile in 20 Minuten. Bewertet wird ausschließlich, was auf dem Antwortbogen steht.",
+         "Two parts in 20 minutes. Only what appears on the answer sheet is marked."],
+ teile:[
+  {nr:["Teil 1","Part 1"], titel:["Formular ausfüllen","Filling in a form"], aufgaben:["5 Lücken · 5 Punkte","5 gaps · 5 points"],
+   was:["Ein Formular — Anmeldung, Bestellung und Ähnliches — mit fünf fehlenden Angaben. Alle nötigen Informationen stehen im Einleitungstext darüber.",
+        "A form — a registration, an order or similar — with five missing entries. All the information you need is in the introductory text above it."],
+   form:["Je richtig ausgefülltes Feld ein Punkt.","One point per correctly completed field."]},
+  {nr:["Teil 2","Part 2"], titel:["Kurzmitteilung schreiben","Writing a short message"], aufgaben:["ca. 30 Wörter · 10 Punkte","approx. 30 words · 10 points"],
+   was:["Eine kurze Notiz oder E-Mail — etwa eine Entschuldigung — anhand von drei Leitpunkten. Der Einleitungstext erklärt die Situation.",
+        "A short note or email — an apology, for instance — based on three prompts. The introductory text explains the situation."],
+   form:["Pro Inhaltspunkt bis zu 3 Punkte, dazu 1 Punkt für die Textsorte: passende Anrede und Grußformel.",
+         "Up to 3 points per content point, plus 1 point for text type: an appropriate salutation and sign-off."]}
+ ],
+ bewertung:[["Teil 2, pro Inhaltspunkt: 3 Punkte = voll erfüllt und verständlich · 1,5 = wegen sprachlicher oder inhaltlicher Mängel nur teilweise erfüllt · 0 = nicht erfüllt oder unverständlich.",
+             "Part 2, per content point: 3 points = fully met and comprehensible · 1.5 = only partly met because of linguistic or content shortcomings · 0 = not met or incomprehensible."],
+            ["Textsorte: 1 Punkt = angemessen · 0,5 = untypische oder fehlende Wendungen, z. B. keine Anrede · 0 = keine textsortenspezifischen Wendungen.",
+             "Text type: 1 point = appropriate · 0.5 = atypical or missing formulas, e.g. no salutation · 0 = no text-type formulas at all."],
+            ["Orthografiefehler kosten nur dann Punkte, wenn sie das Verständnis beeinträchtigen.",
+             "Spelling mistakes only cost points if they impede understanding."]],
+ tipp:["Der eine Punkt für Anrede und Gruß ist der billigste der ganzen Prüfung. „Hallo …\" und „Viele Grüße, [Name]\" reichen — und ohne sie verlieren Sie ihn garantiert.",
+       "The single point for salutation and sign-off is the cheapest in the whole exam. \"Hallo …\" and \"Viele Grüße, [name]\" will do — and without them you lose it for certain."]},
+
+{id:"sprechen", icon:"🗣️", name:["Sprechen","Speaking"], dauer:["15 Minuten","15 minutes"], roh:["15 Punkte","15 raw points"], skaliert:["25 Punkte","25 points"],
+ ziel:["Sie zeigen, dass Sie Alltagssituationen in einfachster sprachlicher Form bewältigen — als Fragende und als Antwortende.",
+       "You show that you can handle everyday situations in the simplest possible language — both asking and answering."],
+ aufbau:["Gruppenprüfung mit maximal vier Teilnehmenden und zwei Prüfenden. Es gibt keine Vorbereitungszeit. Prüfungssprache ist Deutsch.",
+         "A group exam with up to four candidates and two examiners. There is no preparation time. The exam is conducted in German."],
+ teile:[
+  {nr:["Teil 1","Part 1"], titel:["Sich vorstellen, buchstabieren, eine Nummer nennen","Introducing yourself, spelling, giving a number"], aufgaben:["3 Punkte · ca. 80 Sek.","3 points · approx. 80 sec."],
+   was:["Sie stellen sich anhand von Stichwörtern vor, die sichtbar auf dem Tisch liegen: Name, Alter, Land, Wohnort, Sprachen, Beruf, Hobby. Danach buchstabieren Sie etwas — Ihren Namen, Wohnort oder Geburtsort — und nennen eine Nummer: Telefon, Handy, Hausnummer, Vorwahl oder Postleitzahl.",
+        "You introduce yourself using keywords laid out visibly on the table: name, age, country, place of residence, languages, job, hobby. Then you spell something — your name, town or birthplace — and give a number: phone, mobile, house number, dialling code or postcode."],
+   form:["Je 1 Punkt für Vorstellen, Buchstabieren und Nummer.","One point each for introducing, spelling and the number."]},
+  {nr:["Teil 2","Part 2"], titel:["Informationen erfragen und geben","Asking for and giving information"], aufgaben:["6 Punkte · ca. 60 Sek.","6 points · approx. 60 sec."],
+   was:["Der oder die Prüfende nennt ein Thema, etwa Einkaufen oder Wochenende. Sie ziehen Handlungskarten mit einem Wort darauf und stellen damit einer anderen teilnehmenden Person eine Frage — und beantworten deren Frage.",
+        "The examiner names a topic, such as shopping or the weekend. You draw prompt cards with a single word on them and use one to ask another candidate a question — and answer theirs."],
+   form:["2 Punkte pro Frage, 1 Punkt pro Antwort. Am Ende hat jede Person zwei Fragen und zwei Antworten produziert.",
+         "2 points per question, 1 per answer. By the end everyone has produced two questions and two answers."]},
+  {nr:["Teil 3","Part 3"], titel:["Bitten formulieren und darauf reagieren","Making and responding to requests"], aufgaben:["6 Punkte · ca. 60 Sek.","6 points · approx. 60 sec."],
+   was:["Sie ziehen Karten mit einem Alltagsgegenstand als Piktogramm — etwa einem Stuhl — und formulieren damit eine Bitte. Auf Bitten anderer reagieren Sie, verbal oder auch nur mit einer Geste.",
+        "You draw cards showing an everyday object as a pictogram — a chair, say — and use it to make a request. You respond to others' requests, verbally or even just with a gesture."],
+   form:["2 Punkte pro Bitte, 1 Punkt pro Reaktion.","2 points per request, 1 per response."]}
+ ],
+ bewertung:[["Für jede Aufgabe gilt: volle Punktzahl = erfüllt und verständlich · halbe = wegen sprachlicher oder inhaltlicher Mängel nur teilweise erfüllt · 0 = nicht erfüllt oder unverständlich.",
+             "For every task: full marks = met and comprehensible · half = only partly met because of linguistic or content shortcomings · 0 = not met or incomprehensible."],
+            ["Ausschlaggebend ist die Verständlichkeit, nicht die Zahl der Fehler. Auch nicht ganz korrekte Sätze können die volle Punktzahl bekommen.",
+             "What decides it is comprehensibility, not the number of mistakes. Even not-quite-correct sentences can score full marks."],
+            ["Punktabzug droht bei falschem Wortakzent, falscher Syntax und unpassender Wortwahl — aber nur, soweit sie das Verstehen stören.",
+             "You lose points for wrong word stress, wrong syntax and unsuitable word choice — but only in so far as they impede understanding."]],
+ tipp:["Teil 3 verlangt eine Bitte, keine Frage. Wer stattdessen fragt, wird vom Prüfenden zurückgeschickt und muss neu formulieren. „Kann ich bitte …?\" oder „Geben Sie mir bitte …\" ist die sichere Form.",
+       "Part 3 asks for a request, not a question. Ask one instead and the examiner sends you back to rephrase. \"Kann ich bitte …?\" or \"Geben Sie mir bitte …\" is the safe form."]}
+];
+
+/* ---------- Sprechen: der Ablauf, wortwörtlich ---------- */
+const SPRECHEN_ABLAUF = [
+ {phase:["Einführung","Introduction"],
+  pruefer:["Guten Tag. Herzlich willkommen zur Prüfung Start Deutsch 1. Mein Name ist … Das ist mein Kollege … / meine Kollegin …",
+           "Good day. Welcome to the Start Deutsch 1 exam. My name is … This is my colleague …"],
+  du:["—","—"],
+  hinweis:["Die Prüfenden begrüßen und stellen sich kurz vor. Danach: „Diese Prüfung hat drei Teile. Wir beginnen mit Teil 1.\"",
+           "The examiners greet you and briefly introduce themselves. Then: \"This exam has three parts. We'll begin with Part 1.\""]},
+ {phase:["Teil 1 · Vorstellen","Part 1 · Introducing yourself"],
+  pruefer:["Wir möchten uns kennenlernen. Erzählen Sie uns: Wer sind Sie? Hier sind ein paar Wörter als Hilfe.",
+           "We'd like to get to know you. Tell us: who are you? Here are a few words to help."],
+  du:["Ich heiße … · Ich bin … Jahre alt · Ich komme aus … · Ich lebe in … · Ich spreche … · Ich bin von Beruf … · Meine Hobbys sind …",
+      "Ich heiße … · Ich bin … Jahre alt · Ich komme aus … · Ich lebe in … · Ich spreche … · Ich bin von Beruf … · Meine Hobbys sind …"],
+  hinweis:["Der oder die Prüfende stellt sich zuerst selbst als Beispiel vor. Für die volle Punktzahl müssen Sie nicht alle Stichwörter verwenden.",
+           "The examiner introduces themselves first as an example. You don't have to use every keyword to score full marks."]},
+ {phase:["Teil 1 · Buchstabieren","Part 1 · Spelling"],
+  pruefer:["Wie ist Ihr Vorname / Familienname? Können Sie das bitte buchstabieren?",
+           "What is your first name / surname? Could you spell that, please?"],
+  du:["Müller — Em · U-Umlaut · El · El · E · Er","Müller — Em · U-Umlaut · El · El · E · Er"],
+  hinweis:["Gefragt werden kann auch nach Wohnort, Geburtsort oder dem Namen der Heimatstadt.",
+           "You may also be asked for your town, birthplace or the name of your home city."]},
+ {phase:["Teil 1 · Nummer","Part 1 · Number"],
+  pruefer:["Haben Sie ein Handy? Wie ist bitte Ihre Nummer? / Wie ist Ihre Postleitzahl?",
+           "Do you have a mobile? What's your number, please? / What's your postcode?"],
+  du:["Meine Nummer ist null — eins — sieben — neun …","Meine Nummer ist null — eins — sieben — neun …"],
+  hinweis:["Die Nummern sollen mindestens zweistellig sein. Prüfende fragen bei Bedarf nach.",
+           "Numbers should have at least two digits. Examiners will ask again if needed."]},
+ {phase:["Teil 2 · Fragen","Part 2 · Questions"],
+  pruefer:["In Teil 2 sollen Sie zu einem Thema Fragen stellen oder antworten. Unser erstes Thema ist Einkaufen. … Bitte nehmen Sie eine Karte. Fragen Sie Ihren Partner / Ihre Partnerin.",
+           "In Part 2 you'll ask or answer questions on a topic. Our first topic is shopping. … Please take a card. Ask your partner."],
+  du:["[Karte: Stadtplan] → Wo kann ich einen Stadtplan bekommen?  ·  Antwort: An der Information im Bahnhof.",
+      "[Card: Stadtplan] → Wo kann ich einen Stadtplan bekommen?  ·  Answer: An der Information im Bahnhof."],
+  hinweis:["Der oder die Prüfende macht erst ein Beispiel vor. Dann geht es reihum, zwei Themen, bis jede Person zwei Fragen und zwei Antworten produziert hat.",
+           "The examiner demonstrates first. Then it goes round, across two topics, until everyone has produced two questions and two answers."]},
+ {phase:["Teil 3 · Bitten","Part 3 · Requests"],
+  pruefer:["In Teil 3 sprechen Sie wieder mit Ihrem Partner. Sie haben eine Bitte. Hier ein Beispiel: Ein Glas Wasser, bitte!",
+           "In Part 3 you speak with your partner again. You have a request. Here's an example: Ein Glas Wasser, bitte!"],
+  du:["[Karte: Stuhl] → Bringen Sie mir bitte einen Stuhl.  ·  Reaktion: Ja, natürlich. Bitte. (mit Geste)",
+      "[Card: Stuhl] → Bringen Sie mir bitte einen Stuhl.  ·  Response: Ja, natürlich. Bitte. (with a gesture)"],
+  hinweis:["Reaktionen dürfen verbal oder nonverbal sein. Wer statt einer Bitte eine Frage formuliert, wird gebeten, es noch einmal zu versuchen.",
+           "Responses may be verbal or non-verbal. If you produce a question instead of a request, you'll be asked to try again."]},
+ {phase:["Abschluss","Closing"],
+  pruefer:["Danke. Das war der dritte Teil. Wir sind nun fertig. Herzlichen Dank. Wir wünschen Ihnen noch einen schönen Tag. Auf Wiedersehen.",
+           "Thank you. That was the third part. We're finished now. Many thanks. Have a good day. Goodbye."],
+  du:["Auf Wiedersehen. Danke schön.","Auf Wiedersehen. Danke schön."],
+  hinweis:["Direkt danach beraten sich die beiden Prüfenden und einigen sich auf eine gemeinsame Bewertung.",
+           "Immediately afterwards the two examiners confer and agree a joint mark."]}
+];
+
+/* ---------- Themen (amtliches Inventar) ---------- */
+const THEMEN_HINWEIS = [
+ "Das Goethe-Handbuch listet genau auf, aus welchen Themen, Sprachhandlungen, Begriffen und Textsorten A1-Aufgaben gebaut werden. Nichts in der Prüfung fällt aus diesen Listen heraus — das macht sie zur nützlichsten Wiederholungscheckliste, die es gibt.",
+ "The Goethe handbook lists exactly which topics, speech acts, concepts and text types A1 tasks are built from. Nothing in the exam falls outside these lists — which makes them the most useful revision checklist that exists."
+];
+
+const THEMEN = [
+ {b:["Person","Personal details"], en:["Amtlicher Themenbereich","Official topic area"], u:[
+  ["Name","Name"],["Adresse","Address"],["Telefon","Telephone"],["Geburtsdatum","Date of birth"],["Geburtsort","Place of birth"],["Alter","Age"],
+  ["Geschlecht","Gender"],["Familienstand / Familie","Marital status / family"],["Persönliche Beziehungen","Personal relationships"],
+  ["Staatsangehörigkeit / Nationalität / Herkunft","Nationality / citizenship / origin"],["Aussehen","Appearance"],["Gewohnheiten / Tagesablauf","Habits / daily routine"]]},
+ {b:["Wohnen","Housing"], en:["Amtlicher Themenbereich","Official topic area"], u:[
+  ["Wohnung","Flat"],["Räume","Rooms"],["Einrichtung / Möbel","Furnishings / furniture"],
+  ["Haushalt / technische Einrichtungen","Household / appliances"],["Miete / Mietverhältnis","Rent / tenancy"],["Wohnungswechsel","Moving house"]]},
+ {b:["Umwelt","Environment"], en:["Amtlicher Themenbereich","Official topic area"], u:[
+  ["Pflanzen","Plants"],["Tiere","Animals"],["Klima / Wetter","Climate / weather"]]},
+ {b:["Reisen und Verkehr","Travel and transport"], en:["Amtlicher Themenbereich","Official topic area"], u:[
+  ["privater und öffentlicher Verkehr","private and public transport"],["Reisen","Travel"],["Unterkunft","Accommodation"],["Gepäck","Luggage"]]},
+ {b:["Essen und Trinken","Food and drink"], en:["Amtlicher Themenbereich","Official topic area"], u:[
+  ["Nahrungsmittel","Foodstuffs"],["Mahlzeiten","Meals"],["Speisen","Dishes"],["Getränke","Drinks"],["Lokale (Restaurant, Café)","Places to eat (restaurant, café)"]]},
+ {b:["Einkaufen und Gebrauchsartikel","Shopping and consumer goods"], en:["Amtlicher Themenbereich","Official topic area"], u:[
+  ["Geschäfte","Shops"],["Preis / Bezahlen","Price / paying"],["Lebensmittel","Groceries"],["Kleidung","Clothing"]]},
+ {b:["Dienstleistungen","Services"], en:["Amtlicher Themenbereich","Official topic area"], u:[
+  ["Post","Post office"],["Telekommunikation","Telecommunications"],["Banken","Banks"],["Polizei","Police"]]},
+ {b:["Erziehung, Ausbildung, Lernen","Education and learning"], en:["Amtlicher Themenbereich","Official topic area"], u:[
+  ["Kinderbetreuung","Childcare"],["Schule","School"],["Sprachen lernen","Learning languages"]]},
+ {b:["Arbeit und Beruf","Work and profession"], en:["Amtlicher Themenbereich","Official topic area"], u:[
+  ["Arbeitsplatz","Workplace"],["Urlaub","Holiday / leave"]]},
+ {b:["Freizeit und Unterhaltung","Leisure and entertainment"], en:["Amtlicher Themenbereich","Official topic area"], u:[
+  ["Interessen","Interests"],["Sport treiben","Doing sport"],["Radio / Fernsehen","Radio / television"],["Internet","Internet"],["Lektüre / Presse","Reading / press"]]}
+];
+
+const SPRACHHANDLUNGEN = [
+ {g:["Informationsaustausch","Exchanging information"], i:[
+  ["benennen / definieren / identifizieren","Naming / defining / identifying"],["beschreiben","Describing"],["erklären","Explaining"],["berichten","Reporting"],
+  ["Mitteilung / Ankündigung","Informing / announcing"],["Nachfrage","Querying"],["Zweck und Bestimmung angeben","Stating purpose"],["Wissen / Unwissen","Knowing / not knowing"]]},
+ {g:["Bewertung und Kommentar","Evaluating and commenting"], i:[
+  ["Meinung / Ansicht","Opinion / view"],["Zufriedenheit / Unzufriedenheit","Satisfaction / dissatisfaction"],["Gefallen / Missfallen","Liking / disliking"],
+  ["Interesse / Desinteresse","Interest / indifference"],["Billigung / Missbilligung","Approval / disapproval"],["Zustimmung / Ablehnung","Agreement / refusal"],
+  ["Wunsch","Wish"],["Vorlieben","Preferences"],["Wichtigkeit","Importance"],["verneinen / Widerspruch","Negating / contradicting"],
+  ["Beschwerde","Complaint"],["Rechtfertigung / Begründung","Justifying / giving reasons"]]},
+ {g:["Gefühlsausdruck","Expressing feelings"], i:[
+  ["Freude / Bedauern","Joy / regret"],["Neigung / Abneigung","Liking / aversion"],["Gelassenheit / Gleichgültigkeit","Calm / indifference"],
+  ["Mitgefühl","Sympathy"],["Erstaunen / Überraschung","Astonishment / surprise"],["Hoffnung","Hope"],["Sorge / Befürchtung","Worry / fear"],["Enttäuschung","Disappointment"]]},
+ {g:["Handlungsregulierung","Getting things done"], i:[
+  ["Bitte / Aufforderung","Request / instruction"],["Bestätigung","Confirmation"],["Hilfe anbieten, annehmen und ablehnen","Offering, accepting and refusing help"],
+  ["Bestellung / Wunsch","Ordering / wanting"],["Rat / Empfehlung / Warnung","Advice / recommendation / warning"],["Erlaubnis / Genehmigung","Permission"],
+  ["Vorschlag","Suggestion"],["Versprechung","Promise"],["Einladung","Invitation"],["Verabredung","Arranging to meet"]]},
+ {g:["Soziale Konventionen","Social conventions"], i:[
+  ["Kontaktaufnahme: jemanden ansprechen","Making contact: addressing someone"],["grüßen","Greeting"],["sich und andere vorstellen","Introducing yourself and others"],
+  ["über das Befinden sprechen","Talking about how you are"],["gute Wünsche","Good wishes"],["Gratulation","Congratulating"],
+  ["eine Anerkennung aussprechen / ein Kompliment machen","Praising / paying a compliment"],["Dank","Thanking"],["Entschuldigung","Apologising"],["Verabschiedung","Saying goodbye"]]}
+];
+
+const NOTIONEN = [
+ {g:["Existenz und Besitz","Existence and possession"], i:[
+  ["(nicht) sein","(not) being"],["anwesend / abwesend sein","being present / absent"],["(nicht) verfügbar sein","(not) being available"],
+  ["(nicht) vorkommen","(not) occurring"],["Inklusion / Exklusion","Inclusion / exclusion"],["Besitz / Zugehörigkeit","Possession / belonging"]]},
+ {g:["Raum definieren","Defining space"], i:[["Ort","Place"],["Herkunft","Origin"],["Richtung","Direction"],["Distanz","Distance"]]},
+ {g:["Zeit angeben","Expressing time"], i:[
+  ["Zeitpunkt","Point in time"],["Zeitangaben","Time expressions"],["Dauer","Duration"],["Häufigkeit","Frequency"],
+  ["Vorzeitigkeit / Nachzeitigkeit","Earlier / later"],["Zukunft, Gegenwart, Vergangenheit","Future, present, past"]]},
+ {g:["Quantität angeben","Expressing quantity"], i:[
+  ["Zahlen / Mengenangaben","Numbers / quantities"],["Menge","Amount"],["Grad","Degree"],["Dimension / Maßangabe","Dimension / measurement"]]},
+ {g:["Art und Weise","Manner"], i:[["physisch","Physical qualities"],["Wertung","Evaluation"],["Vergleich","Comparison"]]},
+ {g:["Logische Verknüpfung","Logical connection"], i:[["Grund","Reason"],["Bedingung","Condition"],["Aufzählung / Alternative","Listing / alternatives"]]},
+ {g:["Modales ausdrücken","Expressing modality"], i:[["Fähigkeit","Ability"],["Möglichkeit","Possibility"],["Notwendigkeit / Verpflichtung","Necessity / obligation"]]}
+];
+
+const STRATEGIEN = [
+ {g:["Verständnissicherung","Securing understanding"], i:[
+  ["Verständnishilfen anbieten","Offering help with understanding"],["um Verständnishilfen bitten","Asking for help with understanding"],
+  ["um Wiederholung bitten","Asking for repetition"],["jemanden bitten, langsamer zu sprechen","Asking someone to speak more slowly"],
+  ["jemanden bitten, ein Wort zu buchstabieren","Asking someone to spell a word"],["jemanden bitten, etwas aufzuschreiben","Asking someone to write something down"],
+  ["signalisieren, dass man etwas nicht verstanden hat","Signalling that you haven't understood"]]},
+ {g:["Kompensation","Compensating"], i:[
+  ["Synonyme oder ähnliche Begriffe verwenden","Using synonyms or near-equivalents"],["Wörter umschreiben","Paraphrasing words"],
+  ["Selbstkorrektur","Self-correction"],["ausdrücken, dass man ein Wort nicht kennt","Saying you don't know a word"],
+  ["nachfragen, ob man verstanden wurde","Checking whether you were understood"]]},
+ {g:["Redeorganisation","Organising speech"], i:[
+  ["eine Äußerung einleiten","Opening an utterance"],["eine Äußerung abschließen","Closing an utterance"],["um das Wort bitten","Asking to speak"],
+  ["Zuhören signalisieren","Signalling that you're listening"],["zum Sprechen auffordern","Inviting someone to speak"],
+  ["Beispiele geben","Giving examples"],["Höflichkeit","Politeness"],["Abschwächung","Softening"]]}
+];
+
+const TEXTSORTEN = [
+ {g:["Hören","Listening"], i:[
+  ["Lautsprecherdurchsage","Public announcement"],["automatische Telefonansage","Recorded phone message"],
+  ["Meldung im Rundfunk (Wetter, Straßenverkehr)","Radio bulletin (weather, traffic)"],["Mitteilung und Anweisung","Message and instruction"],["Face-to-face-Gespräch","Face-to-face conversation"]]},
+ {g:["Lesen","Reading"], i:[
+  ["kurze Zeitungsmeldung","Short newspaper item"],["einfache und kurze Kleinanzeige","Simple short classified ad"],["einfache Informations-Broschüre","Simple information leaflet"],
+  ["Werbeprospekt, Katalog, Plakat","Advertising leaflet, catalogue, poster"],["Hinweisschild und Warenbeschriftung","Sign and product label"],
+  ["kurze Anleitung, Gebrauchsanweisung","Short instructions, user guide"],["Mitteilung und Notiz","Message and note"],
+  ["kurzer Brief, Fax, E-Mail, Postkarte","Short letter, fax, email, postcard"],["tabellarisches Verzeichnis (Fahrplan, Speisekarte)","Tabular listing (timetable, menu)"]]},
+ {g:["Schreiben","Writing"], i:[
+  ["Formular (z. B. Anmeldung)","Form (e.g. a registration)"],["Postkarte, kurzer persönlicher Brief, kurzes Fax oder E-Mail","Postcard, short personal letter, short fax or email"],
+  ["kurze einfache Notiz oder Mitteilung","Short simple note or message"]]}
+];
+
+/* ---------- Wortschatz ---------- */
+const WORTGRUPPEN = [
+ {n:["Zahlen","Numbers"], d:["eins bis eine Milliarde, dazu die Ordnungszahlen: der/die/das erste, zweite, dritte …","One to a billion, plus the ordinals: der/die/das erste, zweite, dritte …"]},
+ {n:["Datum","Dates"], d:["heute ist der erste März · Berlin, 12. April 2002 · 1999 = neunzehnhundertneunundneunzig · ein halb, ein Viertel","heute ist der erste März · Berlin, 12. April 2002 · 1999 = neunzehnhundertneunundneunzig · ein halb, ein Viertel"]},
+ {n:["Uhrzeit","Clock time"], d:["Beide Systeme: 13.17 Uhr = dreizehn Uhr siebzehn — und Viertel vor zwei, halb drei, fünf nach eins","Both systems: 13.17 Uhr = dreizehn Uhr siebzehn — and Viertel vor zwei, halb drei, fünf nach eins"]},
+ {n:["Zeitmaße","Units of time"], d:["die Sekunde, die Minute, die Stunde, der Tag, die Woche, das Jahr","die Sekunde, die Minute, die Stunde, der Tag, die Woche, das Jahr"]},
+ {n:["Wochentage","Days of the week"], d:["Montag bis Sonntag, Samstag/Sonnabend, das Wochenende, am Wochenende","Montag through Sonntag, Samstag/Sonnabend, das Wochenende, am Wochenende"]},
+ {n:["Tageszeiten","Times of day"], d:["der Morgen, der Vormittag, der Mittag, der Nachmittag, der Abend, die Nacht","der Morgen, der Vormittag, der Mittag, der Nachmittag, der Abend, die Nacht"]},
+ {n:["Monatsnamen","Months"], d:["Januar bis Dezember","Januar through Dezember"]},
+ {n:["Jahreszeiten","Seasons"], d:["der Frühling / das Frühjahr, der Sommer, der Herbst, der Winter","der Frühling / das Frühjahr, der Sommer, der Herbst, der Winter"]},
+ {n:["Währungen","Currency"], d:["1 Euro = 100 Cent","1 Euro = 100 Cent"]},
+ {n:["Maße und Gewichte","Weights and measures"], d:["Meter, Zentimeter, Kilometer, Quadratmeter, Grad über und unter Null, Prozent, Liter, Gramm, Pfund, Kilo","Metre, centimetre, kilometre, square metre, degrees above and below zero, per cent, litre, gram, pound, kilo"]},
+ {n:["Länder und Nationalitäten","Countries and nationalities"], d:["Land, Bewohner, Nationalität — z. B. Türkei / Türke, Türkin / türkisch. Dazu Deutschland, der/die Deutsche, deutsch und Europa, Europäer, europäisch","Country, inhabitant, nationality — e.g. Türkei / Türke, Türkin / türkisch. Plus Deutschland, der/die Deutsche, deutsch and Europa, Europäer, europäisch"]},
+ {n:["Farben","Colours"], d:["schwarz, weiß, grau, rot, blau, gelb, grün, braun","schwarz, weiß, grau, rot, blau, gelb, grün, braun"]},
+ {n:["Himmelsrichtungen","Compass points"], d:["der Norden, der Süden, der Westen, der Osten","der Norden, der Süden, der Westen, der Osten"]}
+];
+
+/* ---------- Grammatik ---------- */
+const GRAM_HINWEIS = [
+ "Das Handbuch ist an dieser Stelle deutlich: Grammatik ordnet sich auf A1 dem Handeln unter, und <b>Verständlichkeit steht über formaler Korrektheit</b>. Es gibt keinen Grammatikteil in der Prüfung — geprüft wird immer nur indirekt, über die vier Fertigkeiten.",
+ "The handbook is blunt about this: grammar at A1 is subordinate to getting things done, and <b>comprehensibility outranks formal correctness</b>. There is no grammar section in the exam — it's only ever tested indirectly, through the four skills."
+];
+
+const GRAMMATIK = [
+ {g:["Verb","Verbs"], i:[
+  {s:["Präsens der regelmäßigen Verben","Present tense of regular verbs"], b:"ich wohne, du wohnst, er wohnt"},
+  {s:["Verben mit Vokalwechsel","Stem-changing verbs"], b:"ich spreche → du sprichst · ich fahre → du fährst"},
+  {s:["sein und haben","sein and haben"], b:"ich bin, du bist · ich habe, du hast"},
+  {s:["Modalverben","Modal verbs"], b:"können, müssen, dürfen, wollen, mögen / möchten, sollen"},
+  {s:["Trennbare Verben","Separable verbs"], b:"anrufen → Ich rufe dich an."},
+  {s:["Imperativ","Imperative"], b:"Kommen Sie bitte! · Setz dich!"},
+  {s:["Perfekt der häufigsten Verben","Perfect of the commonest verbs"], b:"Gestern habe ich die Prüfung gemacht."}
+ ]},
+ {g:["Nomen und Artikel","Nouns and articles"], i:[
+  {s:["Bestimmter und unbestimmter Artikel","Definite and indefinite articles"], b:"der / die / das · ein / eine"},
+  {s:["Negativartikel","Negative article"], b:"kein Auto, keine Zeit, keinen Hund"},
+  {s:["Nominativ und Akkusativ","Nominative and accusative"], b:"Das ist ein Bruder. → Ich habe einen Bruder."},
+  {s:["Dativ in festen Wendungen","Dative in fixed phrases"], b:"Wie geht es dir? · Das gefällt mir."},
+  {s:["Plural","Plural"], b:"das Kind → die Kinder · die Frau → die Frauen"},
+  {s:["Possessivartikel","Possessives"], b:"mein, dein, sein, ihr, unser, euer, Ihr"}
+ ]},
+ {g:["Pronomen","Pronouns"], i:[
+  {s:["Personalpronomen","Personal pronouns"], b:"ich, du, er, sie, es, wir, ihr, sie, Sie"},
+  {s:["im Akkusativ und Dativ","In the accusative and dative"], b:"Ruf ihn an. · Gib ihr das Buch."},
+  {s:["Demonstrativpronomen","Demonstratives"], b:"Ich nehme das da. · Ich möchte diesen Kuchen."},
+  {s:["man und es","man and es"], b:"Hier darf man nicht rauchen. · Es regnet."}
+ ]},
+ {g:["Satzbau","Sentence structure"], i:[
+  {s:["Aussagesatz: Verb an Position 2","Statement: verb in second position"], b:"Morgen muss ich arbeiten."},
+  {s:["W-Frage","Wh-question"], b:"Wo wohnen Sie? · Woher kommst du?"},
+  {s:["Ja/Nein-Frage: Verb zuerst","Yes/no question: verb first"], b:"Haben Sie Kinder?"},
+  {s:["Negation mit nicht und kein","Negation with nicht and kein"], b:"Ich bin nicht verheiratet. · Ich habe kein Auto."},
+  {s:["Satzklammer","The sentence bracket"], b:"Ich rufe dich morgen an."},
+  {s:["Einfache Satzverbindungen","Simple connectors"], b:"und, oder, aber, denn"}
+ ]},
+ {g:["Präpositionen","Prepositions"], i:[
+  {s:["Ort","Place"], b:"in, an, auf, bei, zu, nach, aus, von"},
+  {s:["Zeit","Time"], b:"um drei Uhr, am Montag, im Juli, seit zwei Jahren, vor, nach, bis"},
+  {s:["Richtung und Herkunft","Direction and origin"], b:"Ich fahre nach Berlin. · Ich komme aus Indien."},
+  {s:["Weitere","Others"], b:"mit, ohne, für, gegen, über, unter, zwischen"}
+ ]},
+ {g:["Adjektiv und Adverb","Adjectives and adverbs"], i:[
+  {s:["Prädikativ, ohne Endung","Predicative, no ending"], b:"Das Zimmer ist groß. · Er ist 40 Jahre alt."},
+  {s:["gern und lieber","gern and lieber"], b:"Ich koche gern. · Ich trinke lieber Tee."},
+  {s:["Gradangaben","Degree"], b:"sehr, zu, ein bisschen, viel, wenig"},
+  {s:["Häufigkeit","Frequency"], b:"immer, oft, manchmal, nie"}
+ ]},
+ {g:["Wortbildung","Word formation"], i:[
+  {s:["Komposita","Compounds"], b:"Kinder + Garten → der Kindergarten"},
+  {s:["Weibliche Berufsformen auf -in","Feminine job forms in -in"], b:"der Lehrer → die Lehrerin"},
+  {s:["Lieblings- als Vorsilbe","Lieblings- as a prefix"], b:"das Lieblingsessen, die Lieblingsfarbe"},
+  {s:["Verben als Nomen","Verbs as nouns"], b:"kochen → das Kochen"}
+ ]}
+];
+
+/* ---------- Kann-Check: der vollständige A1-Lehrplan ---------- */
+const LEKTIONEN = {
+ "01":{name:["Lektion 01 · Das Alphabet","Chapter 01 · The alphabet"],    datei:"deutsch-01-alphabet.html"},
+ "02":{name:["Lektion 02 · Sich vorstellen","Chapter 02 · Introducing yourself"], datei:"deutsch-02-sich-vorstellen.html"}
+};
+const P = (de,en,lek)=> lek ? {t:[de,en], lek:lek} : {t:[de,en]};
+
+const CHECK = [
+{id:"fertig", name:["Fertigkeiten","Skills"], en2:["Was tatsächlich geprüft wird","What the exam actually measures"], icon:"🎯",
+ hinweis:["Die offiziellen Kann-Beschreibungen aus dem Goethe-Handbuch. Alles andere auf dieser Seite dient dazu, diese Sätze wahr zu machen.",
+          "The official can-do descriptors from the Goethe handbook. Everything else on this page exists to make these sentences true."],
+ gruppen:[
+  {g:["Grundlage","The global descriptor"], i:[
+   P("Ich kann vertraute, alltägliche Ausdrücke und ganz einfache Sätze verstehen und verwenden.","I can understand and use familiar everyday expressions and very simple sentences."),
+   P("Ich kann mich und andere vorstellen und anderen Leuten Fragen zu ihrer Person stellen.","I can introduce myself and others and ask people questions about themselves.","02"),
+   P("Ich kann auf Fragen dieser Art antworten.","I can answer questions of that kind.","02"),
+   P("Ich kann mich auf einfache Art verständigen, wenn mein Gegenüber langsam und deutlich spricht.","I can communicate in a simple way if the other person speaks slowly and clearly.")
+  ]},
+  {g:["Sprechen","Speaking"], i:[
+   P("Ich kann mich mit einfachen Wendungen über Menschen und Orte äußern.","I can talk about people and places using simple phrases."),
+   P("Ich kann sagen, was ich beruflich tue und wo ich wohne.","I can say what I do for a living and where I live.","02"),
+   P("Ich kann jemanden vorstellen und einfache Gruß- und Abschiedsformeln gebrauchen.","I can introduce someone and use simple greetings and farewells."),
+   P("Ich kann jemanden nach dem Befinden fragen und auf Neuigkeiten reagieren.","I can ask how someone is and react to news."),
+   P("Ich kann jemanden um etwas bitten und jemandem etwas geben.","I can ask someone for something and hand something over."),
+   P("Ich kann Fragen zur Person stellen — zum Wohnort, zu Bekannten, zu Dingen, die man besitzt.","I can ask personal questions — about where someone lives, who they know, what they own.","02"),
+   P("Ich komme mit Zahlen, Mengenangaben, Preisen und Uhrzeiten zurecht.","I can cope with numbers, quantities, prices and times."),
+   P("Ich kann Zeitangaben machen wie „nächste Woche\", „letzten Freitag\", „im November\", „um drei Uhr\".","I can give time expressions like \"nächste Woche\", \"letzten Freitag\", \"im November\", \"um drei Uhr\"."),
+   P("Ich kann in einem Interviewgespräch einfache, direkte Fragen zu meiner Person beantworten.","I can answer simple direct questions about myself in an interview.","02"),
+   P("Ich kann meinen Namen und meinen Wohnort buchstabieren.","I can spell my name and my town.","01")
+  ]},
+  {g:["Hören","Listening"], i:[
+   P("Ich kann Anweisungen verstehen, die langsam und deutlich an mich gerichtet werden.","I can understand instructions addressed to me slowly and clearly."),
+   P("Ich kann kurzen, einfachen Wegerklärungen folgen.","I can follow short, simple directions."),
+   P("Ich kann verstehen, wenn sehr langsam und sorgfältig gesprochen wird.","I can understand when someone speaks very slowly and carefully."),
+   P("Ich kann Uhrzeit, Zahlen-, Mengen- und Preisangaben verstehen.","I can understand times, numbers, quantities and prices."),
+   P("Ich kann eine Durchsage am Bahnhof oder im Supermarkt global verstehen.","I can get the gist of an announcement at a station or in a supermarket."),
+   P("Ich kann eine Nachricht auf dem Anrufbeantworter verstehen.","I can understand a message on an answerphone.")
+  ]},
+  {g:["Lesen","Reading"], i:[
+   P("Ich kann sehr kurze, einfache Texte Satz für Satz lesen und verstehen.","I can read and understand very short, simple texts sentence by sentence."),
+   P("Ich kann konkrete Informationen in Anzeigen, Prospekten, Speisekarten und Fahrplänen finden.","I can find concrete information in ads, leaflets, menus and timetables."),
+   P("Ich kann Einzelinformationen in Listen ausfindig machen.","I can locate individual pieces of information in lists."),
+   P("Ich kann kurze, einfache schriftliche Wegerklärungen verstehen.","I can understand short, simple written directions."),
+   P("Ich kann gebräuchliche Zeichen und Schilder an öffentlichen Orten verstehen.","I can understand common signs and notices in public places."),
+   P("Ich kann sehr kurze und einfache Mitteilungen wie Postkarten und E-Mails verstehen.","I can understand very short, simple messages such as postcards and emails.")
+  ]},
+  {g:["Schreiben","Writing"], i:[
+   P("Ich kann in kurzen Mitteilungen Informationen aus dem Alltag erfragen oder weitergeben.","I can ask for or pass on everyday information in short messages."),
+   P("Ich kann in Formulare persönliche Daten eintragen: Name, Nationalität, Alter, Geburtsdatum.","I can enter personal details on forms: name, nationality, age, date of birth."),
+   P("Ich kann einfache Sätze über mich selbst und andere schreiben: wo sie leben und was sie tun.","I can write simple sentences about myself and others: where they live and what they do.","02"),
+   P("Ich kann eine kurze Mitteilung mit passender Anrede und Grußformel schreiben.","I can write a short message with an appropriate salutation and sign-off.")
+  ]}
+ ]},
+
+{id:"gram", name:["Grammatik","Grammar"], en2:["Das strukturelle Repertoire","The structural repertoire"], icon:"🔤",
+ hinweis:["Grammatik wird nie direkt geprüft — es gibt keinen Grammatikteil. Aber ohne diese Strukturen lassen sich die Aufgaben nicht lösen.",
+          "Grammar is never tested directly — there is no grammar section. But without these structures the tasks can't be done."],
+ gruppen:[
+  {g:["Aussprache & Alphabet","Sounds and the alphabet"], i:[
+   P("Das Alphabet und die Buchstabennamen","The alphabet and the letter names","01"),
+   P("Die Umlaute ä, ö, ü aussprechen","Pronouncing the umlauts ä, ö, ü","01"),
+   P("Das ß — und wann man ss schreibt","ß — and when you write ss","01"),
+   P("Lange und kurze Vokale unterscheiden","Telling long and short vowels apart","01"),
+   P("Die zwei ch-Laute (ich und ach)","The two ch sounds (ich and ach)","01"),
+   P("sch, sp und st am Wortanfang","sch, sp and st at the start of a word","01"),
+   P("Die Diphthonge ei, ai, au, eu, äu","The diphthongs ei, ai, au, eu, äu","01"),
+   P("ie als langes i — und der Unterschied zu ei","ie as a long i — and how it differs from ei","01"),
+   P("v, w, z und j richtig aussprechen","Pronouncing v, w, z and j correctly","01"),
+   P("Das vokalisierte r am Wortende","The vocalised r at the end of a word","01"),
+   P("b, d, g am Wortende härten zu p, t, k","b, d, g harden to p, t, k at the end of a word","01"),
+   P("Den eigenen Namen laut buchstabieren","Spelling your own name aloud","01")
+  ]},
+  {g:["Satzbau","Sentence structure"], i:[
+   P("Aussagesatz: Subjekt + Verb + Objekt","Statement: subject + verb + object"),
+   P("Das Verb steht immer auf Position 2","The verb always stands in second position","02"),
+   P("W-Frage: Fragewort zuerst","Wh-question: question word first","02"),
+   P("Ja/Nein-Frage: Verb zuerst","Yes/no question: verb first","02"),
+   P("Ein anderes Element vorne — das Verb bleibt auf Position 2","Another element first — the verb still holds second place","02"),
+   P("Die Satzklammer bei Modalverben und trennbaren Verben","The sentence bracket with modals and separable verbs"),
+   P("Reihenfolge im Mittelfeld: Zeit vor Ort","Order in the middle field: time before place")
+  ]},
+  {g:["Fragewörter","Question words"], i:[
+   P("wer und was","wer and was"),
+   P("wo, wohin, woher","wo, wohin, woher","02"),
+   P("wann, wie lange, wie oft","wann, wie lange, wie oft"),
+   P("wie, wie viel, wie viele, wie alt","wie, wie viel, wie viele, wie alt","02"),
+   P("warum","warum"),
+   P("welcher, welche, welches","welcher, welche, welches","02"),
+   P("was für ein","was für ein")
+  ]},
+  {g:["Pronomen","Pronouns"], i:[
+   P("Personalpronomen im Nominativ: ich, du, er, sie, es, wir, ihr, sie, Sie","Personal pronouns in the nominative: ich, du, er, sie, es, wir, ihr, sie, Sie"),
+   P("Personalpronomen im Akkusativ: mich, dich, ihn, sie, es, uns, euch","Personal pronouns in the accusative: mich, dich, ihn, sie, es, uns, euch"),
+   P("Personalpronomen im Dativ: mir, dir, ihm, ihr, uns, euch","Personal pronouns in the dative: mir, dir, ihm, ihr, uns, euch"),
+   P("Possessivartikel: mein, dein, sein, ihr, unser, euer, Ihr","Possessives: mein, dein, sein, ihr, unser, euer, Ihr","02"),
+   P("du oder Sie — die richtige Anrede wählen","du or Sie — choosing the right form of address","02"),
+   P("man und es als unpersönliches Subjekt","man and es as impersonal subjects")
+  ]},
+  {g:["Verben im Präsens","Verbs in the present"], i:[
+   P("Regelmäßige Konjugation: wohnen, machen, lernen, spielen","Regular conjugation: wohnen, machen, lernen, spielen"),
+   P("Verben mit Stamm auf -t oder -d: arbeiten, finden","Verbs with stems in -t or -d: arbeiten, finden"),
+   P("Verben mit Stamm auf -s, -ß, -z: heißen, sitzen","Verbs with stems in -s, -ß, -z: heißen, sitzen","02"),
+   P("sein — ich bin, du bist, er ist","sein — ich bin, du bist, er ist","02"),
+   P("haben — ich habe, du hast, er hat","haben — ich habe, du hast, er hat","02"),
+   P("werden — die Grundformen","werden — the basic forms"),
+   P("Vokalwechsel e → i: sprechen, nehmen, geben, essen, sehen","Stem change e → i: sprechen, nehmen, geben, essen, sehen","02"),
+   P("Vokalwechsel a → ä: fahren, schlafen, laufen","Stem change a → ä: fahren, schlafen, laufen")
+  ]},
+  {g:["Modalverben","Modal verbs"], i:[
+   P("können und müssen","können and müssen"),
+   P("dürfen und wollen","dürfen and wollen"),
+   P("möchten — die höfliche Form","möchten — the polite form"),
+   P("sollen erkennen und verstehen","Recognising and understanding sollen"),
+   P("mögen: ich mag, du magst","mögen: ich mag, du magst","02"),
+   P("Wortstellung: Modalverb auf Position 2, Infinitiv am Ende","Word order: modal in second place, infinitive at the end")
+  ]},
+  {g:["Trennbare Verben","Separable verbs"], i:[
+   P("Das Prinzip: das Präfix wandert ans Satzende","The principle: the prefix moves to the end of the sentence"),
+   P("aufstehen, anrufen, einkaufen","aufstehen, anrufen, einkaufen"),
+   P("fernsehen, mitkommen, einladen","fernsehen, mitkommen, einladen"),
+   P("Nicht trennbar: verstehen, bekommen, erzählen","Inseparable: verstehen, bekommen, erzählen")
+  ]},
+  {g:["Artikel & Genus","Articles and gender"], i:[
+   P("der, die, das","der, die, das"),
+   P("Im Plural immer die","In the plural, always die"),
+   P("ein und eine","ein and eine","02"),
+   P("kein und keine","kein and keine","02"),
+   P("Pluralformen: -e, -en, -er, -s und Umlaut","Plural forms: -e, -en, -er, -s and umlaut"),
+   P("Genus an der Endung erkennen: -ung, -heit, -keit sind feminin, -chen ist neutrum","Spotting gender from the ending: -ung, -heit, -keit are feminine, -chen is neuter")
+  ]},
+  {g:["Kasus","Cases"], i:[
+   P("Nominativ — Wer oder was?","Nominative — who or what?"),
+   P("Akkusativ — Wen oder was?","Accusative — whom or what?","02"),
+   P("Akkusativformen: den, einen, keinen","Accusative forms: den, einen, keinen","02"),
+   P("Dativ — Wem? (Grundlagen)","Dative — to whom? (basics)"),
+   P("Dativformen: dem, der, den + -n im Plural","Dative forms: dem, der, den + -n in the plural"),
+   P("Verben mit Dativ: helfen, gefallen, gehören, danken","Dative verbs: helfen, gefallen, gehören, danken"),
+   P("Feste Wendungen: Wie geht es dir? Das gefällt mir.","Fixed phrases: Wie geht es dir? Das gefällt mir.")
+  ]},
+  {g:["Negation","Negation"], i:[
+   P("nicht vor Adjektiv und Adverb","nicht before an adjective or adverb","02"),
+   P("kein für Nomen","kein for nouns","02"),
+   P("Die Position von nicht im Satz","Where nicht goes in the sentence"),
+   P("nichts, nie, niemand, gar nicht, überhaupt nicht","nichts, nie, niemand, gar nicht, überhaupt nicht","02")
+  ]},
+  {g:["Zeiten","Tenses"], i:[
+   P("Präsens für Gegenwart und Zukunft","Present tense for present and future"),
+   P("Präsens mit seit für etwas, das noch andauert","Present with seit for something still going on","02"),
+   P("Perfekt mit haben","Perfect with haben"),
+   P("Perfekt mit sein bei Bewegung und Zustandswechsel","Perfect with sein for movement and change of state"),
+   P("Partizip II regelmäßig: ge- … -t","Regular past participle: ge- … -t"),
+   P("Partizip II unregelmäßig: gegangen, gefahren, gesehen","Irregular past participles: gegangen, gefahren, gesehen"),
+   P("Verben auf -ieren: studiert, ohne ge-","Verbs in -ieren: studiert, with no ge-","02"),
+   P("Präteritum von sein und haben: war, hatte","Simple past of sein and haben: war, hatte")
+  ]},
+  {g:["Adjektive & Adverbien","Adjectives and adverbs"], i:[
+   P("Prädikativ ohne Endung: Das Haus ist groß.","Predicative, no ending: Das Haus ist groß.","02"),
+   P("Die Farben","The colours"),
+   P("Gegensatzpaare: groß/klein, gut/schlecht, teuer/billig, schnell/langsam","Opposites: groß/klein, gut/schlecht, teuer/billig, schnell/langsam"),
+   P("gern und lieber","gern and lieber","02"),
+   P("Gradangaben: sehr, zu, ein bisschen, viel, wenig","Degree words: sehr, zu, ein bisschen, viel, wenig"),
+   P("Häufigkeit: immer, oft, manchmal, nie","Frequency: immer, oft, manchmal, nie"),
+   P("Erste Adjektivendungen nach dem Artikel","First adjective endings after the article")
+  ]},
+  {g:["Präpositionen","Prepositions"], i:[
+   P("Ort: in, an, auf, bei, unter, über, vor, hinter, neben, zwischen","Place: in, an, auf, bei, unter, über, vor, hinter, neben, zwischen"),
+   P("Richtung: nach, zu, in, aus, von","Direction: nach, zu, in, aus, von"),
+   P("Herkunft: aus + Land","Origin: aus + country","02"),
+   P("Länder mit Artikel: aus der Türkei, aus den USA, aus dem Iran","Countries with an article: aus der Türkei, aus den USA, aus dem Iran","02"),
+   P("Zeit: um, am, im, seit, vor, nach, bis, ab","Time: um, am, im, seit, vor, nach, bis, ab","02"),
+   P("mit, ohne, für, gegen","mit, ohne, für, gegen"),
+   P("Verschmelzungen: im, am, zum, zur, ins, ans","Contractions: im, am, zum, zur, ins, ans")
+  ]},
+  {g:["Konjunktionen","Connectors"], i:[
+   P("und, oder","und, oder"),
+   P("aber","aber"),
+   P("denn","denn"),
+   P("weil und dass — Verb am Ende","weil and dass — verb at the end"),
+   P("deshalb","deshalb")
+  ]},
+  {g:["Zahlen, Zeit & Datum","Numbers, time and dates"], i:[
+   P("0 bis 20","0 to 20"),
+   P("21 bis 100 — die umgedrehte Reihenfolge (einundzwanzig)","21 to 100 — the reversed order (einundzwanzig)"),
+   P("Hunderter und Tausender","Hundreds and thousands"),
+   P("Ordnungszahlen: der erste, der zweite, der dritte","Ordinals: der erste, der zweite, der dritte"),
+   P("Uhrzeit offiziell: 13.17 Uhr","Clock time, official style: 13.17 Uhr"),
+   P("Uhrzeit umgangssprachlich: Viertel vor, halb drei","Clock time, colloquial: Viertel vor, halb drei"),
+   P("Die Wochentage","The days of the week"),
+   P("Monate und Jahreszeiten","Months and seasons"),
+   P("Das Datum sagen und schreiben","Saying and writing the date"),
+   P("Telefonnummern und Postleitzahlen nennen","Giving phone numbers and postcodes","01"),
+   P("Maße, Gewichte und Preise: Kilo, Liter, Grad, Euro","Measures, weights and prices: Kilo, Liter, Grad, Euro")
+  ]}
+ ]},
+
+{id:"wort", name:["Wortschatz & Themen","Vocabulary and topics"], en2:["Das Themen-Inventar","The topic inventory"], icon:"📚",
+ hinweis:["Die zehn amtlichen Themenbereiche mit ihren Unterpunkten, dazu die Wortfelder, die im Wortschatz vorkommen, aber keinen eigenen Bereich haben.",
+          "The ten official topic areas with their subtopics, plus the vocabulary fields that appear in the word list but have no area of their own."],
+ gruppen:[
+  {g:["Person","Personal details"], en:["Amtlicher Themenbereich","Official topic area"], i:[
+   P("Name, Vorname, Nachname","Name, first name, surname","02"),P("Adresse und Wohnort","Address and town","02"),P("Telefon und E-Mail","Phone and email"),
+   P("Geburtsdatum und Geburtsort","Date and place of birth","02"),P("Alter","Age","02"),P("Geschlecht","Gender"),
+   P("Familienstand und Familie","Marital status and family","02"),P("Persönliche Beziehungen","Personal relationships","02"),
+   P("Staatsangehörigkeit, Nationalität, Herkunft","Citizenship, nationality, origin","02"),P("Aussehen","Appearance"),
+   P("Gewohnheiten und Tagesablauf","Habits and daily routine")
+  ]},
+  {g:["Wohnen","Housing"], en:["Amtlicher Themenbereich","Official topic area"], i:[
+   P("Wohnung und Haus","Flat and house"),P("Räume","Rooms"),P("Einrichtung und Möbel","Furnishings and furniture"),
+   P("Haushalt und technische Geräte","Household and appliances"),P("Miete und Mietverhältnis","Rent and tenancy"),P("Wohnungswechsel und Umzug","Moving house")
+  ]},
+  {g:["Essen & Trinken","Food and drink"], en:["Amtlicher Themenbereich","Official topic area"], i:[
+   P("Nahrungsmittel","Foodstuffs"),P("Mahlzeiten","Meals"),P("Speisen","Dishes"),P("Getränke","Drinks"),
+   P("Im Restaurant und im Café bestellen","Ordering in a restaurant or café"),P("Lieblingsessen und Abneigungen","Favourite foods and dislikes","02")
+  ]},
+  {g:["Einkaufen","Shopping"], en:["Amtlicher Themenbereich","Official topic area"], i:[
+   P("Geschäfte und Supermarkt","Shops and supermarket"),P("Preis und Bezahlen","Price and paying"),P("Lebensmittel einkaufen","Buying groceries"),
+   P("Kleidung","Clothing"),P("Größen und Farben","Sizes and colours")
+  ]},
+  {g:["Körper & Gesundheit","Body and health"], en:["Kein eigener Themenbereich — Wortschatz aber Pflicht","No topic area of its own — but the vocabulary is required"], i:[
+   P("Körperteile: Kopf, Hand, Arm, Bein, Fuß, Auge, Mund, Bauch","Parts of the body: Kopf, Hand, Arm, Bein, Fuß, Auge, Mund, Bauch"),
+   P("Beim Arzt: Termin, Praxis, Sprechstunde","At the doctor's: Termin, Praxis, Sprechstunde"),
+   P("Krankheit und Schmerzen: krank, Fieber, weh tun","Illness and pain: krank, Fieber, weh tun"),
+   P("Apotheke und Medikamente","Pharmacy and medicines")
+  ]},
+  {g:["Reisen & Verkehr","Travel and transport"], en:["Amtlicher Themenbereich","Official topic area"], i:[
+   P("Privater und öffentlicher Verkehr","Private and public transport"),P("Reisen und Urlaub","Travel and holidays"),
+   P("Unterkunft und Hotel","Accommodation and hotels"),P("Gepäck","Luggage"),P("Fahrplan, Fahrkarte, Gleis, Haltestelle","Timetable, ticket, platform, stop")
+  ]},
+  {g:["Stadt & Wege","Town and directions"], en:["Aus Lesen und Hören","From the reading and listening tasks"], i:[
+   P("Orte in der Stadt","Places in town"),P("Nach dem Weg fragen und Wege beschreiben","Asking for and giving directions"),
+   P("Öffentliche Schilder und Aushänge verstehen","Understanding public signs and notices"),P("Links, rechts, geradeaus, an der Ecke","Left, right, straight on, on the corner")
+  ]},
+  {g:["Dienstleistungen","Services"], en:["Amtlicher Themenbereich","Official topic area"], i:[
+   P("Post: Brief, Briefmarke, Absender","Post: Brief, Briefmarke, Absender"),P("Telekommunikation: Telefon, Handy, Anrufbeantworter","Telecoms: Telefon, Handy, Anrufbeantworter"),
+   P("Bank und Geld: Konto, überweisen, bar zahlen","Bank and money: Konto, überweisen, bar zahlen"),P("Polizei","Police")
+  ]},
+  {g:["Arbeit & Beruf","Work and profession"], en:["Amtlicher Themenbereich","Official topic area"], i:[
+   P("Arbeitsplatz und Büro","Workplace and office"),P("Berufe benennen","Naming professions","02"),P("Urlaub","Holiday / leave"),
+   P("Termine machen und absagen","Making and cancelling appointments"),P("Kollegen und Chef","Colleagues and boss")
+  ]},
+  {g:["Erziehung & Lernen","Education and learning"], en:["Amtlicher Themenbereich","Official topic area"], i:[
+   P("Kinderbetreuung und Kindergarten","Childcare and nursery"),P("Schule, Klasse, Schüler","School, class, pupils"),
+   P("Sprachen lernen","Learning languages","02"),P("Studium und Ausbildung","University and vocational training","02")
+  ]},
+  {g:["Freizeit & Unterhaltung","Leisure and entertainment"], en:["Amtlicher Themenbereich","Official topic area"], i:[
+   P("Interessen und Hobbys","Interests and hobbies","02"),P("Sport treiben","Doing sport","02"),
+   P("Radio und Fernsehen","Radio and television"),P("Internet","Internet"),P("Lektüre und Presse","Reading and the press"),P("Musik","Music","02")
+  ]},
+  {g:["Umwelt & Wetter","Environment and weather"], en:["Amtlicher Themenbereich","Official topic area"], i:[
+   P("Klima und Wetter","Climate and weather"),P("Jahreszeiten","Seasons"),P("Pflanzen","Plants"),P("Tiere und Haustiere","Animals and pets","02")
+  ]},
+  {g:["Feste & soziale Anlässe","Celebrations and social occasions"], en:["Aus den Sprachhandlungen","From the language-function inventory"], i:[
+   P("Einladung aussprechen, annehmen, ablehnen","Issuing, accepting and declining invitations"),P("Gratulieren und gute Wünsche","Congratulating and good wishes"),
+   P("Geburtstag und Hochzeit","Birthdays and weddings"),P("Sich entschuldigen und bedanken","Apologising and thanking")
+  ]}
+ ]},
+
+{id:"format", name:["Prüfungsformat","Exam format"], en2:["Habe ich jeden Aufgabentyp geübt?","Have I practised every task type?"], icon:"📝",
+ hinweis:["Elf Aufgabenteile. Wer jeden einzelnen einmal geübt hat, erlebt am Prüfungstag keine Überraschung.",
+          "Eleven task parts. Practise each one and exam day holds no surprises."],
+ gruppen:[
+  {g:["Hören","Listening"], en:["3 Teile · 15 Aufgaben · ca. 20 Minuten","3 parts · 15 items · approx. 20 minutes"], i:[
+   P("Teil 1: Alltagsgespräche — dreigliedrige Bildauswahl, wird zweimal gespielt","Part 1: everyday conversations — three-option picture choice, played twice"),
+   P("Teil 2: Durchsagen — richtig oder falsch, wird nur einmal gespielt","Part 2: announcements — true or false, played once only"),
+   P("Teil 3: Telefonansagen — dreigliedrige Auswahl, wird zweimal gespielt","Part 3: answerphone messages — three-option choice, played twice"),
+   P("Lösungen in den letzten drei Minuten auf den Antwortbogen übertragen","Transferring answers to the answer sheet in the final three minutes")
+  ]},
+  {g:["Lesen","Reading"], en:["3 Teile · 15 Aufgaben · 25 Minuten","3 parts · 15 items · 25 minutes"], i:[
+   P("Teil 1: Kurznotizen und E-Mails — richtig oder falsch","Part 1: short notes and emails — true or false"),
+   P("Teil 2: Kleinanzeigen — a oder b zuordnen","Part 2: classified ads — matching a or b"),
+   P("Teil 3: Hinweisschilder und Aushänge — richtig oder falsch","Part 3: signs and notices — true or false")
+  ]},
+  {g:["Schreiben","Writing"], en:["2 Teile · 20 Minuten","2 parts · 20 minutes"], i:[
+   P("Teil 1: Formular mit fünf Lücken ausfüllen","Part 1: filling in a form with five gaps"),
+   P("Teil 2: Kurzmitteilung mit drei Leitpunkten, ca. 30 Wörter","Part 2: short message with three prompts, approx. 30 words"),
+   P("Anrede und Grußformel nicht vergessen — dafür gibt es einen eigenen Punkt","Not forgetting the salutation and sign-off — there's a point just for that")
+  ]},
+  {g:["Sprechen","Speaking"], en:["3 Teile · 15 Minuten · Gruppenprüfung","3 parts · 15 minutes · group exam"], i:[
+   P("Teil 1: Sich vorstellen","Part 1: introducing yourself","02"),
+   P("Teil 1: Etwas buchstabieren","Part 1: spelling something","01"),
+   P("Teil 1: Eine Nummer nennen","Part 1: giving a number","01"),
+   P("Teil 2: Mit einer Handlungskarte eine Frage stellen","Part 2: asking a question from a prompt card"),
+   P("Teil 2: Auf die Frage einer anderen Person antworten","Part 2: answering another candidate's question"),
+   P("Teil 3: Mit einem Bildkärtchen eine Bitte formulieren","Part 3: making a request from a picture card"),
+   P("Teil 3: Auf eine Bitte reagieren — verbal oder mit einer Geste","Part 3: responding to a request — verbally or with a gesture")
+  ]}
+ ]}
+];
+
+/* ============================================================
+   ZWEISPRACHIGKEIT — bilingual engine
+   Data uses ["Deutsch", "English"] pairs; t() picks the side.
+   ============================================================ */
+let LANG = "de";
+const t = x => Array.isArray(x) ? (LANG === "de" ? x[0] : (x[1] !== undefined ? x[1] : x[0])) : x;
+const et = x => esc(t(x));
+
+const UI = {
+  lernen:      ["Lernen","Learn"],
+  ueberblick:  ["Überblick","Overview"],
+  module:      ["Die vier Module","The four modules"],
+  themen:      ["Themen","Topics"],
+  grammatik:   ["Grammatik","Grammar"],
+  kann:        ["Kann-Check","Can-do check"],
+  pruefungstag:["Prüfungstag","Exam day"],
+  eckdaten:    ["Eckdaten","Key facts"],
+  eckdatenSub: ["Die Fakten, die sich nicht ändern","The facts that don't change"],
+  punkte:      ["Wie sich die 100 Punkte verteilen","How the 100 points are split"],
+  punkteSub:   ["Vier Module, gleiches Gewicht","Four modules, equal weight"],
+  noten:       ["Notenskala","Grade bands"],
+  notenSub:    ["Bestanden ab 60 Punkten","Pass mark: 60 points"],
+  regeln:      ["Regeln, die man kennen sollte","Rules worth knowing"],
+  regelnSub:   ["Die Regeln, über die viele stolpern","The rules that catch people out"],
+  quelle:      ["Quelle","Source"],
+  bewertung:   ["Bewertung","Marking"],
+  worauf:      ["Worauf es ankommt: ","What matters here: "],
+  aufgabenform:["Aufgabenform","Task format"],
+  wirdGespielt:["wird ","played "],
+  zweimal:     ["zweimal vorgespielt","twice"],
+  einmal:      ["nur einmal vorgespielt","once only"],
+  modSub:      ["Jeder Teil, jeder Aufgabentyp, jeder Punkt.","Every part, every task type, every point."],
+  kannSub:     ["Der komplette Lehrplan als Checkliste. Haken Sie ab, was schon sitzt.","The whole syllabus as a checklist. Tick what you can already do."],
+  kannWarn:    ["Seien Sie ehrlich — das ist ein Planungswerkzeug, keine Prüfung. Der Fortschritt wird beim Neuladen zurückgesetzt.","Be honest — this is a planning tool, not a test. Progress resets when you reload."],
+  abgehakt:    ["von","of"],
+  punkteAbg:   ["Punkten abgehakt","items ticked"],
+  alles:       ["Alles","All"],
+  nurOffen:    ["Nur offene zeigen","Show only unticked"],
+  nurOffenAn:  ["✓ Nur offene","✓ Only unticked"],
+  reset:       ["↺ Zurücksetzen","↺ Reset"],
+  pruefende:   ["Prüfende","Examiner"],
+  sie:         ["Sie","You"]
+};
+const u = k => t(UI[k]);
+
+/* Statische Zweisprachigkeit einmal beim Laden füllen —
+   sonst bleiben Knoten leer, die nur data-bi und keinen Inhalt haben. */
+function statischFuellen(){
+  document.querySelectorAll("[data-bi]").forEach(el=>{
+    const p = el.dataset.bi.split("||");
+    el.innerHTML = LANG==="de" ? p[0] : (p[1]!==undefined ? p[1] : p[0]);
+  });
+}
+
+function spracheUmschalten(neu){
+  LANG = neu;
+  document.documentElement.lang = neu;
+  document.querySelectorAll("[data-lang]").forEach(b=>b.classList.toggle("on", b.dataset.lang===neu));
+  statischFuellen();
+  allesNeuBauen();
+}
+
+/* ============================================================
+   LOGIK — gemeinsam für A1 und A2
+   ============================================================ */
+const $ = (s,r)=> (r||document).querySelector(s);
+const $$ = (s,r)=> Array.from((r||document).querySelectorAll(s));
+const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+const raw = x => t(x);
+
+/* ---------- Tabs ---------- */
+$("#tabs").addEventListener("click", e=>{
+  const b = e.target.closest("button[data-tab]"); if(!b) return;
+  $$("#tabs button").forEach(x=>x.classList.remove("on"));
+  b.classList.add("on");
+  $$(".panel").forEach(p=>p.classList.remove("on"));
+  const p = document.getElementById("panel-"+b.dataset.tab);
+  if(p) p.classList.add("on");
+  window.scrollTo({top:0, behavior:"smooth"});
+});
+
+/* ---------- Sprachumschalter ---------- */
+$("#sprache").addEventListener("click", e=>{
+  const b = e.target.closest("[data-lang]"); if(!b) return;
+  spracheUmschalten(b.dataset.lang);
+});
+
+/* ============================================================
+   ÜBERBLICK
+   ============================================================ */
+function ueberblickBauen(){
+  $("#fakten").innerHTML = ECKDATEN.map(f=>
+    '<div class="fakt"><dt>'+et(f.k)+'</dt><dd>'+et(f.v)+'</dd></div>').join("");
+
+  $("#punktleiste").innerHTML = MODULE.map(m=>
+    '<div class="pl-teil"><b>25</b><span>'+et(m.name)+'</span><span>'+et(m.dauer)+'</span></div>').join("");
+
+  $("#noten").innerHTML = NOTEN.map(n=>
+    '<div class="note'+(n.stufe===0?" durch":"")+'">'+
+      '<span class="p">'+esc(n.p)+'</span><span class="n">'+et(n.n)+'</span>'+
+      '<span class="balken"><i style="width:'+(n.stufe===0?100:n.stufe*25)+'%"></i></span></div>').join("");
+
+  $("#regeln").innerHTML = REGELN_HART.map(r=>
+    '<div class="regelkarte"><b>'+et(r.t)+'</b><p>'+et(r.d)+'</p></div>').join("");
+
+  const w = $("#wandel");
+  if(w && typeof WANDEL !== "undefined"){
+    w.innerHTML = WANDEL.map(x=>
+      '<div class="wandel-zeile">'+
+        '<span class="wl">'+et(x.a)+'</span>'+
+        '<span class="wp">→</span>'+
+        '<span class="wr">'+et(x.b)+'</span>'+
+        '<span class="ww">'+et(x.w)+'</span>'+
+      '</div>').join("");
+  }
+}
+
+/* ============================================================
+   MODULE
+   ============================================================ */
+function moduleBauen(){
+  $("#modSprung").innerHTML = MODULE.map(m=>
+    '<a class="chip" href="#mod-'+m.id+'">'+m.icon+' '+et(m.name)+'</a>').join("");
+
+  $("#modulListe").innerHTML = MODULE.map(m=>{
+    const teile = m.teile.map(x=>
+      '<div class="teil">'+
+        '<div class="teil-kopf"><span class="teil-nr">'+et(x.nr)+'</span>'+
+          '<h4>'+et(x.titel)+'</h4>'+
+          '<span class="teil-meta">'+et(x.aufgaben)+'</span></div>'+
+        '<p>'+t(x.was)+'</p>'+
+        '<p class="form"><b>'+u("aufgabenform")+':</b> '+t(x.form)+'</p>'+
+        (x.mal ? '<span class="hoermal '+(x.mal==="zwei"?"zwei":"eins")+'">'+
+                 u("wirdGespielt")+(x.mal==="zwei"?u("zweimal"):u("einmal"))+'</span>' : '')+
+      '</div>').join("");
+    return '<article class="karte modul" id="mod-'+m.id+'">'+
+      '<div class="mod-kopf"><span class="mod-icon">'+m.icon+'</span>'+
+        '<div class="mod-titel"><h3>'+et(m.name)+'</h3><span>'+et(m.dauer)+'</span></div>'+
+        '<div class="mod-zahlen"><b>'+et(m.roh)+'</b><br>→ '+et(m.skaliert)+'</div></div>'+
+      '<div class="mod-koerper">'+
+        '<p class="mod-ziel">'+t(m.ziel)+'</p>'+
+        '<p class="mod-aufbau">'+t(m.aufbau)+'</p>'+ teile +
+        '<div class="mod-bewertung"><span class="kopfzeile">'+u("bewertung")+'</span><ul>'+
+          m.bewertung.map(b=>'<li>'+t(b)+'</li>').join("")+'</ul></div>'+
+        '<div class="mod-tipp"><b>'+u("worauf")+'</b>'+t(m.tipp)+'</div>'+
+      '</div></article>';
+  }).join("");
+}
+
+/* ============================================================
+   THEMEN & INVENTARE
+   ============================================================ */
+function invKarten(liste){
+  return liste.map(x=>{
+    const items = (x.u || x.i);
+    return '<div class="inv-karte"><span class="inv-nr">'+items.length+'</span>'+
+      '<h4>'+et(x.b || x.g)+'</h4>'+
+      '<div class="en">'+(x.en?et(x.en):"")+'</div>'+
+      '<ul>'+items.map(i=>'<li>'+et(i)+'</li>').join("")+'</ul></div>';
+  }).join("");
+}
+function themenBauen(){
+  const h = $("#themenHinweis");
+  if(h && typeof THEMEN_HINWEIS !== "undefined") h.innerHTML = t(THEMEN_HINWEIS);
+  $("#themenGitter").innerHTML = invKarten(THEMEN);
+  $("#handlungGitter").innerHTML = invKarten(SPRACHHANDLUNGEN);
+  if($("#notionGitter") && typeof NOTIONEN !== "undefined") $("#notionGitter").innerHTML = invKarten(NOTIONEN);
+  if($("#strategieGitter") && typeof STRATEGIEN !== "undefined") $("#strategieGitter").innerHTML = invKarten(STRATEGIEN);
+  if($("#textsortenGitter") && typeof TEXTSORTEN !== "undefined") $("#textsortenGitter").innerHTML = invKarten(TEXTSORTEN);
+  const z = $("#themenZahl"); if(z) z.textContent = THEMEN.reduce((n,x)=>n+x.u.length,0);
+}
+
+/* ============================================================
+   GRAMMATIK & WORTSCHATZ
+   ============================================================ */
+function grammatikBauen(){
+  const h = $("#gramHinweis");
+  if(h && typeof GRAM_HINWEIS !== "undefined") h.innerHTML = t(GRAM_HINWEIS);
+  $("#gramListe").innerHTML = GRAMMATIK.map(g=>
+    '<div class="gram-gruppe"><h4>'+et(g.g)+'</h4>'+
+      g.i.map(x=>'<div class="gram-zeile"><span class="s">'+et(x.s)+'</span><span class="b">'+esc(x.b)+'</span></div>').join("")+
+    '</div>').join("");
+  $("#wgListe").innerHTML = WORTGRUPPEN.map(w=>
+    '<div class="wg-zeile"><span class="n">'+et(w.n)+'</span><span class="d">'+et(w.d)+'</span></div>').join("");
+}
+
+/* ============================================================
+   KANN-CHECK
+   ============================================================ */
+const chkStand = {};
+CHECK.forEach(s => s.gruppen.forEach((g,gi) => g.i.forEach((_,ii) => { chkStand[s.id+"."+gi+"."+ii] = false; })));
+const chkGesamt = Object.keys(chkStand).length;
+let chkAktiv = "alles";
+let chkNurOffen = false;
+
+function chkZaehle(sektion, gi){
+  let n=0, g=0;
+  sektion.gruppen.forEach((gr,j)=>{
+    if(gi!==undefined && j!==gi) return;
+    gr.i.forEach((_,ii)=>{ g++; if(chkStand[sektion.id+"."+j+"."+ii]) n++; });
+  });
+  return {an:n, alle:g};
+}
+function chkFilterBauen(){
+  $("#chkFilter").innerHTML =
+    '<button class="chip'+(chkAktiv==="alles"?" on":"")+'" data-f="alles">'+u("alles")+'</button>' +
+    CHECK.map(s=>'<button class="chip'+(chkAktiv===s.id?" on":"")+'" data-f="'+s.id+'">'+s.icon+' '+et(s.name)+'</button>').join("");
+  $("#chkOffen").textContent = chkNurOffen ? u("nurOffenAn") : u("nurOffen");
+  $("#chkOffen").classList.toggle("on", chkNurOffen);
+  $("#kannReset").textContent = u("reset");
+}
+function chkUebersichtZeigen(){
+  $("#chkUebersicht").innerHTML = CHECK.map(s=>{
+    const z = chkZaehle(s), p = Math.round(z.an/z.alle*100);
+    return '<button class="chk-u-karte'+(chkAktiv===s.id?" on":"")+'" data-f="'+s.id+'">'+
+      '<span class="ic">'+s.icon+'</span><span class="nm">'+et(s.name)+'</span>'+
+      '<span class="zz">'+z.an+' / '+z.alle+'</span>'+
+      '<span class="bar"><i style="width:'+p+'%"></i></span></button>';
+  }).join("");
+}
+function chkBauen(){
+  chkFilterBauen();
+  const sichtbar = CHECK.filter(s => chkAktiv==="alles" || s.id===chkAktiv);
+  $("#kannListe").innerHTML = sichtbar.map(s=>
+    '<div class="chk-sektion">'+
+      '<div class="chk-sk"><span class="ic">'+s.icon+'</span><h3>'+et(s.name)+'</h3>'+
+        '<span class="eyebrow">'+et(s.en2||"")+'</span>'+
+        '<span class="zaehler" data-zs="'+s.id+'"></span></div>'+
+      '<p class="chk-hinweis">'+t(s.hinweis)+'</p>'+
+      s.gruppen.map((g,gi)=>
+        '<div class="kann-gruppe"><div class="gk"><h4>'+et(g.g)+'</h4>'+
+          '<span class="eyebrow">'+(g.en?et(g.en):"")+'</span>'+
+          '<span class="zaehler" data-z="'+s.id+'.'+gi+'"></span></div>'+
+          g.i.map((it,ii)=>{
+            const k = s.id+"."+gi+"."+ii;
+            const lek = it.lek && LEKTIONEN[it.lek];
+            return '<div class="chk-item'+(chkStand[k]?" an":"")+'" data-k="'+k+'">'+
+              '<button class="chk-toggle"><span class="kann-box">✓</span>'+
+                '<span class="txt">'+et(it.t)+'</span></button>'+
+              (lek ? '<a class="chk-lek" href="'+esc(lek.datei)+'">L'+esc(it.lek)+' →</a>' : '')+
+            '</div>';
+          }).join("")+
+        '</div>').join("")+
+    '</div>').join("");
+  chkStandZeigen();
+}
+function chkStandZeigen(){
+  let an = 0;
+  Object.keys(chkStand).forEach(k=>{ if(chkStand[k]) an++; });
+  const p = Math.round(an/chkGesamt*100);
+  $("#kannZahl").textContent = p+"%";
+  $("#kannRing").style.background = "conic-gradient(var(--gelb) "+p+"%, var(--karte-2) 0)";
+  $("#kannText").textContent = an+" "+u("abgehakt")+" "+chkGesamt+" "+u("punkteAbg");
+  $("#kannBalken").style.width = p+"%";
+  CHECK.forEach(s=>{
+    const zs = $('[data-zs="'+s.id+'"]');
+    if(zs){ const z = chkZaehle(s); zs.textContent = z.an+" / "+z.alle; }
+    s.gruppen.forEach((g,gi)=>{
+      const z = $('[data-z="'+s.id+'.'+gi+'"]');
+      if(z){ const c = chkZaehle(s,gi); z.textContent = c.an+" / "+c.alle; }
+    });
+  });
+  chkUebersichtZeigen();
+  chkOffenAnwenden();
+}
+function chkOffenAnwenden(){
+  $$("#kannListe .chk-item").forEach(el=> el.classList.toggle("weg", chkNurOffen && chkStand[el.dataset.k]));
+  $$("#kannListe .kann-gruppe").forEach(g=>
+    g.classList.toggle("weg", chkNurOffen && $$(".chk-item:not(.weg)", g).length===0));
+}
+$("#kannListe").addEventListener("click", e=>{
+  const b = e.target.closest(".chk-toggle"); if(!b) return;
+  const item = b.closest(".chk-item"), k = item.dataset.k;
+  chkStand[k] = !chkStand[k];
+  item.classList.toggle("an", chkStand[k]);
+  chkStandZeigen();
+});
+function chkFiltern(f){ chkAktiv = f; chkBauen(); }
+$("#chkFilter").addEventListener("click", e=>{
+  const b = e.target.closest("[data-f]"); if(b) chkFiltern(b.dataset.f);
+});
+$("#chkUebersicht").addEventListener("click", e=>{
+  const b = e.target.closest("[data-f]"); if(!b) return;
+  chkFiltern(chkAktiv===b.dataset.f ? "alles" : b.dataset.f);
+  $("#kannListe").scrollIntoView({behavior:"smooth", block:"start"});
+});
+$("#chkOffen").addEventListener("click", ()=>{
+  chkNurOffen = !chkNurOffen; chkFilterBauen(); chkOffenAnwenden();
+});
+$("#kannReset").addEventListener("click", ()=>{
+  Object.keys(chkStand).forEach(k=> chkStand[k]=false); chkBauen();
+});
+
+/* ============================================================
+   PRÜFUNGSTAG
+   ============================================================ */
+function ablaufBauen(){
+  $("#ablauf").innerHTML = SPRECHEN_ABLAUF.map(s=>
+    '<div class="ab-schritt"><span class="ab-phase">'+et(s.phase)+'</span>'+
+      '<div class="ab-zeile pr"><span class="ab-wer">'+u("pruefende")+'</span><span class="ab-was">„'+t(s.pruefer)+'"</span></div>'+
+      (t(s.du)!=="—" ? '<div class="ab-zeile du"><span class="ab-wer">'+u("sie")+'</span><span class="ab-was">'+t(s.du)+'</span></div>' : '')+
+      '<div class="ab-hinweis">'+t(s.hinweis)+'</div></div>').join("");
+}
+
+/* ---------- alles ---------- */
+function allesNeuBauen(){
+  ueberblickBauen(); moduleBauen(); themenBauen(); grammatikBauen(); chkBauen(); ablaufBauen();
+}
+allesNeuBauen();
+
+function kopfBauen(){
+  $("#hTitel").innerHTML = et(KOPF.titel)+'<span class="zeile2">'+et(KOPF.zeile2)+'</span>';
+  $("#hUnter").innerHTML = t(KOPF.unter);
+  $("#hIntro1").innerHTML = t(KOPF.intro1);
+  $("#hIntro2").innerHTML = t(KOPF.intro2);
+}
+const _alt = allesNeuBauen;
+allesNeuBauen = function(){ _alt(); kopfBauen(); };
+statischFuellen();
+kopfBauen();
+
+</script>
+</body>
+</html>

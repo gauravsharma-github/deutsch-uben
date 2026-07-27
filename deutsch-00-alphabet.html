@@ -1,0 +1,1513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0E1116">
+<title>Das Alphabet &amp; die Aussprache · Deutsch A1 · Lektion 00</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --beton:#0E1116;
+  --karte:#171B22;
+  --karte-2:#1E232C;
+  --karte-3:#252B35;
+  --tinte:#E9E7E0;
+  --tinte-2:#A4AAB7;
+  --tinte-3:#767D8B;
+  --linie:rgba(190,208,235,.14);
+  --linie-2:rgba(190,208,235,.075);
+  --gelb:#FFC94A;
+  --gelb-weich:rgba(255,201,74,.13);
+  --gelb-tief:#FFD87A;
+  --gelb-rand:rgba(255,201,74,.34);
+  --rot:#FF6E60;
+  --rot-weich:rgba(255,110,96,.13);
+  --gruen:#4FD08C;
+  --gruen-weich:rgba(79,208,140,.12);
+  --stahl:#7FB4EA;
+  --stahl-weich:rgba(127,180,234,.10);
+  --r:10px;
+  --r-gross:18px;
+  --schatten:0 14px 38px rgba(0,0,0,.44);
+  --schatten-klein:0 6px 18px rgba(0,0,0,.34);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth; -webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:'IBM Plex Sans',system-ui,-apple-system,sans-serif;
+  color:var(--tinte);
+  background-color:var(--beton);
+  background-image:
+    radial-gradient(820px 460px at 6% -6%, rgba(255,201,74,.10), transparent 60%),
+    radial-gradient(900px 520px at 102% 1%, rgba(127,180,234,.09), transparent 55%),
+    linear-gradient(rgba(190,208,235,.030) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(190,208,235,.030) 1px, transparent 1px);
+  background-size:100% 100%, 100% 100%, 24px 24px, 24px 24px;
+  background-repeat:no-repeat, no-repeat, repeat, repeat;
+  min-height:100vh;
+  -webkit-font-smoothing:antialiased;
+  line-height:1.5;
+}
+h1,h2,h3,.display{font-family:'Archivo Black',Impact,sans-serif; font-weight:400; letter-spacing:-.02em; line-height:1.04; margin:0}
+.mono{font-family:'IBM Plex Mono',ui-monospace,monospace}
+button{font-family:inherit; color:inherit; cursor:pointer; border:0; background:none}
+input{font-family:inherit; color:inherit}
+:focus-visible{outline:2px solid var(--gelb); outline-offset:3px; border-radius:6px}
+.wrap{max-width:940px; margin:0 auto; padding:0 18px}
+
+/* ============ eyebrow / label ============ */
+.eyebrow{
+  font-family:'IBM Plex Mono',monospace; font-size:11px; font-weight:500;
+  letter-spacing:.16em; text-transform:uppercase; color:var(--tinte-3);
+}
+.marker{
+  background:linear-gradient(180deg, transparent 44%, var(--gelb) 44%, var(--gelb) 94%, transparent 94%);
+  color:var(--beton); padding:0 3px; font-weight:600;
+}
+
+/* ============ header ============ */
+header.site{padding:36px 0 0}
+.kopf{display:flex; gap:20px; align-items:flex-start; justify-content:space-between; flex-wrap:wrap}
+.titelblock{flex:1 1 340px; min-width:280px; display:flex; flex-direction:column; align-items:flex-start}
+.zurueck{
+  display:inline-flex; align-items:center; gap:8px; margin-bottom:16px; padding:7px 15px;
+  font-size:12.5px; font-weight:500; background:var(--karte-2); border:1px solid var(--linie);
+  border-radius:100px; color:var(--tinte-2); text-decoration:none; transition:all .16s;
+}
+.zurueck:hover{background:var(--karte-3); color:var(--tinte)}
+.lektionsnr{
+  display:inline-flex; align-items:center; gap:10px; margin-bottom:14px;
+  background:var(--gelb-weich); border:1px solid var(--gelb-rand);
+  padding:5px 12px; border-radius:100px;
+}
+.lektionsnr b{font-family:'IBM Plex Mono',monospace; font-size:11px; font-weight:600; letter-spacing:.14em; color:var(--gelb)}
+.lektionsnr .eyebrow{color:var(--tinte-2)}
+h1{font-size:clamp(34px,7.4vw,60px)}
+h1 .zeile2{display:block; color:var(--stahl); opacity:.92}
+.untertitel{margin:14px 0 0; color:var(--tinte-2); font-size:15px; max-width:52ch}
+.untertitel em{color:var(--tinte); font-style:italic}
+.xpbox{
+  flex:0 0 auto; background:var(--karte); border:1px solid var(--linie);
+  border-radius:var(--r-gross); padding:13px 18px; box-shadow:var(--schatten-klein);
+  text-align:right; min-width:112px;
+}
+.xpbox .zahl{font-family:'Archivo Black',sans-serif; font-size:28px; line-height:1; display:block; color:var(--gelb)}
+.xpbox .eyebrow{display:block; margin-top:4px}
+
+/* ============ tabs ============ */
+.tableiste{position:sticky; top:0; z-index:40; margin:28px 0 0; background:rgba(14,17,22,.90); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px)}
+.tabs{display:flex; gap:3px; overflow-x:auto; border-bottom:1px solid var(--linie); padding-top:8px; scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{
+  flex:0 0 auto; padding:11px 15px 12px; font-size:13.5px; font-weight:500; color:var(--tinte-2);
+  border-radius:var(--r) var(--r) 0 0; position:relative;
+  white-space:nowrap; transition:background .16s, color .16s;
+}
+.tabs button::after{
+  content:""; position:absolute; left:12px; right:12px; bottom:0; height:2px;
+  background:var(--gelb); border-radius:2px; transform:scaleX(0); transition:transform .2s ease;
+}
+.tabs button:hover{background:var(--karte); color:var(--tinte)}
+.tabs button.on{background:var(--karte); color:var(--tinte)}
+.tabs button.on::after{transform:scaleX(1)}
+.tabs button .ic{margin-right:7px; opacity:.9}
+.panel{display:none; padding:32px 0 90px; animation:auf .3s ease}
+.panel.on{display:block}
+@keyframes auf{from{opacity:0; transform:translateY(8px)} to{opacity:1; transform:none}}
+
+/* ============ generic bits ============ */
+.abschnitt-kopf{display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; margin:0 0 18px}
+.abschnitt-kopf h2{font-size:clamp(20px,3.4vw,26px)}
+.hinweis{font-size:13.5px; color:var(--tinte-2)}
+.hinweis .mono{color:var(--gelb-tief)}
+.karte{background:var(--karte); border:1px solid var(--linie); border-radius:var(--r-gross); box-shadow:var(--schatten)}
+.knopf{
+  display:inline-flex; align-items:center; gap:8px; padding:10px 17px; font-size:13.5px; font-weight:600;
+  background:var(--karte-2); border:1px solid var(--linie); border-radius:100px;
+  transition:transform .12s, background .16s, border-color .16s;
+}
+.knopf:hover{background:var(--karte-3); border-color:var(--linie); transform:translateY(-1px)}
+.knopf:active{transform:translateY(0)}
+.knopf.voll{background:var(--gelb); border-color:var(--gelb); color:var(--beton)}
+.knopf.voll:hover{background:var(--gelb-tief); border-color:var(--gelb-tief)}
+.knopf.klein{padding:7px 13px; font-size:12.5px}
+.hoeren{
+  flex:0 0 auto; width:30px; height:30px; border-radius:50%; border:1px solid var(--linie);
+  background:var(--karte-2); display:inline-flex; align-items:center; justify-content:center;
+  font-size:13px; line-height:1; transition:background .16s, border-color .16s, transform .14s;
+}
+.hoeren:hover{background:var(--gelb); border-color:var(--gelb); transform:scale(1.1)}
+.hoeren.klingt{background:var(--gelb); border-color:var(--gelb)}
+.chips{display:flex; gap:8px; flex-wrap:wrap}
+.chip{
+  padding:7px 14px; font-size:12.5px; font-weight:500; border:1px solid var(--linie);
+  background:var(--karte); border-radius:100px; color:var(--tinte-2); transition:all .16s;
+}
+.chip:hover{background:var(--karte-2); color:var(--tinte)}
+.chip.on{background:var(--gelb); border-color:var(--gelb); color:var(--beton); font-weight:600}
+
+/* ============ LERNEN ============ */
+.intro-notiz{
+  padding:20px 22px; margin:0 0 28px; border:1px solid var(--linie); border-left:3px solid var(--gelb);
+  background:var(--karte); border-radius:var(--r-gross); box-shadow:var(--schatten-klein);
+}
+.intro-notiz p{margin:9px 0 0; font-size:14.5px; color:var(--tinte-2)}
+.intro-notiz p:first-of-type{margin-top:7px}
+.intro-notiz b{color:var(--tinte)}
+.frageliste{display:flex; flex-direction:column; gap:16px}
+.fragekarte{overflow:hidden; scroll-margin-top:70px; transition:border-color .18s}
+.fragekarte:hover{border-color:rgba(190,208,235,.22)}
+.fk-kopf{display:flex; align-items:stretch; border-bottom:1px solid var(--linie-2); background:var(--karte-2)}
+.fk-nr{
+  flex:0 0 56px; display:flex; align-items:center; justify-content:center;
+  font-family:'Archivo Black',sans-serif; font-size:17px;
+  background:var(--gelb); color:var(--beton);
+}
+.fk-frage{flex:1 1 auto; padding:14px 16px; display:flex; align-items:center; gap:11px; flex-wrap:wrap}
+.fk-frage .de{font-family:'Archivo Black',sans-serif; font-size:clamp(17px,3vw,21px)}
+.fk-frage .en{font-size:13px; color:var(--tinte-2); width:100%; margin-top:-2px}
+.fk-koerper{padding:15px 16px 17px}
+.antwort{display:flex; align-items:flex-start; gap:11px; padding:9px 0; border-bottom:1px solid var(--linie-2)}
+.antwort:last-of-type{border-bottom:0}
+.antwort .txt{flex:1 1 auto}
+.antwort .a-de{font-size:15px; font-weight:500}
+.antwort .a-en{font-size:12.5px; color:var(--tinte-3); margin-top:2px}
+.regel{
+  margin:15px 0 0; padding:14px 16px; background:var(--stahl-weich); border-radius:var(--r);
+  border:1px solid rgba(127,180,234,.18); font-size:13.5px; color:var(--tinte-2); line-height:1.6;
+}
+.regel b{color:var(--tinte)}
+.regel .kopfzeile{display:block; font-family:'IBM Plex Mono',monospace; font-size:10.5px; font-weight:600; letter-spacing:.15em; text-transform:uppercase; color:var(--stahl); margin-bottom:6px}
+.regel code{font-family:'IBM Plex Mono',monospace; background:rgba(255,255,255,.06); color:var(--tinte); padding:2px 6px; border-radius:5px; font-size:12.5px; border:1px solid var(--linie-2)}
+.regel code b{color:var(--gelb-tief)}
+
+/* ============ KARTEN ============ */
+.steuerung{display:flex; gap:9px; flex-wrap:wrap; align-items:center; margin-bottom:16px}
+.fortschritt{height:4px; background:var(--karte-2); border-radius:100px; overflow:hidden; margin:2px 0 18px}
+.fortschritt i{display:block; height:100%; background:var(--gelb); width:0; transition:width .35s}
+.fc-buehne{perspective:1400px; margin:0 auto 18px; max-width:620px}
+.fc-karte{
+  position:relative; width:100%; min-height:248px; cursor:pointer;
+  transform-style:preserve-3d; transition:transform .55s cubic-bezier(.4,.1,.2,1);
+}
+.fc-karte.um{transform:rotateY(180deg)}
+.fc-seite{
+  position:absolute; inset:0; backface-visibility:hidden; -webkit-backface-visibility:hidden;
+  display:flex; flex-direction:column; align-items:center; justify-content:center; gap:12px;
+  padding:28px 26px; text-align:center;
+  background:var(--karte); border:1px solid var(--linie); border-radius:var(--r-gross);
+  box-shadow:var(--schatten);
+}
+.fc-rueck{transform:rotateY(180deg); background:#1D1E18; border-color:var(--gelb-rand)}
+.fc-seite .kat{position:absolute; top:14px; left:16px}
+.fc-seite .tipp{position:absolute; bottom:13px; right:16px; font-size:10.5px; color:var(--tinte-3)}
+.fc-text{font-family:'Archivo Black',sans-serif; font-size:clamp(20px,4.3vw,29px); line-height:1.16}
+.fc-rueck .fc-text{color:var(--gelb-tief)}
+.fc-neben{font-size:13.5px; color:var(--tinte-2); max-width:44ch}
+.fc-note{
+  font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--gelb-tief);
+  background:var(--gelb-weich); border:1px solid var(--gelb-rand); padding:5px 10px; border-radius:6px;
+}
+.bewerten{display:flex; gap:10px; justify-content:center; flex-wrap:wrap}
+.leer{text-align:center; padding:44px 20px; color:var(--tinte-2)}
+
+/* ============ QUIZ ============ */
+.q-karte{padding:24px 22px; max-width:660px; margin:0 auto}
+.q-satz{font-size:clamp(17px,3.2vw,22px); font-weight:600; line-height:1.5; margin:8px 0 5px}
+.q-satz .luecke{
+  display:inline-block; min-width:76px; border-bottom:2px solid var(--gelb);
+  text-align:center; font-family:'IBM Plex Mono',monospace; color:var(--gelb-tief);
+}
+.q-en{font-size:13px; color:var(--tinte-3); margin-bottom:18px}
+.opts{display:grid; gap:9px}
+.opt{
+  text-align:left; padding:13px 15px; font-size:14.5px; font-weight:500;
+  background:var(--karte-2); border:1px solid var(--linie); border-radius:var(--r);
+  display:flex; align-items:center; gap:12px; transition:all .14s;
+}
+.opt:hover:not(.aus){border-color:var(--gelb-rand); background:var(--karte-3)}
+.opt .buchst{
+  flex:0 0 25px; height:25px; border-radius:6px; background:var(--karte-3); border:1px solid var(--linie);
+  display:flex; align-items:center; justify-content:center;
+  font-family:'IBM Plex Mono',monospace; font-size:12px; font-weight:600; color:var(--tinte-2);
+}
+.opt.richtig{background:var(--gruen-weich); border-color:rgba(79,208,140,.45)}
+.opt.richtig .buchst{background:var(--gruen); color:var(--beton); border-color:var(--gruen)}
+.opt.falsch{background:var(--rot-weich); border-color:rgba(255,110,96,.45)}
+.opt.falsch .buchst{background:var(--rot); color:var(--beton); border-color:var(--rot)}
+.opt.aus{cursor:default}
+.rueckmeldung{display:none; margin-top:16px; padding:14px 16px; border-radius:var(--r); font-size:14px; border:1px solid; color:var(--tinte-2); line-height:1.6}
+.rueckmeldung.zeig{display:block}
+.rueckmeldung.gut{background:var(--gruen-weich); border-color:rgba(79,208,140,.32)}
+.rueckmeldung.schlecht{background:var(--rot-weich); border-color:rgba(255,110,96,.32)}
+.rueckmeldung b{color:var(--tinte)}
+.rueckmeldung > b:first-child{display:block; margin-bottom:5px}
+.rueckmeldung code{font-family:'IBM Plex Mono',monospace; background:rgba(255,255,255,.06); color:var(--tinte); padding:2px 6px; border-radius:5px; font-size:12.5px}
+.rueckmeldung code{color:var(--gelb-tief)}
+.fuss{display:flex; justify-content:space-between; align-items:center; gap:12px; margin-top:18px; flex-wrap:wrap}
+.punkte{font-family:'IBM Plex Mono',monospace; font-size:12.5px; color:var(--tinte-3)}
+
+/* ============ DRILL ============ */
+.drillbox{max-width:600px; margin:0 auto; text-align:center}
+.drill-frage{
+  padding:34px 24px; margin-bottom:14px; background:var(--karte);
+  border:1px solid var(--linie); border-radius:var(--r-gross); box-shadow:var(--schatten);
+}
+.drill-frage .satz{font-family:'Archivo Black',sans-serif; font-size:clamp(19px,4vw,27px); line-height:1.2}
+.drill-frage .satz em{font-style:normal; color:var(--gelb); border-bottom:3px solid var(--gelb-rand)}
+.drill-frage .hilf{font-size:13px; color:var(--tinte-3); margin-top:11px}
+.grossopts{display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:10px}
+.grossopt{
+  padding:18px 12px; font-family:'Archivo Black',sans-serif; font-size:16px;
+  background:var(--karte-2); border:1px solid var(--linie); border-radius:var(--r);
+  transition:all .14s;
+}
+.grossopt:hover{background:var(--karte-3); border-color:var(--gelb-rand); transform:translateY(-2px)}
+.grossopt.richtig{background:var(--gruen); border-color:var(--gruen); color:var(--beton); transform:none}
+.grossopt.falsch{background:var(--rot); border-color:var(--rot); color:var(--beton); transform:none}
+.streifen{display:flex; justify-content:center; gap:24px; margin-top:18px; font-family:'IBM Plex Mono',monospace; font-size:12.5px; color:var(--tinte-3)}
+.streifen b{color:var(--gelb); font-size:15px}
+
+/* ============ TIPPEN ============ */
+.tippbox{max-width:640px; margin:0 auto; padding:26px 22px}
+.tipp-en{font-size:clamp(18px,3.4vw,24px); font-weight:600; margin-bottom:6px}
+.tipp-hilf{font-size:12.5px; color:var(--tinte-3); margin-bottom:16px}
+.tippfeld{
+  width:100%; padding:15px 16px; font-size:17px; font-weight:500;
+  background:var(--karte-2); border:1px solid var(--linie); border-radius:var(--r);
+  transition:border-color .16s, background .16s;
+}
+.tippfeld::placeholder{color:var(--tinte-3)}
+.tippfeld:focus{outline:none; border-color:var(--gelb); background:var(--karte-3)}
+.tippfeld.gut{border-color:var(--gruen); background:var(--gruen-weich)}
+.tippfeld.schlecht{border-color:var(--rot); background:var(--rot-weich)}
+.umlaute{display:flex; gap:7px; margin-top:10px; flex-wrap:wrap}
+.umlaute button{
+  width:38px; height:36px; border:1px solid var(--linie); border-radius:var(--r);
+  background:var(--karte-2); font-size:15px; font-weight:600; transition:all .14s;
+}
+.umlaute button:hover{background:var(--gelb); border-color:var(--gelb); color:var(--beton)}
+
+/* ============ ZUORDNEN ============ */
+.matchgitter{display:grid; grid-template-columns:1fr 1fr; gap:12px; max-width:680px; margin:0 auto}
+.spalte{display:flex; flex-direction:column; gap:10px}
+.spalte h3{font-family:'IBM Plex Mono',monospace; font-size:11px; font-weight:500; letter-spacing:.15em; text-transform:uppercase; color:var(--tinte-3); text-align:center; margin-bottom:2px}
+.kachel{
+  padding:14px 13px; font-size:14px; font-weight:500; text-align:left; line-height:1.35;
+  background:var(--karte); border:1px solid var(--linie); border-radius:var(--r);
+  transition:all .14s; min-height:54px;
+}
+.kachel:hover:not(.weg){background:var(--karte-2); border-color:var(--gelb-rand)}
+.kachel.gewaehlt{background:var(--gelb); border-color:var(--gelb); color:var(--beton); font-weight:600}
+.kachel.weg{opacity:.22; cursor:default; border-style:dashed}
+.kachel.wackel{animation:wackel .34s}
+@keyframes wackel{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+
+/* ============ STECKBRIEF ============ */
+.sb-lauf{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:24px; align-items:start}
+.sb-blatt{
+  background:var(--karte); border:1px solid var(--linie); border-radius:var(--r-gross);
+  box-shadow:var(--schatten); overflow:hidden;
+}
+.sb-kopf{background:var(--karte-2); border-bottom:1px solid var(--linie); padding:15px 20px; display:flex; align-items:center; justify-content:space-between; gap:10px}
+.sb-kopf .display{font-size:19px; color:var(--gelb); letter-spacing:.04em}
+.sb-felder{padding:18px 20px 22px}
+.feld{display:flex; align-items:baseline; gap:12px; padding:8px 0; border-bottom:1px solid var(--linie-2)}
+.feld:last-child{border-bottom:0}
+.feld label{
+  flex:0 0 108px; font-family:'IBM Plex Mono',monospace; font-size:10.5px; font-weight:500;
+  letter-spacing:.1em; text-transform:uppercase; color:var(--tinte-3);
+}
+.feld input{
+  flex:1 1 auto; min-width:0; border:0; border-bottom:1px solid transparent; background:transparent;
+  font-size:15px; font-weight:500; padding:4px 3px; border-radius:3px 3px 0 0;
+}
+.feld input:hover{border-bottom-color:var(--linie)}
+.feld input:focus{outline:none; border-bottom-color:var(--gelb); background:var(--gelb-weich)}
+.sb-ausgabe{
+  background:var(--karte); border:1px solid var(--linie); border-radius:var(--r-gross);
+  padding:22px; box-shadow:var(--schatten); position:sticky; top:80px;
+}
+.sb-ausgabe .eyebrow{margin-bottom:12px; display:block}
+#sbText{font-size:16px; line-height:1.85; color:var(--tinte-2)}
+#sbText .h{background:var(--gelb-weich); color:var(--gelb-tief); border-bottom:1px solid var(--gelb-rand); padding:1px 3px; border-radius:3px}
+#sbText p{margin:0}
+.sb-aktionen{display:flex; gap:10px; flex-wrap:wrap; margin-top:18px; padding-top:16px; border-top:1px solid var(--linie-2)}
+.sb-tipp{margin-top:16px; font-size:12.5px; color:var(--tinte-3); line-height:1.6}
+
+/* ============ footer ============ */
+footer.site{border-top:1px solid var(--linie); padding:24px 0 48px; margin-top:20px}
+footer.site .zeile{display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; font-size:12.5px; color:var(--tinte-3)}
+footer.site em{color:var(--tinte-2)}
+footer.site .mono{color:var(--gelb-tief)}
+
+@media (max-width:760px){
+  .sb-lauf{grid-template-columns:1fr}
+  .sb-ausgabe{position:static}
+  .matchgitter{gap:9px}
+  .kachel{font-size:13px; padding:12px 11px; min-height:50px}
+  .fk-nr{flex-basis:44px; font-size:15px}
+  .xpbox{min-width:0; padding:10px 14px}
+  .xpbox .zahl{font-size:23px}
+  .feld{flex-wrap:wrap; gap:2px}
+  .feld label{flex-basis:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms !important; transition-duration:.01ms !important}
+}
+
+
+/* ============ ALPHABET-TAFEL ============ */
+.alpha-gitter{
+  display:grid; grid-template-columns:repeat(auto-fill,minmax(78px,1fr)); gap:8px; margin-bottom:22px;
+}
+.alpha-kachel{
+  display:flex; flex-direction:column; align-items:center; justify-content:center; gap:3px;
+  padding:13px 6px 11px; background:var(--karte); border:1px solid var(--linie);
+  border-radius:var(--r); transition:all .14s;
+}
+.alpha-kachel:hover{background:var(--karte-2); border-color:var(--gelb-rand); transform:translateY(-2px)}
+.alpha-kachel .ab{font-family:'Archivo Black',sans-serif; font-size:23px; line-height:1}
+.alpha-kachel .an{font-family:'IBM Plex Mono',monospace; font-size:9.5px; color:var(--tinte-3); letter-spacing:.04em}
+.alpha-kachel.on{background:var(--gelb); border-color:var(--gelb)}
+.alpha-kachel.on .ab{color:var(--beton)}
+.alpha-kachel.on .an{color:rgba(14,17,22,.62)}
+.alpha-detail{
+  background:var(--karte); border:1px solid var(--linie); border-radius:var(--r-gross);
+  padding:20px 22px; box-shadow:var(--schatten);
+}
+.ad-kopf{display:flex; align-items:center; gap:16px; padding-bottom:15px; border-bottom:1px solid var(--linie-2)}
+.ad-buchst{
+  flex:0 0 auto; font-family:'Archivo Black',sans-serif; font-size:38px; line-height:1;
+  color:var(--gelb); min-width:52px; text-align:center;
+}
+.ad-text{flex:1 1 auto; min-width:0}
+.ad-name{font-size:16px; font-weight:600}
+.ad-klang{font-size:13.5px; color:var(--tinte-2); margin-top:3px; line-height:1.55}
+.ad-woerter{display:flex; flex-wrap:wrap; gap:9px; margin-top:15px}
+.ad-wort{
+  display:flex; flex-direction:column; align-items:flex-start; gap:1px;
+  padding:9px 14px; background:var(--karte-2); border:1px solid var(--linie);
+  border-radius:var(--r); text-align:left; transition:all .14s;
+}
+.ad-wort:hover{background:var(--karte-3); border-color:var(--gelb-rand)}
+.ad-wort b{font-size:15px; font-weight:600}
+.ad-wort span{font-size:11.5px; color:var(--tinte-3)}
+
+/* ============ Beispielwörter in den Regelkarten ============ */
+.beispiel-gitter{display:grid; grid-template-columns:repeat(auto-fill,minmax(272px,1fr)); gap:0 26px}
+.beispiel-gitter .antwort{border-bottom:1px solid var(--linie-2)}
+.laut-tag{
+  flex:0 0 auto; align-self:center;
+  font-family:'IBM Plex Mono',monospace; font-size:10.5px; font-weight:500; letter-spacing:.05em;
+  color:var(--gelb-tief); background:var(--gelb-weich); border:1px solid var(--gelb-rand);
+  padding:3px 9px; border-radius:100px; white-space:nowrap;
+}
+.trenner{height:1px; background:var(--linie); margin:34px 0 30px}
+
+/* ============ BUCHSTABIEREN ============ */
+.bs-namen{
+  font-family:'IBM Plex Mono',monospace; font-size:clamp(15px,3.4vw,21px); font-weight:500;
+  color:var(--gelb-tief); line-height:1.7; margin-bottom:6px; word-spacing:.06em;
+}
+.bs-en{font-size:13px; color:var(--tinte-3); margin-bottom:17px}
+
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap kopf">
+    <div class="titelblock">
+      <a class="zurueck" href="index.html">← Alle Lektionen</a>
+      <div class="lektionsnr"><b>LEKTION 00</b><span class="eyebrow">Deutsch A1</span></div>
+      <h1>Das Alphabet<span class="zeile2">Sounds before words</span></h1>
+      <p class="untertitel">Every letter, what it's called, and the rules that decide how it actually sounds. Start here &mdash; get the sounds right once and every chapter after this one gets easier.</p>
+    </div>
+    <div class="xpbox">
+      <span class="zahl" id="xpZahl">0</span>
+      <span class="eyebrow">Punkte</span>
+    </div>
+  </div>
+</header>
+
+<div class="tableiste">
+  <div class="wrap">
+    <nav class="tabs" id="tabs" role="tablist">
+      <button class="on" data-tab="lernen" role="tab"><span class="ic">📖</span>Lernen</button>
+      <button data-tab="karten" role="tab"><span class="ic">🃏</span>Karten</button>
+      <button data-tab="quiz" role="tab"><span class="ic">✏️</span>Quiz</button>
+      <button data-tab="drill" role="tab"><span class="ic">⚡</span>Drill</button>
+      <button data-tab="zuordnen" role="tab"><span class="ic">🔗</span>Zuordnen</button>
+      <button data-tab="buchstabieren" role="tab"><span class="ic">🗣️</span>Buchstabieren</button>
+    </nav>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <section class="panel on" id="panel-lernen">
+    <div class="abschnitt-kopf">
+      <h2>Die Buchstabentafel</h2>
+      <span class="hinweis">Tap any letter to hear it and see its example words.</span>
+    </div>
+    <div class="steuerung">
+      <button class="knopf klein" id="alphaAlle">🔊 Das ganze Alphabet</button>
+    </div>
+    <div class="alpha-gitter" id="alphaGitter"></div>
+    <div class="alpha-detail" id="alphaDetail"></div>
+
+    <div class="trenner"></div>
+
+    <div class="abschnitt-kopf">
+      <h2>Die Regeln</h2>
+      <span class="hinweis">Ten rules that decide how any German word sounds.</span>
+    </div>
+    <div class="intro-notiz">
+      <span class="eyebrow">Warum das zuerst kommt · Why this comes first</span>
+      <p>German spelling is honest. Unlike English, the written word tells you almost exactly how to say it &mdash; once you know about a dozen rules, you can read a word you've never seen and get it right.</p>
+      <p>The rules worth the most effort aren't the exotic letters. They're <b>vowel length</b>, the two sounds of <b>ch</b>, and the <b>r</b> you mostly don't pronounce. Everything else is detail.</p>
+    </div>
+    <div class="frageliste" id="regelListe"></div>
+  </section>
+
+  <section class="panel" id="panel-karten">
+    <div class="abschnitt-kopf">
+      <h2>Karten</h2>
+      <span class="hinweis">Click the card to flip &middot; <span class="mono">Space</span> flip &middot; <span class="mono">1</span> again &middot; <span class="mono">2</span> got it</span>
+    </div>
+    <div class="steuerung">
+      <div class="chips" id="fcRichtung">
+        <button class="chip on" data-dir="de-en">DE → EN</button>
+        <button class="chip" data-dir="en-de">EN → DE</button>
+        <button class="chip" data-dir="mix">Gemischt</button>
+      </div>
+    </div>
+    <div class="steuerung"><div class="chips" id="fcKat"></div></div>
+    <div class="fortschritt"><i id="fcBalken"></i></div>
+    <div class="fc-buehne">
+      <div class="fc-karte" id="fcKarte" tabindex="0" role="button" aria-label="Flip card">
+        <div class="fc-seite fc-vorn">
+          <span class="eyebrow kat" id="fcKat1"></span>
+          <div class="fc-text" id="fcVornText"></div>
+          <span class="tipp mono">click / space</span>
+        </div>
+        <div class="fc-seite fc-rueck">
+          <span class="eyebrow kat" id="fcKat2"></span>
+          <div class="fc-text" id="fcRueckText"></div>
+          <div class="fc-neben" id="fcNeben"></div>
+          <div class="fc-note" id="fcNote" style="display:none"></div>
+        </div>
+      </div>
+    </div>
+    <div class="bewerten">
+      <button class="knopf klein" id="fcHoeren">🔊 Hören</button>
+      <button class="knopf" id="fcNochmal">↺ Nochmal</button>
+      <button class="knopf voll" id="fcKann">✓ Kann ich</button>
+    </div>
+    <p class="hinweis" style="text-align:center; margin-top:14px" id="fcStand"></p>
+  </section>
+
+  <section class="panel" id="panel-quiz">
+    <div class="abschnitt-kopf">
+      <h2>Quiz</h2>
+      <span class="hinweis">Every answer comes with the rule behind it.</span>
+    </div>
+    <div class="karte q-karte">
+      <span class="eyebrow" id="quizZaehler"></span>
+      <div class="q-satz" id="quizSatz"></div>
+      <div class="q-en" id="quizEn"></div>
+      <div class="opts" id="quizOpts"></div>
+      <div class="rueckmeldung" id="quizFeed"></div>
+      <div class="fuss">
+        <span class="punkte" id="quizPunkte"></span>
+        <button class="knopf voll" id="quizWeiter">Weiter →</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="panel-drill">
+    <div class="abschnitt-kopf">
+      <h2>Drill</h2>
+      <span class="hinweis">Say the word out loud, then answer. Each one is read back to you.</span>
+    </div>
+    <div class="steuerung" style="justify-content:center"><div class="chips" id="drillWahl"></div></div>
+    <div class="drillbox">
+      <div class="drill-frage">
+        <div class="satz" id="drillSatz"></div>
+        <div class="hilf" id="drillHilf"></div>
+      </div>
+      <div class="grossopts" id="drillOpts"></div>
+      <div class="streifen">
+        <span>Serie <b id="drillSerie">0</b></span>
+        <span>Beste <b id="drillBest">0</b></span>
+        <span>Richtig <b id="drillRichtig">0</b>/<b id="drillGesamt" style="font-size:12.5px; color:var(--tinte-2)">0</b></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="panel-zuordnen">
+    <div class="abschnitt-kopf">
+      <h2>Zuordnen</h2>
+      <span class="hinweis">Tap a German tile, then its English pair. Five per round.</span>
+    </div>
+    <div class="matchgitter">
+      <div class="spalte"><h3>Deutsch</h3><div class="spalte" id="matchLinks"></div></div>
+      <div class="spalte"><h3>English</h3><div class="spalte" id="matchRechts"></div></div>
+    </div>
+    <div class="streifen">
+      <span>Paare <b id="matchPaare">0</b>/5</span>
+      <span>Fehler <b id="matchFehler">0</b></span>
+    </div>
+    <div style="text-align:center; margin-top:16px">
+      <button class="knopf" id="matchNeu">↺ Neue Runde</button>
+    </div>
+  </section>
+
+  <section class="panel" id="panel-buchstabieren">
+    <div class="abschnitt-kopf">
+      <h2>Buchstabieren</h2>
+      <span class="hinweis">Someone spells a word out to you. Write it down.</span>
+    </div>
+    <div class="karte tippbox">
+      <span class="eyebrow" id="bsZaehler"></span>
+      <div class="bs-namen" id="bsNamen"></div>
+      <div class="bs-en" id="bsEn"></div>
+      <input class="tippfeld" id="bsFeld" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Das Wort tippen…">
+      <div class="umlaute" id="bsUmlaute">
+        <button type="button">ä</button><button type="button">ö</button><button type="button">ü</button>
+        <button type="button">ß</button><button type="button">Ä</button><button type="button">Ö</button><button type="button">Ü</button>
+      </div>
+      <div class="rueckmeldung" id="bsFeed"></div>
+      <div class="fuss">
+        <span class="punkte" id="bsPunkte"></span>
+        <div style="display:flex; gap:9px">
+          <button class="knopf klein" id="bsHoeren">🔊 Vorbuchstabieren</button>
+          <button class="knopf voll" id="bsPruefen">Prüfen</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap zeile">
+    <span>Lektion 00 · Das Alphabet &amp; die Aussprache · <span class="mono">A1</span></span>
+    <span>Letters and examples from <em>Easy German</em> 253.</span>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   DATEN
+   ============================================================ */
+
+/* ---------- Die Buchstabentafel ---------- */
+const ALPHABET = [
+{b:"A", name:"ah", klang:"Long in Vater, short in Apfel.", woerter:[{de:"Vater",en:"father"},{de:"Bahn",en:"train, track"},{de:"Apfel",en:"apple"},{de:"Mann",en:"man"}]},
+{b:"Ä", name:"ah-Umlaut", klang:"Long, it's a stretched \"eh\". Short, it's almost exactly a short e.", woerter:[{de:"Säge",en:"saw"},{de:"Käse",en:"cheese"},{de:"Bär",en:"bear"},{de:"Hände",en:"hands"}]},
+{b:"B", name:"bay", klang:"Soft at the start of a word, hard like a p at the end.", woerter:[{de:"Ball",en:"ball"},{de:"Brot",en:"bread"},{de:"Kabine",en:"cabin"},{de:"grob",en:"coarse"}]},
+{b:"C", name:"tsay", klang:"Almost always sounds like k. Cello is one of the few exceptions.", woerter:[{de:"Computer",en:"computer"},{de:"Camping",en:"camping"},{de:"Café",en:"café"},{de:"Cello",en:"cello"}]},
+{b:"Ch", name:"combination", klang:"Two sounds: soft after e, i, ä, ö, ü — scraped at the back of the throat after a, o, u, au.", woerter:[{de:"ich",en:"I"},{de:"Dach",en:"roof"},{de:"Loch",en:"hole"},{de:"Tuch",en:"cloth"},{de:"Chaos",en:"chaos"}]},
+{b:"D", name:"day", klang:"Soft at the start, hard like a t at the end.", woerter:[{de:"Dorf",en:"village"},{de:"Dach",en:"roof"},{de:"Hand",en:"hand"}]},
+{b:"E", name:"ay", klang:"The most common letter in German — 17% of all letters.", woerter:[{de:"Leben",en:"life"},{de:"legen",en:"to lay"},{de:"Bett",en:"bed"},{de:"Essen",en:"food"}]},
+{b:"F", name:"eff", klang:"Same as English f.", woerter:[{de:"Fisch",en:"fish"},{de:"Fuß",en:"foot"},{de:"Kaffee",en:"coffee"}]},
+{b:"G", name:"gay", klang:"Always hard as in go. At the end of a word it hardens to k — and -ig sounds like -ich.", woerter:[{de:"Garten",en:"garden"},{de:"groß",en:"big"},{de:"Tag",en:"day"},{de:"Honig",en:"honey"}]},
+{b:"H", name:"hah", klang:"Breathed at the start of a word. After a vowel it is silent and makes that vowel long.", woerter:[{de:"Haus",en:"house"},{de:"haben",en:"to have"},{de:"Sahne",en:"cream"}]},
+{b:"I", name:"ee", klang:"Long or short. Written ie, it is always a long i.", woerter:[{de:"Igel",en:"hedgehog"},{de:"Biene",en:"bee"},{de:"Insel",en:"island"},{de:"Tinte",en:"ink"}]},
+{b:"J", name:"yot", klang:"Like the English y. In French loanwords it softens to the sound in measure.", woerter:[{de:"ja",en:"yes"},{de:"Jacke",en:"jacket"},{de:"Jargon",en:"jargon"},{de:"Jalousie",en:"blind"}]},
+{b:"K", name:"kah", klang:"Same as English k.", woerter:[{de:"Katze",en:"cat"},{de:"Kuchen",en:"cake"},{de:"Balkon",en:"balcony"}]},
+{b:"L", name:"ell", klang:"Always light and forward — never the dark English l in ball.", woerter:[{de:"Lampe",en:"lamp"},{de:"Löffel",en:"spoon"},{de:"Ball",en:"ball"}]},
+{b:"M", name:"emm", klang:"Same as English m.", woerter:[{de:"Maus",en:"mouse"},{de:"Mond",en:"moon"},{de:"Baum",en:"tree"}]},
+{b:"N", name:"enn", klang:"The most common consonant in German.", woerter:[{de:"Nase",en:"nose"},{de:"Nacht",en:"night"},{de:"Fenster",en:"window"},{de:"Sonne",en:"sun"}]},
+{b:"O", name:"oh", klang:"Long or short. Doubled, as in Boot, it is always long.", woerter:[{de:"Oma",en:"grandma"},{de:"Boot",en:"boat"},{de:"Topf",en:"pot"},{de:"Sonne",en:"sun"}]},
+{b:"Ö", name:"oh-Umlaut", klang:"Round your lips for o, then say e without moving them.", woerter:[{de:"Öl",en:"oil"},{de:"schön",en:"beautiful"},{de:"öffnen",en:"to open"},{de:"Löffel",en:"spoon"}]},
+{b:"P", name:"pay", klang:"Same as English p. Often teams up with f at the start of a word.", woerter:[{de:"Papier",en:"paper"},{de:"Pferd",en:"horse"},{de:"Pfanne",en:"pan"},{de:"Suppe",en:"soup"}]},
+{b:"Q", name:"koo", klang:"Practically never stands alone — it is always qu, sounding like kv.", woerter:[{de:"Qual",en:"torment"},{de:"Quelle",en:"source, spring"},{de:"Aquarium",en:"aquarium"}]},
+{b:"R", name:"err", klang:"Scraped at the back of the throat at the start; at the end of a word you barely hear it at all.", woerter:[{de:"rot",en:"red"},{de:"Brot",en:"bread"},{de:"Vater",en:"father"},{de:"Lehrer",en:"teacher"}]},
+{b:"S", name:"ess", klang:"Buzzed like z at the start of a word, hissed like s at the end.", woerter:[{de:"Sonne",en:"sun"},{de:"Salz",en:"salt"},{de:"Haus",en:"house"},{de:"Kasten",en:"box"}]},
+{b:"Sch", name:"combination", klang:"Exactly the English sh.", woerter:[{de:"schön",en:"beautiful"},{de:"waschen",en:"to wash"},{de:"Asche",en:"ash"}]},
+{b:"ß", name:"Eszett", klang:"A sharp, unvoiced s. Exists only in German — Switzerland writes ss instead.", woerter:[{de:"Fuß",en:"foot"},{de:"Straße",en:"street"},{de:"groß",en:"big"},{de:"Spaß",en:"fun"}]},
+{b:"T", name:"tay", klang:"Same as English t.", woerter:[{de:"Tisch",en:"table"},{de:"Tag",en:"day"},{de:"Bett",en:"bed"}]},
+{b:"U", name:"oo", klang:"Always the oo in food — never the u in but.", woerter:[{de:"Uhr",en:"clock"},{de:"Kuh",en:"cow"},{de:"unter",en:"under"},{de:"Mutter",en:"mother"}]},
+{b:"Ü", name:"oo-Umlaut", klang:"Round your lips for u, then say ee without moving them.", woerter:[{de:"über",en:"over"},{de:"grün",en:"green"},{de:"Tür",en:"door"},{de:"Brücke",en:"bridge"}]},
+{b:"V", name:"fow", klang:"Sounds like f. Only in foreign words does it sound like an English v.", woerter:[{de:"Vase",en:"vase"},{de:"vier",en:"four"},{de:"Vater",en:"father"},{de:"aktiv",en:"active"}]},
+{b:"W", name:"vay", klang:"Sounds like the English v.", woerter:[{de:"Wasser",en:"water"},{de:"Wald",en:"forest"},{de:"Krawatte",en:"tie"}]},
+{b:"X", name:"iks", klang:"One of the three rarest letters, with y and q.", woerter:[{de:"Text",en:"text"},{de:"Hexe",en:"witch"},{de:"Box",en:"box"}]},
+{b:"Y", name:"üpsilon", klang:"Like j at the start of a word, like ü in the middle.", woerter:[{de:"Yoga",en:"yoga"},{de:"Typ",en:"type, guy"},{de:"System",en:"system"}]},
+{b:"Z", name:"tsett", klang:"Always ts, as in cats — never the English z.", woerter:[{de:"Zebra",en:"zebra"},{de:"Zunge",en:"tongue"},{de:"bezahlen",en:"to pay"}]}
+];
+
+/* ---------- Lernen ---------- */
+const REGELN = [
+{n:"01", de:"Lang oder kurz?", en:"Every vowel has two lengths",
+ beispiele:[
+  {de:"Vater", en:"father", tag:"long a"},
+  {de:"Bahn", en:"train, track", tag:"long a"},
+  {de:"Apfel", en:"apple", tag:"short a"},
+  {de:"Mann", en:"man", tag:"short a"},
+  {de:"Leben", en:"life", tag:"long e"},
+  {de:"Bett", en:"bed", tag:"short e"},
+  {de:"Boot", en:"boat", tag:"long o"},
+  {de:"Sonne", en:"sun", tag:"short o"},
+  {de:"Uhr", en:"clock", tag:"long u"},
+  {de:"Mutter", en:"mother", tag:"short u"}
+ ],
+ regeln:[
+  {kopf:"Woran du die Länge erkennst", html:"German spelling tells you the length, and the signals are reliable. <b>Long</b> when a vowel is followed by <b>h</b> (<code>Sahne</code>, <code>Uhr</code>), when it is <b>doubled</b> (<code>Boot</code>, <code>Saal</code>), when it is written <b>ie</b> (<code>liegen</code>, <code>Biene</code>), or before <b>ß</b> (<code>Spaß</code>, <code>Fuß</code>)."},
+  {kopf:"Und woran die Kürze", html:"<b>Short</b> when a <b>double consonant</b> follows: <code>Ka<b>ff</b>ee</code>, <code>So<b>nn</b>e</code>, <code>Mu<b>tt</b>er</code>, <code>Su<b>pp</b>e</code>. That doubled consonant has no sound of its own &mdash; its whole job is to shorten the vowel in front of it. Getting length wrong is what makes a learner's German hardest to follow, so it's worth more attention than any individual letter."}
+ ]},
+
+{n:"02", de:"Die Umlaute: ä ö ü", en:"The three modified vowels",
+ beispiele:[
+  {de:"Käse", en:"cheese", tag:"long ä"},
+  {de:"Bär", en:"bear", tag:"long ä"},
+  {de:"Hände", en:"hands", tag:"short ä"},
+  {de:"Männer", en:"men", tag:"short ä"},
+  {de:"schön", en:"beautiful", tag:"long ö"},
+  {de:"Öl", en:"oil", tag:"long ö"},
+  {de:"öffnen", en:"to open", tag:"short ö"},
+  {de:"Löffel", en:"spoon", tag:"short ö"},
+  {de:"grün", en:"green", tag:"long ü"},
+  {de:"Tür", en:"door", tag:"long ü"},
+  {de:"Brücke", en:"bridge", tag:"short ü"},
+  {de:"Mütter", en:"mothers", tag:"short ü"}
+ ],
+ regeln:[
+  {kopf:"Wie man sie ausspricht", html:"They look like a, o and u with two dots, but they are separate sounds. <b>ö</b>: shape your lips for <i>o</i>, then say <i>e</i> without moving them. <b>ü</b>: shape your lips for <i>u</i>, then say <i>ee</i>. <b>ä</b> is the easy one &mdash; long it's a stretched \"eh\", and short it is very nearly a short <b>e</b>, so <code>Hände</code> and <code>Ende</code> rhyme."},
+  {kopf:"Umlaute verändern die Bedeutung", html:"They are not decoration: <code>Mutter</code> is one mother, <code>Mütter</code> is several &mdash; the two dots are the entire plural. And if you can't type them, write <b>ae</b>, <b>oe</b>, <b>ue</b> instead and every German will read it without blinking: <code>Käse → Kaese</code>, <code>grün → gruen</code>. Same for <b>ß → ss</b>."}
+ ]},
+
+{n:"03", de:"b, d, g am Wortende", en:"Soft at the start, hard at the end",
+ beispiele:[
+  {de:"Ball", en:"ball", tag:"soft b"},
+  {de:"Brot", en:"bread", tag:"soft b"},
+  {de:"grob", en:"coarse, rough", tag:"b → p"},
+  {de:"halb", en:"half", tag:"b → p"},
+  {de:"Dach", en:"roof", tag:"soft d"},
+  {de:"Dorf", en:"village", tag:"soft d"},
+  {de:"Hand", en:"hand", tag:"d → t"},
+  {de:"Kind", en:"child", tag:"d → t"},
+  {de:"Garten", en:"garden", tag:"soft g"},
+  {de:"Tag", en:"day", tag:"g → k"},
+  {de:"Zug", en:"train", tag:"g → k"},
+  {de:"Honig", en:"honey", tag:"-ig → -ich"}
+ ],
+ regeln:[
+  {kopf:"Auslautverhärtung", html:"At the end of a word, <b>b</b>, <b>d</b> and <b>g</b> harden into <b>p</b>, <b>t</b> and <b>k</b>. So <code>Tag</code> rhymes with <i>back</i>, and <code>Hand</code> ends in a clear t. The spelling never changes &mdash; only the sound does, and it flips back as soon as an ending follows: <code>Ta<b>g</b>e</code> is soft again."},
+  {kopf:"Die Ausnahme: -ig", html:"A word ending in <b>&#8209;ig</b> is not pronounced like <i>&#8209;ik</i> but like <b>&#8209;ich</b>: <code>Honig</code>, <code>wichtig</code>, <code>fertig</code>. In the south of the German-speaking area people do say <i>&#8209;ik</i>, and nobody minds either way."}
+ ]},
+
+{n:"04", de:"Das ch — zwei Laute", en:"The one sound English doesn't have",
+ beispiele:[
+  {de:"ich", en:"I", tag:"front ch"},
+  {de:"manchmal", en:"sometimes", tag:"front ch"},
+  {de:"Bücher", en:"books", tag:"front ch"},
+  {de:"Milch", en:"milk", tag:"front ch"},
+  {de:"Mädchen", en:"girl", tag:"front ch"},
+  {de:"Dach", en:"roof", tag:"back ch"},
+  {de:"Loch", en:"hole", tag:"back ch"},
+  {de:"Tuch", en:"cloth", tag:"back ch"},
+  {de:"machen", en:"to make, to do", tag:"back ch"},
+  {de:"Nacht", en:"night", tag:"back ch"},
+  {de:"Chaos", en:"chaos", tag:"ch = k"},
+  {de:"sechs", en:"six", tag:"chs = x"}
+ ],
+ regeln:[
+  {kopf:"Welcher Laut wann?", html:"The vowel in front decides. After <b>a, o, u, au</b> it is scraped at the back of the throat: <code>D<b>a</b>ch</code>, <code>L<b>o</b>ch</code>, <code>T<b>u</b>ch</code>. After everything else &mdash; <b>e, i, ä, ö, ü, ei, eu</b> and any consonant &mdash; it is a soft hiss near the front, close to the h in <i>huge</i>: <code>ich</code>, <code>Milch</code>, <code>Bücher</code>. The ending <b>&#8209;chen</b> always takes the soft one: <code>Mädchen</code>."},
+  {kopf:"Zwei Sonderfälle", html:"At the start of Greek loanwords <b>ch</b> is just a <b>k</b>: <code>Chaos</code>, <code>Charakter</code>, <code>Chor</code>. And in <b>chs</b> it turns into an <b>x</b>: <code>sechs</code>, <code>Fuchs</code>, <code>wachsen</code>."}
+ ]},
+
+{n:"05", de:"Das R", en:"The letter you often don't say",
+ beispiele:[
+  {de:"rot", en:"red", tag:"clear r"},
+  {de:"Brot", en:"bread", tag:"clear r"},
+  {de:"grün", en:"green", tag:"clear r"},
+  {de:"Krawatte", en:"tie", tag:"clear r"},
+  {de:"Vater", en:"father", tag:"vocalised r"},
+  {de:"Mutter", en:"mother", tag:"vocalised r"},
+  {de:"Lehrer", en:"teacher", tag:"vocalised r"},
+  {de:"Bier", en:"beer", tag:"vocalised r"},
+  {de:"Tür", en:"door", tag:"vocalised r"},
+  {de:"Uhr", en:"clock", tag:"vocalised r"}
+ ],
+ regeln:[
+  {kopf:"Zwei völlig verschiedene Rollen", html:"Before a vowel, <b>r</b> is a real consonant, scraped at the back of the throat somewhere near a gargle: <code><b>r</b>ot</code>, <code>B<b>r</b>ot</code>. After a vowel, at the end of a word or syllable, it <b>vocalises</b> &mdash; it stops being a consonant and turns into a faint <i>uh</i>: <code>Vate<b>r</b></code> sounds close to <i>Fah-tuh</i>, <code>Mutte<b>r</b></code> to <i>Moo-tuh</i>. Written, invisible when spoken."},
+  {kopf:"Und regional ändert sich alles", html:"Bavaria and Austria often roll it with the tip of the tongue instead. This is reasonably the hardest letter in German for learners, and it is also the one where nobody will misunderstand you if you get it wrong. Approximate it and move on &mdash; it settles with time."}
+ ]},
+
+{n:"06", de:"Das S und das ß", en:"Three different s sounds",
+ beispiele:[
+  {de:"Sonne", en:"sun", tag:"voiced s"},
+  {de:"Salz", en:"salt", tag:"voiced s"},
+  {de:"Nase", en:"nose", tag:"voiced s"},
+  {de:"lesen", en:"to read", tag:"voiced s"},
+  {de:"Haus", en:"house", tag:"unvoiced s"},
+  {de:"Eis", en:"ice, ice cream", tag:"unvoiced s"},
+  {de:"Kasten", en:"box, crate", tag:"unvoiced s"},
+  {de:"Stadt", en:"city", tag:"st- = scht-"},
+  {de:"Sport", en:"sport", tag:"sp- = schp-"},
+  {de:"Spiel", en:"game", tag:"sp- = schp-"},
+  {de:"Fuß", en:"foot", tag:"ß"},
+  {de:"Straße", en:"street", tag:"ß"},
+  {de:"groß", en:"big", tag:"ß"},
+  {de:"Spaß", en:"fun", tag:"ß"}
+ ],
+ regeln:[
+  {kopf:"Weich oder scharf?", html:"At the start of a word or syllable and between vowels, <b>s</b> is <b>voiced</b> &mdash; it buzzes like an English z: <code>Sonne</code>, <code>Nase</code>, <code>lesen</code>. At the end of a word or before a consonant it is <b>unvoiced</b>: <code>Haus</code>, <code>Kasten</code>. Doubled <b>ss</b> is always unvoiced and shortens the vowel: <code>Küsse</code>, <code>müssen</code>."},
+  {kopf:"st- und sp- am Wortanfang", html:"At the start of a word, <b>st</b> and <b>sp</b> are pronounced <b>scht</b> and <b>schp</b>: <code>Stadt</code>, <code>Straße</code>, <code>Sport</code>, <code>Spiel</code>. Mid-word they stay ordinary: <code>Kasten</code>, <code>Wespe</code>."},
+  {kopf:"Das ß", html:"<b>ß</b> (<i>Eszett</i> or <i>scharfes S</i>) exists in no other language. It's always sharp, and the vowel before it is always <b>long</b> &mdash; which is the whole difference between <code>Maße</code> (measurements) and <code>Masse</code> (mass). Switzerland dropped it and writes <b>ss</b> throughout, and that is never wrong for you either."}
+ ]},
+
+{n:"07", de:"v, w, z, j", en:"The four that trip up English speakers",
+ beispiele:[
+  {de:"Vase", en:"vase", tag:"v = f"},
+  {de:"vier", en:"four", tag:"v = f"},
+  {de:"Vater", en:"father", tag:"v = f"},
+  {de:"Vogel", en:"bird", tag:"v = f"},
+  {de:"Wasser", en:"water", tag:"w = v"},
+  {de:"Wald", en:"forest", tag:"w = v"},
+  {de:"Wein", en:"wine", tag:"w = v"},
+  {de:"Zebra", en:"zebra", tag:"z = ts"},
+  {de:"Zunge", en:"tongue", tag:"z = ts"},
+  {de:"bezahlen", en:"to pay", tag:"z = ts"},
+  {de:"ja", en:"yes", tag:"j = y"},
+  {de:"Jacke", en:"jacket", tag:"j = y"},
+  {de:"Jahr", en:"year", tag:"j = y"},
+  {de:"Jargon", en:"jargon", tag:"j = zh"}
+ ],
+ regeln:[
+  {kopf:"Alle vier verschieben sich", html:"Read them the English way and you will be misheard, so it's worth over-learning: <b>v</b> = <b>f</b>, <b>w</b> = <b>v</b>, <b>z</b> = <b>ts</b>, <b>j</b> = <b>y</b>. So <code>Wein</code> sounds like English <i>vine</i>, <code>vier</code> like <i>fear</i>, <code>zu</code> like <i>tsoo</i>, and <code>ja</code> like <i>yah</i>."},
+  {kopf:"Die Ausnahmen", html:"In words German borrowed, <b>v</b> keeps its foreign sound: <code>Video</code>, <code>Klavier</code>. And <b>j</b> in French loanwords softens to the sound in <i>measure</i>: <code>Jargon</code>, <code>Jalousie</code>, <code>Journalist</code>."}
+ ]},
+
+{n:"08", de:"Buchstaben-Kombinationen", en:"Letters that team up",
+ beispiele:[
+  {de:"schön", en:"beautiful", tag:"sch = sh"},
+  {de:"waschen", en:"to wash", tag:"sch = sh"},
+  {de:"Asche", en:"ash", tag:"sch = sh"},
+  {de:"Pferd", en:"horse", tag:"pf"},
+  {de:"Pfanne", en:"pan", tag:"pf"},
+  {de:"Kopf", en:"head", tag:"pf"},
+  {de:"Quelle", en:"source, spring", tag:"qu = kv"},
+  {de:"Qual", en:"torment", tag:"qu = kv"},
+  {de:"Aquarium", en:"aquarium", tag:"qu = kv"},
+  {de:"Computer", en:"computer", tag:"c = k"},
+  {de:"Camping", en:"camping", tag:"c = k"},
+  {de:"Café", en:"café", tag:"c = k"},
+  {de:"Cello", en:"cello", tag:"the exception"}
+ ],
+ regeln:[
+  {kopf:"Was zusammengehört", html:"<b>sch</b> is exactly the English <i>sh</i> &mdash; and it's everywhere, so it's the cheapest win on this page. <b>pf</b> asks you to say both letters in one movement, lips together for the p and straight into the f: <code>Pferd</code>, <code>Pfanne</code>, <code>Kopf</code>. <b>q</b> is never alone; it is always <b>qu</b>, and it sounds like <b>kv</b>, not the English <i>kw</i>."},
+  {kopf:"Und das einsame C", html:"On its own, <b>c</b> is rare in German and nearly always sounds like <b>k</b>: <code>Computer</code>, <code>Camping</code>, <code>Café</code>. <code>Cello</code> is the exception you'll actually meet. Most of the time c is busy being part of <b>ch</b> or <b>sch</b> instead."}
+ ]},
+
+{n:"09", de:"Die Diphthonge", en:"Two vowels, one new sound",
+ beispiele:[
+  {de:"mein", en:"my", tag:"ei = eye"},
+  {de:"Stein", en:"stone", tag:"ei = eye"},
+  {de:"Ei", en:"egg", tag:"ei = eye"},
+  {de:"Zeit", en:"time", tag:"ei = eye"},
+  {de:"Mai", en:"May", tag:"ai = eye"},
+  {de:"Stau", en:"traffic jam", tag:"au = ow"},
+  {de:"bauen", en:"to build", tag:"au = ow"},
+  {de:"Mauer", en:"wall", tag:"au = ow"},
+  {de:"Baum", en:"tree", tag:"au = ow"},
+  {de:"Zeug", en:"stuff, gear", tag:"eu = oy"},
+  {de:"heute", en:"today", tag:"eu = oy"},
+  {de:"Häuser", en:"houses", tag:"äu = oy"},
+  {de:"Mäuse", en:"mice", tag:"äu = oy"}
+ ],
+ regeln:[
+  {kopf:"Nur drei, und sie sind verlässlich", html:"When two vowels sit together they fuse into one new sound, and unlike English there are no surprises. <b>ei</b> and <b>ai</b> both give the sound in <i>eye</i> &mdash; <code>mein</code>, <code>Stein</code>, <code>Mai</code>. <b>au</b> gives <i>ow</i> &mdash; <code>Stau</code>, <code>Mauer</code>. <b>eu</b> and <b>äu</b> both give <i>oy</i> &mdash; <code>heute</code>, <code>Häuser</code>."},
+  {kopf:"Die Falle für Englischsprachige", html:"<b>ei</b> is <i>eye</i> and <b>ie</b> is a long <b>ee</b> &mdash; and English speakers reverse them constantly. <code>Wein</code> = <i>vine</i>, <code>Wien</code> = <i>veen</i>. One trick that works: the <b>second</b> letter tells you the sound. <b>ei</b> → say the <i>i</i>. <b>ie</b> → say the <i>e</i>."}
+ ]},
+
+{n:"10", de:"x, y und q", en:"The three rarest letters",
+ beispiele:[
+  {de:"Text", en:"text", tag:"x"},
+  {de:"Hexe", en:"witch", tag:"x"},
+  {de:"Box", en:"box", tag:"x"},
+  {de:"Yoga", en:"yoga", tag:"y = j"},
+  {de:"Typ", en:"type, guy", tag:"y = ü"},
+  {de:"System", en:"system", tag:"y = ü"},
+  {de:"bequem", en:"comfortable", tag:"qu = kv"}
+ ],
+ regeln:[
+  {kopf:"Wo du deine Zeit nicht investierst", html:"<b>x</b>, <b>y</b> and <b>q</b> are the three rarest letters in German and appear almost only in borrowed words, so they cost you nothing to leave until last. <b>x</b> behaves exactly as in English. <b>y</b> sounds like <b>j</b> at the start of a word (<code>Yoga</code>) and like <b>ü</b> in the middle (<code>Typ</code>, <code>System</code>)."},
+  {kopf:"Und wo doch", html:"<b>E</b> alone is roughly one letter in six &mdash; 17% of everything you'll read &mdash; and <b>n</b> leads the consonants. So the sounds actually worth drilling are the everyday ones: vowel length, <b>ch</b>, and the vocalised <b>r</b>."}
+ ]}
+];
+
+/* ---------- Flashcards ---------- */
+const PHRASEN = [
+ // Buchstaben — letter to its German name
+ {de:"A", en:"ah", kat:"Buchstaben"},
+ {de:"B", en:"bay", kat:"Buchstaben"},
+ {de:"C", en:"tsay", kat:"Buchstaben"},
+ {de:"D", en:"day", kat:"Buchstaben"},
+ {de:"E", en:"ay", kat:"Buchstaben"},
+ {de:"F", en:"eff", kat:"Buchstaben"},
+ {de:"G", en:"gay", kat:"Buchstaben"},
+ {de:"H", en:"hah", kat:"Buchstaben"},
+ {de:"I", en:"ee", kat:"Buchstaben"},
+ {de:"J", en:"yot", kat:"Buchstaben"},
+ {de:"K", en:"kah", kat:"Buchstaben"},
+ {de:"L", en:"ell", kat:"Buchstaben"},
+ {de:"M", en:"emm", kat:"Buchstaben"},
+ {de:"N", en:"enn", kat:"Buchstaben"},
+ {de:"O", en:"oh", kat:"Buchstaben"},
+ {de:"P", en:"pay", kat:"Buchstaben"},
+ {de:"Q", en:"koo", kat:"Buchstaben"},
+ {de:"R", en:"err", kat:"Buchstaben"},
+ {de:"S", en:"ess", kat:"Buchstaben"},
+ {de:"T", en:"tay", kat:"Buchstaben"},
+ {de:"U", en:"oo", kat:"Buchstaben"},
+ {de:"V", en:"fow  (rhymes with cow)", kat:"Buchstaben"},
+ {de:"W", en:"vay", kat:"Buchstaben"},
+ {de:"X", en:"iks", kat:"Buchstaben"},
+ {de:"Y", en:"üpsilon", kat:"Buchstaben"},
+ {de:"Z", en:"tsett", kat:"Buchstaben"},
+ {de:"Ä", en:"ah-Umlaut", kat:"Buchstaben"},
+ {de:"Ö", en:"oh-Umlaut", kat:"Buchstaben"},
+ {de:"Ü", en:"oo-Umlaut", kat:"Buchstaben"},
+ {de:"ß", en:"Eszett, or scharfes S", kat:"Buchstaben"},
+ // Regeln — the rules as quick prompts
+ {de:"v", en:"pronounced like f", kat:"Regeln", note:"Vase, vier, Vater"},
+ {de:"w", en:"pronounced like English v", kat:"Regeln", note:"Wasser, Wald, Wein"},
+ {de:"z", en:"pronounced ts", kat:"Regeln", note:"Zebra, Zunge, bezahlen"},
+ {de:"j", en:"pronounced like English y", kat:"Regeln", note:"ja, Jacke, Jahr"},
+ {de:"sch", en:"exactly the English sh", kat:"Regeln", note:"schön, waschen, Asche"},
+ {de:"ie", en:"a long i — ee", kat:"Regeln", note:"liegen, Biene, Wien"},
+ {de:"ei", en:"sounds like English eye", kat:"Regeln", note:"mein, Stein, Wein"},
+ {de:"au", en:"sounds like English ow", kat:"Regeln", note:"Stau, bauen, Mauer"},
+ {de:"eu / äu", en:"sounds like English oy", kat:"Regeln", note:"Zeug, Häuser, Mäuse"},
+ {de:"qu", en:"always together, sounds like kv", kat:"Regeln", note:"Qual, Quelle, Aquarium"},
+ {de:"Vokal + h", en:"the h is silent and the vowel is long", kat:"Regeln", note:"Sahne, Uhr, gehen"},
+ {de:"doppelter Konsonant", en:"the vowel before it is short", kat:"Regeln", note:"Sonne, Mutter, Kaffee"},
+ {de:"doppelter Vokal", en:"long", kat:"Regeln", note:"Boot, Saal, Tee"},
+ {de:"Vokal + ß", en:"long", kat:"Regeln", note:"Fuß, Straße, Spaß"},
+ {de:"-ig am Wortende", en:"pronounced -ich", kat:"Regeln", note:"Honig, wichtig, fertig"},
+ {de:"b, d, g am Wortende", en:"harden to p, t, k", kat:"Regeln", note:"grob, Hand, Tag"},
+ {de:"st- / sp- am Wortanfang", en:"pronounced scht- and schp-", kat:"Regeln", note:"Stadt, Straße, Sport"},
+ {de:"ch nach a, o, u, au", en:"scraped at the back of the throat", kat:"Regeln", note:"Dach, Loch, Tuch"},
+ {de:"ch nach e, i, ä, ö, ü", en:"soft hiss near the front", kat:"Regeln", note:"ich, rechts, Bücher"},
+ {de:"r am Wortende", en:"vocalised — barely audible", kat:"Regeln", note:"Vater, Mutter, Bier"},
+ // Beispiele — everyday words from the video
+ {de:"der Vater", en:"the father", kat:"Beispiele"},
+ {de:"die Bahn", en:"the train, the track", kat:"Beispiele"},
+ {de:"der Apfel", en:"the apple", kat:"Beispiele"},
+ {de:"der Käse", en:"the cheese", kat:"Beispiele"},
+ {de:"der Bär", en:"the bear", kat:"Beispiele"},
+ {de:"die Hände", en:"the hands", kat:"Beispiele"},
+ {de:"das Brot", en:"the bread", kat:"Beispiele"},
+ {de:"das Dach", en:"the roof", kat:"Beispiele"},
+ {de:"das Dorf", en:"the village", kat:"Beispiele"},
+ {de:"die Hand", en:"the hand", kat:"Beispiele"},
+ {de:"das Leben", en:"the life", kat:"Beispiele"},
+ {de:"das Bett", en:"the bed", kat:"Beispiele"},
+ {de:"der Fisch", en:"the fish", kat:"Beispiele"},
+ {de:"der Fuß", en:"the foot", kat:"Beispiele"},
+ {de:"der Kaffee", en:"the coffee", kat:"Beispiele"},
+ {de:"der Garten", en:"the garden", kat:"Beispiele"},
+ {de:"der Tag", en:"the day", kat:"Beispiele"},
+ {de:"der Zug", en:"the train", kat:"Beispiele"},
+ {de:"der Honig", en:"the honey", kat:"Beispiele"},
+ {de:"das Haus", en:"the house", kat:"Beispiele"},
+ {de:"die Sahne", en:"the cream", kat:"Beispiele"},
+ {de:"der Igel", en:"the hedgehog", kat:"Beispiele"},
+ {de:"die Biene", en:"the bee", kat:"Beispiele"},
+ {de:"die Insel", en:"the island", kat:"Beispiele"},
+ {de:"die Tinte", en:"the ink", kat:"Beispiele"},
+ {de:"die Jacke", en:"the jacket", kat:"Beispiele"},
+ {de:"die Katze", en:"the cat", kat:"Beispiele"},
+ {de:"der Kuchen", en:"the cake", kat:"Beispiele"},
+ {de:"die Lampe", en:"the lamp", kat:"Beispiele"},
+ {de:"der Löffel", en:"the spoon", kat:"Beispiele"},
+ {de:"die Maus", en:"the mouse", kat:"Beispiele"},
+ {de:"der Mond", en:"the moon", kat:"Beispiele"},
+ {de:"der Baum", en:"the tree", kat:"Beispiele"},
+ {de:"die Nase", en:"the nose", kat:"Beispiele"},
+ {de:"die Nacht", en:"the night", kat:"Beispiele"},
+ {de:"das Fenster", en:"the window", kat:"Beispiele"},
+ {de:"die Sonne", en:"the sun", kat:"Beispiele"},
+ {de:"das Boot", en:"the boat", kat:"Beispiele"},
+ {de:"der Topf", en:"the pot", kat:"Beispiele"},
+ {de:"das Öl", en:"the oil", kat:"Beispiele"},
+ {de:"schön", en:"beautiful", kat:"Beispiele"},
+ {de:"öffnen", en:"to open", kat:"Beispiele"},
+ {de:"das Papier", en:"the paper", kat:"Beispiele"},
+ {de:"das Pferd", en:"the horse", kat:"Beispiele"},
+ {de:"die Suppe", en:"the soup", kat:"Beispiele"},
+ {de:"die Quelle", en:"the source, the spring", kat:"Beispiele"},
+ {de:"rot", en:"red", kat:"Beispiele"},
+ {de:"groß", en:"big", kat:"Beispiele"},
+ {de:"die Mutter", en:"the mother", kat:"Beispiele"},
+ {de:"der Lehrer", en:"the teacher", kat:"Beispiele"},
+ {de:"das Salz", en:"the salt", kat:"Beispiele"},
+ {de:"die Stadt", en:"the city", kat:"Beispiele"},
+ {de:"waschen", en:"to wash", kat:"Beispiele"},
+ {de:"die Straße", en:"the street", kat:"Beispiele"},
+ {de:"der Tisch", en:"the table", kat:"Beispiele"},
+ {de:"die Uhr", en:"the clock", kat:"Beispiele"},
+ {de:"die Kuh", en:"the cow", kat:"Beispiele"},
+ {de:"grün", en:"green", kat:"Beispiele"},
+ {de:"die Tür", en:"the door", kat:"Beispiele"},
+ {de:"die Brücke", en:"the bridge", kat:"Beispiele"},
+ {de:"das Wasser", en:"the water", kat:"Beispiele"},
+ {de:"der Wald", en:"the forest", kat:"Beispiele"},
+ {de:"die Hexe", en:"the witch", kat:"Beispiele"},
+ {de:"die Zunge", en:"the tongue", kat:"Beispiele"},
+ {de:"bezahlen", en:"to pay", kat:"Beispiele"},
+ {de:"das Ei", en:"the egg", kat:"Beispiele"},
+ {de:"der Stein", en:"the stone", kat:"Beispiele"},
+ {de:"die Mauer", en:"the wall", kat:"Beispiele"},
+ {de:"die Häuser", en:"the houses", kat:"Beispiele"}
+];
+
+/* ---------- Quiz ---------- */
+const QUIZ = [
+ {vor:"Langer Vokal: das Wort ", nach:".", en:"Which word has a long vowel?",
+  opts:["Bahn","Mann","Apfel","Hand"], a:0,
+  erklaer:"The <b>h</b> after a vowel is silent and stretches it. The other three are followed by double or clustered consonants, which shorten."},
+ {vor:"Kurzer Vokal: das Wort ", nach:".", en:"Which word has a short vowel?",
+  opts:["Sonne","Boot","Sahne","Fuß"], a:0,
+  erklaer:"A <b>double consonant</b> shortens the vowel in front of it. Doubled vowels (Boot), vowel + h (Sahne) and vowel + ß (Fuß) all lengthen."},
+ {vor:"Die Buchstaben ", nach:" klingen wie ein langes i.", en:"Which spelling gives a long ee?",
+  opts:["ie","ei","eu","äu"], a:0,
+  erklaer:"<b>ie</b> = long <i>ee</i> (<code>Biene</code>, <code>Wien</code>). <b>ei</b> is the one that sounds like English <i>eye</i>. The second letter tells you the sound."},
+ {vor:"Die Buchstaben ", nach:" klingen wie das englische „eye\".", en:"Which spelling sounds like English eye?",
+  opts:["ei","ie","eu","au"], a:0,
+  erklaer:"<b>ei</b> → <code>mein</code>, <code>Stein</code>, <code>Wein</code>. <b>ai</b> gives the same sound but is much rarer (<code>Mai</code>)."},
+ {vor:"Die Buchstaben ", nach:" klingen wie das englische „oy\".", en:"Which spelling sounds like English oy?",
+  opts:["eu","au","ei","ie"], a:0,
+  erklaer:"<b>eu</b> and <b>äu</b> both give it: <code>Zeug</code>, <code>Häuser</code>, <code>Mäuse</code>."},
+ {vor:"Das W in „Wasser\" klingt wie ein ", nach:".", en:"How is w pronounced?",
+  opts:["englisches V","englisches W","F","B"], a:0,
+  erklaer:"German <b>w</b> = English <b>v</b>. So <code>Wein</code> sounds like <i>vine</i> and <code>Wald</code> like <i>vald</i>."},
+ {vor:"Das V in „Vater\" klingt wie ein ", nach:".", en:"How is v pronounced?",
+  opts:["F","W","B","englisches V"], a:0,
+  erklaer:"German <b>v</b> = <b>f</b>: <code>Vater</code>, <code>vier</code>, <code>Vogel</code>. Only in borrowed words (<code>Video</code>) does it sound like an English v."},
+ {vor:"Das Z in „Zebra\" klingt wie ", nach:".", en:"How is z pronounced?",
+  opts:["ts","s","z","tsch"], a:0,
+  erklaer:"German <b>z</b> is always <b>ts</b>, as in <i>cats</i> — never the buzzing English z. <code>Zeit</code>, <code>Zunge</code>, <code>bezahlen</code>."},
+ {vor:"Das J in „ja\" klingt wie das englische ", nach:".", en:"How is j pronounced?",
+  opts:["Y","J","H","G"], a:0,
+  erklaer:"German <b>j</b> = English <b>y</b>: <code>ja</code>, <code>Jahr</code>, <code>Jacke</code>. In French loanwords (<code>Jargon</code>) it softens."},
+ {vor:"Am Wortende klingt das B in „grob\" wie ein ", nach:".", en:"What happens to b at the end of a word?",
+  opts:["P","B","W","F"], a:0,
+  erklaer:"<b>Auslautverhärtung</b>: at the end of a word b, d and g harden to <b>p</b>, <b>t</b>, <b>k</b>. The spelling stays; only the sound changes."},
+ {vor:"Am Wortende klingt das G in „Tag\" wie ein ", nach:".", en:"What happens to g at the end of a word?",
+  opts:["K","G","CH","J"], a:0,
+  erklaer:"Same hardening rule: <code>Tag</code> ends in a <b>k</b>. Add an ending and it softens again: <code>Tage</code>."},
+ {vor:"Das Wort „Honig\" endet auf ", nach:".", en:"How does -ig sound at the end of a word?",
+  opts:["-ich","-ik","-ig","-isch"], a:0,
+  erklaer:"<b>&#8209;ig</b> at the end of a word is pronounced <b>&#8209;ich</b>: <code>Honig</code>, <code>wichtig</code>, <code>fertig</code>. Southern speakers say <i>&#8209;ik</i>; both are accepted."},
+ {vor:"Nach a, o und u spricht man ch ", nach:".", en:"Which ch sound comes after a, o, u?",
+  opts:["wie in machen","wie in ich","wie ein k","wie ein sch"], a:0,
+  erklaer:"After <b>a, o, u, au</b> it is scraped at the back of the throat: <code>Dach</code>, <code>Loch</code>, <code>Tuch</code>. After e, i and the umlauts it is the soft front sound: <code>ich</code>, <code>Bücher</code>."},
+ {vor:"Der Buchstabe ß macht den Vokal davor ", nach:".", en:"What does ß do to the vowel before it?",
+  opts:["länger","kürzer","nasal","nichts"], a:0,
+  erklaer:"<b>ß</b> always lengthens: <code>Fuß</code>, <code>Straße</code>, <code>Spaß</code>. That is the whole difference between <code>Maße</code> and <code>Masse</code>."},
+ {vor:"In der Schweiz schreibt man statt ß immer ", nach:".", en:"What replaces ß in Switzerland?",
+  opts:["ss","s","sz","sch"], a:0,
+  erklaer:"Switzerland abolished <b>ß</b> and writes <b>ss</b> everywhere. Writing <i>ss</i> is never wrong, so it's a safe fallback if you can't type ß."},
+ {vor:"Der Buchstabe Q steht fast immer zusammen mit ", nach:".", en:"Which letter always follows q?",
+  opts:["U","W","A","E"], a:0,
+  erklaer:"<b>qu</b> is inseparable in German, and it sounds like <b>kv</b>, not the English <i>kw</i>: <code>Quelle</code>, <code>Qual</code>, <code>bequem</code>."},
+ {vor:"Die Buchstaben sch klingen wie das englische ", nach:".", en:"How does sch sound?",
+  opts:["sh","sk","ch","s"], a:0,
+  erklaer:"Exactly the English <b>sh</b>: <code>schön</code>, <code>waschen</code>, <code>Asche</code>. It's one of the most common combinations in German."},
+ {vor:"Am Wortanfang klingt „St\" in „Stadt\" wie ", nach:".", en:"How does st- sound at the start of a word?",
+  opts:["scht","st","sd","zt"], a:0,
+  erklaer:"Word-initial <b>st</b> and <b>sp</b> become <b>scht</b> and <b>schp</b>: <code>Stadt</code>, <code>Straße</code>, <code>Sport</code>. Mid-word they stay plain: <code>Kasten</code>."},
+ {vor:"Das C in „Computer\" klingt wie ein ", nach:".", en:"How does a lone c sound?",
+  opts:["K","TS","SCH","S"], a:0,
+  erklaer:"A lone <b>c</b> is nearly always <b>k</b>: <code>Computer</code>, <code>Camping</code>, <code>Café</code>. <code>Cello</code> is the exception you'll actually run into."},
+ {vor:"Am Wortende hört man das R in „Mutter\" ", nach:".", en:"What happens to r at the end of a word?",
+  opts:["fast gar nicht","sehr deutlich","wie ein L","gerollt"], a:0,
+  erklaer:"It <b>vocalises</b> into a faint <i>uh</i>. <code>Mutter</code> comes out close to <i>Moo-tuh</i>, <code>Vater</code> to <i>Fah-tuh</i>."},
+ {vor:"Das Y in „System\" klingt wie ein ", nach:".", en:"How does y sound inside a word?",
+  opts:["Ü","J","I","E"], a:0,
+  erklaer:"Inside a word <b>y</b> sounds like <b>ü</b>: <code>System</code>, <code>Typ</code>. At the start of a word it sounds like <b>j</b>: <code>Yoga</code>."},
+ {vor:"Zwei gleiche Vokale wie in „Boot\" machen den Vokal ", nach:".", en:"What does a doubled vowel do?",
+  opts:["lang","kurz","nasal","betont"], a:0,
+  erklaer:"Doubling always lengthens: <code>Boot</code>, <code>Saal</code>, <code>Tee</code>. It's the same job that <b>h</b> and <b>ß</b> do."},
+ {vor:"Der häufigste Buchstabe im Deutschen ist ", nach:".", en:"Which letter is most common in German?",
+  opts:["E","N","A","S"], a:0,
+  erklaer:"<b>E</b> makes up about 17% of all letters — roughly one in six. <b>N</b> is the most common consonant."},
+ {vor:"Ein kurzes ä klingt fast genau wie ein kurzes ", nach:".", en:"What does a short ä sound like?",
+  opts:["e","a","i","o"], a:0,
+  erklaer:"Short <b>ä</b> and short <b>e</b> are near-identical, which is why <code>Hände</code> and <code>Ende</code> rhyme. Long ä is a stretched \"eh\"."}
+];
+
+/* ---------- Drills ---------- */
+const DRILLS = [
+ {titel:"Lang oder kurz?", hilf:"Is the first vowel long or short?",
+  opts:["lang","kurz"],
+  items:[
+   ["Vater",0],["Mann",1],["Bahn",0],["Apfel",1],["Sahne",0],["Sonne",1],
+   ["Boot",0],["Topf",1],["Fuß",0],["Mutter",1],["Biene",0],["Bett",1],
+   ["Uhr",0],["Bus",1],["Straße",0],["Suppe",1],["Saal",0],["Insel",1],
+   ["grün",0],["Brücke",1],["Öl",0],["öffnen",1],["Käse",0],["Hände",1]
+  ]},
+ {titel:"ch: vorn oder hinten?", hilf:"Soft front hiss, or scraped at the back?",
+  opts:["vorn (ich)","hinten (ach)"],
+  items:[
+   ["ich",0],["Dach",1],["Loch",1],["Tuch",1],["manchmal",0],["machen",1],
+   ["Bücher",0],["Buch",1],["Milch",0],["Nacht",1],["Mädchen",0],["Koch",1],
+   ["rechts",0],["auch",1],["München",0],["Sprache",1],["möchte",0],["Woche",1]
+  ]},
+ {titel:"Weich oder hart?", hilf:"Start of a word, or end of a word?",
+  opts:["weich (b, d, g)","hart (p, t, k)"],
+  items:[
+   ["Ball",0],["grob",1],["Dach",0],["Hand",1],["Garten",0],["Tag",1],
+   ["Brot",0],["Stab",1],["Dorf",0],["Kind",1],["groß",0],["Zug",1],
+   ["Buch",0],["halb",1],["Geld",0],["Berg",1]
+  ]},
+ {titel:"v, w, z oder j?", hilf:"Which sound does the first letter make?",
+  opts:["f","englisches v","ts","englisches y"],
+  items:[
+   ["Vater",0],["Wasser",1],["Zebra",2],["ja",3],
+   ["vier",0],["Wald",1],["Zunge",2],["Jacke",3],
+   ["Vogel",0],["Wein",1],["Zeit",2],["Jahr",3],
+   ["viel",0],["Wohnung",1],["zwei",2],["jung",3]
+  ]},
+ {titel:"ei oder ie?", hilf:"Which vowel do you actually say?",
+  opts:["wie „eye\"","wie „ee\""],
+  items:[
+   ["mein",0],["Biene",1],["Stein",0],["liegen",1],["Wein",0],["Wien",1],
+   ["Ei",0],["vier",1],["Zeit",0],["Bier",1],["klein",0],["spielen",1],
+   ["nein",0],["Ziel",1]
+  ]}
+];
+
+/* ---------- Buchstabieren ---------- */
+const BUCHSTABIEREN = [
+ {wort:"Haus", en:"house"},
+ {wort:"Käse", en:"cheese"},
+ {wort:"Fisch", en:"fish"},
+ {wort:"Straße", en:"street"},
+ {wort:"grün", en:"green"},
+ {wort:"Zebra", en:"zebra"},
+ {wort:"Wasser", en:"water"},
+ {wort:"Jacke", en:"jacket"},
+ {wort:"Löffel", en:"spoon"},
+ {wort:"Brücke", en:"bridge"},
+ {wort:"Tür", en:"door"},
+ {wort:"Uhr", en:"clock"},
+ {wort:"Boot", en:"boat"},
+ {wort:"Sonne", en:"sun"},
+ {wort:"Apfel", en:"apple"},
+ {wort:"schön", en:"beautiful"},
+ {wort:"Mütter", en:"mothers"},
+ {wort:"Fuß", en:"foot"}
+];
+/* how each character is said aloud when spelling */
+const BUCHSTABEN_NAMEN = {
+ "A":"Ah","B":"Bay","C":"Tsay","D":"Day","E":"Ay","F":"Eff","G":"Gay","H":"Hah","I":"Ee",
+ "J":"Yot","K":"Kah","L":"Ell","M":"Emm","N":"Enn","O":"Oh","P":"Pay","Q":"Koo","R":"Err",
+ "S":"Ess","T":"Tay","U":"Oo","V":"Fow","W":"Vay","X":"Iks","Y":"Üpsilon","Z":"Tsett",
+ "Ä":"Ah-Umlaut","Ö":"Oh-Umlaut","Ü":"Oo-Umlaut","ß":"Eszett"
+};
+
+/* ============================================================
+   LOGIK
+   ============================================================ */
+const $ = (s,r)=> (r||document).querySelector(s);
+const $$ = (s,r)=> Array.from((r||document).querySelectorAll(s));
+const mischen = a => { const b=a.slice(); for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1)); [b[i],b[j]]=[b[j],b[i]];} return b; };
+const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+
+/* ---------- Punkte ---------- */
+let xp = 0;
+function punkte(n){ xp += n; const el=$("#xpZahl"); if(el) el.textContent = xp; }
+
+/* ---------- Sprachausgabe ---------- */
+let deStimme = null;
+function stimmenLaden(){
+  if(typeof speechSynthesis === "undefined") return;
+  const vs = speechSynthesis.getVoices() || [];
+  deStimme = vs.find(v=>v.lang && v.lang.toLowerCase().indexOf("de")===0) || null;
+}
+if(typeof speechSynthesis !== "undefined"){ stimmenLaden(); speechSynthesis.onvoiceschanged = stimmenLaden; }
+function sprich(text, knopf, tempo){
+  if(typeof speechSynthesis === "undefined" || !text) return;
+  try{
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = "de-DE"; u.rate = tempo || 0.85;
+    if(deStimme) u.voice = deStimme;
+    if(knopf){
+      knopf.classList.add("klingt");
+      u.onend = ()=> knopf.classList.remove("klingt");
+      u.onerror = ()=> knopf.classList.remove("klingt");
+    }
+    speechSynthesis.speak(u);
+  }catch(e){}
+}
+function hoerKnopf(text){
+  return '<button class="hoeren" data-sprich="'+esc(text)+'" aria-label="Vorlesen" title="Vorlesen">🔊</button>';
+}
+document.addEventListener("click", e=>{
+  const b = e.target.closest("[data-sprich]");
+  if(b){ e.stopPropagation(); sprich(b.getAttribute("data-sprich"), b); }
+});
+
+/* ---------- Tabs ---------- */
+$("#tabs").addEventListener("click", e=>{
+  const b = e.target.closest("button[data-tab]");
+  if(!b) return;
+  $$("#tabs button").forEach(x=>x.classList.remove("on"));
+  b.classList.add("on");
+  $$(".panel").forEach(p=>p.classList.remove("on"));
+  const p = document.getElementById("panel-"+b.dataset.tab);
+  if(p) p.classList.add("on");
+  window.scrollTo({top:0, behavior:"smooth"});
+});
+
+/* ============================================================
+   LERNEN
+   ============================================================ */
+(function lernenBauen(){
+  $("#regelListe").innerHTML = REGELN.map(f=>{
+    const beispiele = f.beispiele.length ? '<div class="beispiel-gitter">'+f.beispiele.map(w=>
+        '<div class="antwort">'+hoerKnopf(w.de)+
+          '<div class="txt"><div class="a-de">'+esc(w.de)+'</div><div class="a-en">'+esc(w.en)+'</div></div>'+
+          (w.tag ? '<span class="laut-tag">'+esc(w.tag)+'</span>' : '')+
+        '</div>').join("")+'</div>' : "";
+    const regeln = f.regeln.map(r=>
+      '<div class="regel"><span class="kopfzeile">'+r.kopf+'</span>'+r.html+'</div>').join("");
+    return '<article class="karte fragekarte" id="r'+f.n+'">'+
+      '<div class="fk-kopf">'+
+        '<div class="fk-nr">'+f.n+'</div>'+
+        '<div class="fk-frage"><span class="de">'+esc(f.de)+'</span>'+
+          '<span class="en">'+esc(f.en)+'</span></div>'+
+      '</div>'+
+      '<div class="fk-koerper">'+beispiele+regeln+'</div></article>';
+  }).join("");
+})();
+
+/* ============================================================
+   ALPHABET-TAFEL
+   ============================================================ */
+function alphaSagText(L){ return (L.b.length>1 || L.b==="ß") ? L.woerter[0].de : L.b; }
+(function alphaBauen(){
+  $("#alphaGitter").innerHTML = ALPHABET.map((L,i)=>
+    '<button class="alpha-kachel" data-alpha="'+i+'">'+
+      '<span class="ab">'+esc(L.b)+'</span><span class="an">'+esc(L.name)+'</span></button>').join("");
+})();
+function alphaZeigen(i){
+  const L = ALPHABET[i];
+  $$("#alphaGitter .alpha-kachel").forEach((x,j)=>x.classList.toggle("on", j===i));
+  $("#alphaDetail").innerHTML =
+    '<div class="ad-kopf">'+
+      '<span class="ad-buchst">'+esc(L.b)+'</span>'+
+      '<div class="ad-text"><div class="ad-name">heißt „'+esc(L.name)+'"</div>'+
+        '<div class="ad-klang">'+esc(L.klang)+'</div></div>'+
+      hoerKnopf(alphaSagText(L))+
+    '</div>'+
+    '<div class="ad-woerter">'+L.woerter.map(w=>
+      '<button class="ad-wort" data-sprich="'+esc(w.de)+'"><b>'+esc(w.de)+'</b><span>'+esc(w.en)+'</span></button>').join("")+
+    '</div>';
+}
+$("#alphaGitter").addEventListener("click", e=>{
+  const b = e.target.closest("[data-alpha]"); if(!b) return;
+  const i = +b.dataset.alpha;
+  alphaZeigen(i);
+  sprich(alphaSagText(ALPHABET[i]), null, 0.7);
+});
+$("#alphaAlle").addEventListener("click", ()=>{
+  sprich(ALPHABET.filter(L=>L.b.length===1).map(L=>L.b).join(", "), null, 0.75);
+});
+alphaZeigen(0);
+
+/* ============================================================
+   KARTEN
+   ============================================================ */
+const fc = { dir:"de-en", kats:new Set(), stapel:[], i:0, um:false, fertig:0 };
+(function katChips(){
+  const kats = [...new Set(PHRASEN.map(p=>p.kat))];
+  kats.forEach(k=>fc.kats.add(k));
+  $("#fcKat").innerHTML = kats.map(k=>'<button class="chip on" data-kat="'+k+'">'+k+'</button>').join("");
+})();
+function fcStapelBauen(){
+  fc.stapel = mischen(PHRASEN.filter(p=>fc.kats.has(p.kat)));
+  fc.i = 0; fc.um = false; fc.fertig = 0;
+  fcZeigen();
+}
+function fcSeite(){ return fc.stapel[fc.i]; }
+function fcZeigen(){
+  $("#fcKarte").classList.remove("um"); fc.um = false;
+  const p = fcSeite(), balken = $("#fcBalken");
+  if(!p){
+    $("#fcVornText").textContent = "Stapel leer";
+    $("#fcRueckText").textContent = "";
+    $("#fcKat1").textContent = ""; $("#fcKat2").textContent = "";
+    $("#fcNote").style.display = "none";
+    $("#fcStand").textContent = ""; balken.style.width = "0%";
+    return;
+  }
+  const deZuerst = fc.dir==="de-en" ? true : fc.dir==="en-de" ? false : (fc.i % 2 === 0);
+  $("#fcVornText").textContent = deZuerst ? p.de : p.en;
+  $("#fcRueckText").textContent = deZuerst ? p.en : p.de;
+  $("#fcNeben").style.display = "none";
+  $("#fcKat1").textContent = p.kat;
+  $("#fcKat2").textContent = p.kat;
+  const note = $("#fcNote");
+  if(p.note){ note.textContent = p.note; note.style.display = ""; } else { note.style.display = "none"; }
+  $("#fcStand").textContent = "Karte "+(fc.i+1)+" von "+fc.stapel.length+" · "+fc.fertig+" gekonnt";
+  balken.style.width = (fc.stapel.length ? (fc.fertig/fc.stapel.length*100) : 0)+"%";
+}
+function fcDrehen(){ fc.um = !fc.um; $("#fcKarte").classList.toggle("um", fc.um); }
+function fcWeiter(gekonnt){
+  const p = fcSeite(); if(!p) return;
+  if(gekonnt){ fc.fertig++; punkte(2); fc.stapel.splice(fc.i,1); }
+  else { fc.stapel.splice(fc.i,1); fc.stapel.push(p); fc.i++; }
+  if(fc.i >= fc.stapel.length) fc.i = 0;
+  fcZeigen();
+}
+$("#fcKarte").addEventListener("click", fcDrehen);
+$("#fcKarte").addEventListener("keydown", e=>{ if(e.key==="Enter"){ e.preventDefault(); fcDrehen(); } });
+$("#fcNochmal").addEventListener("click", ()=>fcWeiter(false));
+$("#fcKann").addEventListener("click", ()=>fcWeiter(true));
+$("#fcHoeren").addEventListener("click", ()=>{ const p=fcSeite(); if(p) sprich(p.de, null, 0.75); });
+$("#fcRichtung").addEventListener("click", e=>{
+  const b=e.target.closest("button[data-dir]"); if(!b) return;
+  $$("#fcRichtung .chip").forEach(x=>x.classList.remove("on")); b.classList.add("on");
+  fc.dir = b.dataset.dir; fcZeigen();
+});
+$("#fcKat").addEventListener("click", e=>{
+  const b=e.target.closest("button[data-kat]"); if(!b) return;
+  const k=b.dataset.kat;
+  if(fc.kats.has(k)){ if(fc.kats.size>1){ fc.kats.delete(k); b.classList.remove("on"); } }
+  else { fc.kats.add(k); b.classList.add("on"); }
+  fcStapelBauen();
+});
+document.addEventListener("keydown", e=>{
+  if(!$("#panel-karten").classList.contains("on")) return;
+  if(e.target.tagName==="INPUT") return;
+  if(e.code==="Space"){ e.preventDefault(); fcDrehen(); }
+  if(e.key==="1") fcWeiter(false);
+  if(e.key==="2") fcWeiter(true);
+});
+fcStapelBauen();
+
+/* ============================================================
+   QUIZ
+   ============================================================ */
+const qz = { reihe:[], i:0, richtig:0, offen:true };
+function quizStart(){ qz.reihe = mischen(QUIZ.map((q,i)=>i)); qz.i=0; qz.richtig=0; quizZeigen(); }
+function quizZeigen(){
+  const q = QUIZ[qz.reihe[qz.i]];
+  qz.offen = true;
+  $("#quizZaehler").textContent = "Frage "+(qz.i+1)+" / "+qz.reihe.length;
+  $("#quizSatz").innerHTML = esc(q.vor)+'<span class="luecke">?</span>'+esc(q.nach);
+  $("#quizEn").textContent = q.en;
+  const buchst = ["A","B","C","D"];
+  const reihenfolge = mischen(q.opts.map((o,i)=>i));
+  $("#quizOpts").innerHTML = reihenfolge.map((oi,pos)=>
+    '<button class="opt" data-oi="'+oi+'"><span class="buchst">'+buchst[pos]+'</span><span>'+esc(q.opts[oi])+'</span></button>').join("");
+  const feed = $("#quizFeed"); feed.className="rueckmeldung"; feed.innerHTML="";
+  $("#quizPunkte").textContent = qz.richtig+" richtig von "+qz.i;
+  $("#quizWeiter").style.visibility = "hidden";
+}
+$("#quizOpts").addEventListener("click", e=>{
+  const b = e.target.closest(".opt"); if(!b || !qz.offen) return;
+  qz.offen = false;
+  const q = QUIZ[qz.reihe[qz.i]], ok = +b.dataset.oi === q.a;
+  $$("#quizOpts .opt").forEach(o=>{ o.classList.add("aus"); if(+o.dataset.oi===q.a) o.classList.add("richtig"); });
+  if(!ok) b.classList.add("falsch");
+  $("#quizSatz").innerHTML = esc(q.vor)+'<span class="luecke" style="color:'+(ok?"var(--gruen)":"var(--rot)")+'">'+esc(q.opts[q.a])+'</span>'+esc(q.nach);
+  const feed = $("#quizFeed");
+  feed.className = "rueckmeldung zeig "+(ok?"gut":"schlecht");
+  feed.innerHTML = "<b>"+(ok?"Richtig! ✓":"Nicht ganz — richtig ist: "+esc(q.opts[q.a]))+"</b>"+q.erklaer;
+  if(ok){ qz.richtig++; punkte(3); }
+  $("#quizPunkte").textContent = qz.richtig+" richtig von "+(qz.i+1);
+  $("#quizWeiter").style.visibility = "visible";
+});
+$("#quizWeiter").addEventListener("click", ()=>{
+  qz.i++;
+  if(qz.i >= qz.reihe.length){
+    $("#quizSatz").innerHTML = "Runde fertig — "+qz.richtig+" von "+qz.reihe.length+" richtig.";
+    $("#quizEn").textContent = ""; $("#quizOpts").innerHTML = "";
+    $("#quizFeed").className="rueckmeldung";
+    $("#quizWeiter").textContent = "↺ Neue Runde";
+    $("#quizWeiter").onclick = ()=>{ $("#quizWeiter").textContent="Weiter →"; $("#quizWeiter").onclick=null; quizStart(); };
+    return;
+  }
+  quizZeigen();
+});
+quizStart();
+
+/* ============================================================
+   DRILL
+   ============================================================ */
+const dr = { nr:0, reihe:[], i:0, serie:0, best:0, richtig:0, gesamt:0, offen:true };
+$("#drillWahl").innerHTML = DRILLS.map((d,i)=>
+  '<button class="chip'+(i===0?' on':'')+'" data-drill="'+i+'">'+esc(d.titel)+'</button>').join("");
+function drillStart(nr){
+  dr.nr = nr; dr.reihe = mischen(DRILLS[nr].items.map((_,i)=>i));
+  dr.i = 0; dr.serie = 0; dr.richtig = 0; dr.gesamt = 0;
+  drillZeigen();
+}
+function drillZeigen(){
+  const d = DRILLS[dr.nr];
+  if(dr.i >= dr.reihe.length){ dr.reihe = mischen(d.items.map((_,i)=>i)); dr.i = 0; }
+  const it = d.items[dr.reihe[dr.i]];
+  dr.offen = true;
+  $("#drillSatz").innerHTML = esc(it[0]).replace(/___/g,'<em>___</em>');
+  $("#drillHilf").textContent = d.hilf;
+  $("#drillOpts").innerHTML = d.opts.map((o,i)=>'<button class="grossopt" data-i="'+i+'">'+esc(o)+'</button>').join("");
+  $("#drillSerie").textContent = dr.serie; $("#drillBest").textContent = dr.best;
+  $("#drillRichtig").textContent = dr.richtig; $("#drillGesamt").textContent = dr.gesamt;
+}
+$("#drillOpts").addEventListener("click", e=>{
+  const b = e.target.closest(".grossopt"); if(!b || !dr.offen) return;
+  dr.offen = false;
+  const d = DRILLS[dr.nr], it = d.items[dr.reihe[dr.i]], ok = +b.dataset.i === it[1];
+  dr.gesamt++;
+  if(ok){ b.classList.add("richtig"); dr.richtig++; dr.serie++; punkte(1); if(dr.serie>dr.best) dr.best=dr.serie; }
+  else { b.classList.add("falsch"); dr.serie=0; const r=$$("#drillOpts .grossopt")[it[1]]; if(r) r.classList.add("richtig"); }
+  sprich(it[0], null, 0.75);
+  $("#drillSerie").textContent = dr.serie; $("#drillBest").textContent = dr.best;
+  $("#drillRichtig").textContent = dr.richtig; $("#drillGesamt").textContent = dr.gesamt;
+  setTimeout(()=>{ dr.i++; drillZeigen(); }, ok ? 620 : 1250);
+});
+$("#drillWahl").addEventListener("click", e=>{
+  const b = e.target.closest("button[data-drill]"); if(!b) return;
+  $$("#drillWahl .chip").forEach(x=>x.classList.remove("on")); b.classList.add("on");
+  dr.best = 0; drillStart(+b.dataset.drill);
+});
+drillStart(0);
+
+/* ============================================================
+   ZUORDNEN
+   ============================================================ */
+const mt = { paare:[], gewaehlt:null, gefunden:0, fehler:0 };
+function matchStart(){
+  const pool = mischen(PHRASEN.filter(p=>p.kat!=="Buchstaben")).slice(0,5);
+  mt.paare = pool; mt.gewaehlt=null; mt.gefunden=0; mt.fehler=0;
+  $("#matchLinks").innerHTML = mischen(pool.map((p,i)=>({p,i}))).map(o=>
+    '<button class="kachel" data-seite="de" data-i="'+o.i+'">'+esc(o.p.de)+'</button>').join("");
+  $("#matchRechts").innerHTML = mischen(pool.map((p,i)=>({p,i}))).map(o=>
+    '<button class="kachel" data-seite="en" data-i="'+o.i+'">'+esc(o.p.en)+'</button>').join("");
+  $("#matchPaare").textContent = "0"; $("#matchFehler").textContent = "0";
+}
+function matchKlick(e){
+  const b = e.target.closest(".kachel"); if(!b || b.classList.contains("weg")) return;
+  if(b.dataset.seite === "de") sprich(mt.paare[+b.dataset.i].de, null, 0.75);
+  if(!mt.gewaehlt){ $$(".kachel.gewaehlt").forEach(x=>x.classList.remove("gewaehlt")); b.classList.add("gewaehlt"); mt.gewaehlt=b; return; }
+  if(mt.gewaehlt === b){ b.classList.remove("gewaehlt"); mt.gewaehlt=null; return; }
+  if(mt.gewaehlt.dataset.seite === b.dataset.seite){ mt.gewaehlt.classList.remove("gewaehlt"); b.classList.add("gewaehlt"); mt.gewaehlt=b; return; }
+  if(mt.gewaehlt.dataset.i === b.dataset.i){
+    b.classList.add("weg"); mt.gewaehlt.classList.add("weg");
+    b.classList.remove("gewaehlt"); mt.gewaehlt.classList.remove("gewaehlt");
+    mt.gewaehlt=null; mt.gefunden++; punkte(2);
+    $("#matchPaare").textContent = mt.gefunden;
+    if(mt.gefunden === 5) setTimeout(matchStart, 900);
+  } else {
+    const a = mt.gewaehlt;
+    b.classList.add("wackel"); a.classList.add("wackel");
+    setTimeout(()=>{ b.classList.remove("wackel"); a.classList.remove("wackel"); a.classList.remove("gewaehlt"); }, 340);
+    mt.gewaehlt=null; mt.fehler++;
+    $("#matchFehler").textContent = mt.fehler;
+  }
+}
+$("#matchLinks").addEventListener("click", matchKlick);
+$("#matchRechts").addEventListener("click", matchKlick);
+$("#matchNeu").addEventListener("click", matchStart);
+matchStart();
+
+/* ============================================================
+   BUCHSTABIEREN
+   ============================================================ */
+function zeichen(w){ return w.split("").map(c=> c==="ß" ? "ß" : c.toUpperCase()); }
+function namenReihe(w){ return zeichen(w).map(c=>BUCHSTABEN_NAMEN[c]||c).join("  ·  "); }
+function lautReihe(w){ return zeichen(w).join(" "); }
+function falte(s, hart){
+  s = String(s).toLowerCase();
+  s = hart ? s.replace(/ä/g,"a").replace(/ö/g,"o").replace(/ü/g,"u").replace(/ß/g,"ss")
+           : s.replace(/ä/g,"ae").replace(/ö/g,"oe").replace(/ü/g,"ue").replace(/ß/g,"ss");
+  return s.replace(/[.,!?;:'"„“”‚‘’\-–—()]/g," ").replace(/\s+/g," ").trim();
+}
+function abstand(a,b){
+  const m=a.length,n=b.length;
+  const d=Array.from({length:m+1},(_,i)=>[i].concat(Array(n).fill(0)));
+  for(let j=0;j<=n;j++) d[0][j]=j;
+  for(let i=1;i<=m;i++) for(let j=1;j<=n;j++)
+    d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));
+  return d[m][n];
+}
+const bs = { reihe:[], i:0, richtig:0, offen:true };
+function bsStart(){ bs.reihe = mischen(BUCHSTABIEREN.map((_,i)=>i)); bs.i=0; bs.richtig=0; bsZeigen(); }
+function bsZeigen(){
+  const t = BUCHSTABIEREN[bs.reihe[bs.i]];
+  bs.offen = true;
+  $("#bsZaehler").textContent = "Wort "+(bs.i+1)+" / "+bs.reihe.length;
+  $("#bsNamen").textContent = namenReihe(t.wort);
+  $("#bsEn").textContent = t.en;
+  const feld = $("#bsFeld"); feld.value=""; feld.className="tippfeld"; feld.disabled=false;
+  const feed = $("#bsFeed"); feed.className="rueckmeldung"; feed.innerHTML="";
+  $("#bsPunkte").textContent = bs.richtig+" richtig von "+bs.i;
+  $("#bsPruefen").textContent = "Prüfen";
+}
+function bsPruefen(){
+  const feld = $("#bsFeld");
+  if(!bs.offen){ bs.i++; if(bs.i>=bs.reihe.length){ bsEnde(); return; } bsZeigen(); feld.focus(); return; }
+  const t = BUCHSTABIEREN[bs.reihe[bs.i]];
+  const eingabe = feld.value.trim();
+  if(!eingabe) return;
+  bs.offen = false;
+  const genau = falte(eingabe,false)===falte(t.wort,false) || falte(eingabe,true)===falte(t.wort,true);
+  const nah = !genau && abstand(falte(eingabe,true), falte(t.wort,true)) <= 1;
+  const feed = $("#bsFeed");
+  if(genau || nah){
+    bs.richtig++; punkte(nah?2:4);
+    feld.classList.add("gut");
+    feed.className = "rueckmeldung zeig gut";
+    feed.innerHTML = "<b>"+(nah?"Fast — Schreibweise: "+esc(t.wort):"Richtig! ✓")+"</b>"+esc(t.wort)+" — "+esc(t.en);
+  } else {
+    feld.classList.add("schlecht");
+    feed.className = "rueckmeldung zeig schlecht";
+    feed.innerHTML = "<b>Noch nicht.</b>Richtig: <b>"+esc(t.wort)+"</b> — "+esc(t.en);
+  }
+  sprich(t.wort, null, 0.75);
+  $("#bsPunkte").textContent = bs.richtig+" richtig von "+(bs.i+1);
+  $("#bsPruefen").textContent = "Weiter →";
+}
+function bsEnde(){
+  $("#bsNamen").textContent = "Runde fertig — "+bs.richtig+" von "+bs.reihe.length+" richtig.";
+  $("#bsEn").textContent = "";
+  $("#bsFeld").disabled = true;
+  $("#bsFeed").className = "rueckmeldung";
+  $("#bsPruefen").textContent = "↺ Neue Runde";
+  bs.offen = false;
+  $("#bsPruefen").onclick = ()=>{ $("#bsPruefen").onclick=null; bsStart(); };
+}
+$("#bsPruefen").addEventListener("click", ()=>{ if(!$("#bsPruefen").onclick) bsPruefen(); });
+$("#bsHoeren").addEventListener("click", e=>{
+  const t = BUCHSTABIEREN[bs.reihe[bs.i]];
+  sprich(lautReihe(t.wort), e.currentTarget, 0.55);
+});
+$("#bsFeld").addEventListener("keydown", e=>{ if(e.key==="Enter"){ e.preventDefault(); bsPruefen(); } });
+$("#bsUmlaute").addEventListener("click", e=>{
+  const b = e.target.closest("button"); if(!b) return;
+  const feld = $("#bsFeld");
+  const s = feld.selectionStart ?? feld.value.length;
+  feld.value = feld.value.slice(0,s) + b.textContent + feld.value.slice(feld.selectionEnd ?? s);
+  feld.focus();
+  try{ feld.setSelectionRange(s+1, s+1); }catch(e){}
+});
+bsStart();
+
+</script>
+</body>
+</html>

@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0E1116">
+<title>Deutsch üben · A1–B2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --beton:#0E1116;
+  --karte:#171B22;
+  --karte-2:#1E232C;
+  --karte-3:#252B35;
+  --tinte:#E9E7E0;
+  --tinte-2:#A4AAB7;
+  --tinte-3:#767D8B;
+  --linie:rgba(190,208,235,.14);
+  --linie-2:rgba(190,208,235,.075);
+  --gelb:#FFC94A;
+  --gelb-weich:rgba(255,201,74,.13);
+  --gelb-tief:#FFD87A;
+  --gelb-rand:rgba(255,201,74,.34);
+  --a1:#FFC94A;
+  --a2:#4FD08C;
+  --b1:#7FB4EA;
+  --b2:#B79BFF;
+  --r:10px;
+  --r-gross:18px;
+  --schatten:0 14px 38px rgba(0,0,0,.44);
+  --schatten-klein:0 6px 18px rgba(0,0,0,.34);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth; -webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:'IBM Plex Sans',system-ui,-apple-system,sans-serif;
+  color:var(--tinte);
+  background-color:var(--beton);
+  background-image:
+    radial-gradient(820px 460px at 6% -6%, rgba(255,201,74,.10), transparent 60%),
+    radial-gradient(900px 520px at 102% 1%, rgba(127,180,234,.09), transparent 55%),
+    linear-gradient(rgba(190,208,235,.030) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(190,208,235,.030) 1px, transparent 1px);
+  background-size:100% 100%, 100% 100%, 24px 24px, 24px 24px;
+  background-repeat:no-repeat, no-repeat, repeat, repeat;
+  min-height:100vh; -webkit-font-smoothing:antialiased; line-height:1.5;
+}
+h1,h2,h3,.display{font-family:'Archivo Black',Impact,sans-serif; font-weight:400; letter-spacing:-.02em; line-height:1.04; margin:0}
+.mono{font-family:'IBM Plex Mono',ui-monospace,monospace}
+a{color:inherit; text-decoration:none}
+button{font-family:inherit; color:inherit; cursor:pointer; border:0; background:none}
+:focus-visible{outline:2px solid var(--gelb); outline-offset:3px; border-radius:6px}
+.wrap{max-width:940px; margin:0 auto; padding:0 18px}
+.eyebrow{font-family:'IBM Plex Mono',monospace; font-size:11px; font-weight:500; letter-spacing:.16em; text-transform:uppercase; color:var(--tinte-3)}
+
+/* ---------- hero ---------- */
+header.site{padding:52px 0 6px}
+.wortmarke{display:flex; align-items:baseline; gap:14px; flex-wrap:wrap}
+h1{font-size:clamp(40px,9vw,76px)}
+h1 .akzent{color:var(--gelb)}
+.claim{margin:16px 0 0; font-size:16px; color:var(--tinte-2); max-width:54ch}
+
+/* CEFR rail — the real sequence, so the order carries meaning */
+.leiter{display:flex; align-items:stretch; gap:6px; margin:30px 0 0; flex-wrap:wrap}
+.sprosse{
+  flex:1 1 0; min-width:84px; padding:11px 12px 12px;
+  border:1px solid var(--linie); border-radius:var(--r); background:var(--karte);
+  border-top:2px solid var(--stufe, var(--linie));
+  transition:background .18s, transform .18s;
+}
+.sprosse.aktiv{cursor:pointer}
+.sprosse.aktiv:hover{background:var(--karte-2); transform:translateY(-2px)}
+.sprosse .code{font-family:'Archivo Black',sans-serif; font-size:17px; color:var(--stufe, var(--tinte-3)); display:block}
+.sprosse .wort{font-size:11.5px; color:var(--tinte-3); display:block; margin-top:2px}
+.sprosse.gesperrt{opacity:.42; border-top-color:var(--linie)}
+.sprosse.gesperrt .code{color:var(--tinte-3)}
+
+/* ---------- views ---------- */
+.ansicht{display:none; padding:34px 0 90px; animation:auf .3s ease}
+.ansicht.on{display:block}
+@keyframes auf{from{opacity:0; transform:translateY(9px)} to{opacity:1; transform:none}}
+.abschnitt-kopf{display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; margin:0 0 20px}
+.abschnitt-kopf h2{font-size:clamp(19px,3.2vw,24px)}
+.hinweis{font-size:13.5px; color:var(--tinte-2)}
+
+/* ---------- level cards ---------- */
+.stufen{display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:16px}
+.stufe{
+  position:relative; overflow:hidden; text-align:left; width:100%;
+  padding:22px 22px 20px; background:var(--karte); border:1px solid var(--linie);
+  border-radius:var(--r-gross); box-shadow:var(--schatten-klein);
+  transition:transform .18s, border-color .18s, background .18s;
+}
+.stufe::before{content:""; position:absolute; inset:0 auto 0 0; width:3px; background:var(--stufe)}
+.stufe:hover{transform:translateY(-3px); border-color:var(--stufe); background:var(--karte-2)}
+.stufe-oben{display:flex; align-items:flex-start; justify-content:space-between; gap:14px}
+.stufe .code{font-family:'Archivo Black',sans-serif; font-size:34px; line-height:1; color:var(--stufe)}
+.stufe .name{font-family:'Archivo Black',sans-serif; font-size:17px; margin-top:9px}
+.stufe .en{font-size:12.5px; color:var(--tinte-3); margin-top:2px}
+.stufe .text{font-size:13.5px; color:var(--tinte-2); margin:13px 0 0; line-height:1.6}
+.messer{display:flex; gap:3px; margin-top:16px}
+.messer i{flex:1 1 auto; height:4px; border-radius:2px; background:var(--linie)}
+.messer i.voll{background:var(--stufe)}
+.stufe-fuss{display:flex; align-items:center; justify-content:space-between; gap:10px; margin-top:11px}
+.stufe .zahlen{font-family:'IBM Plex Mono',monospace; font-size:11.5px; color:var(--tinte-3)}
+.stufe .pfeil{font-size:17px; color:var(--stufe); transition:transform .18s}
+.stufe:hover .pfeil{transform:translateX(4px)}
+
+/* ---------- topic list ---------- */
+.zurueck{
+  display:inline-flex; align-items:center; gap:8px; margin-bottom:22px; padding:8px 15px;
+  font-size:13px; font-weight:500; background:var(--karte-2); border:1px solid var(--linie);
+  border-radius:100px; color:var(--tinte-2); transition:all .16s;
+}
+.zurueck:hover{background:var(--karte-3); color:var(--tinte)}
+.stufenkopf{display:flex; align-items:center; gap:16px; margin:0 0 24px; padding-bottom:20px; border-bottom:1px solid var(--linie)}
+.stufenkopf .code{
+  flex:0 0 auto; font-family:'Archivo Black',sans-serif; font-size:26px; color:var(--beton);
+  background:var(--stufe); padding:9px 15px; border-radius:var(--r);
+}
+.stufenkopf h2{font-size:clamp(20px,3.6vw,27px)}
+.stufenkopf .en{font-size:13px; color:var(--tinte-3); margin-top:3px}
+
+.lektionen{display:flex; flex-direction:column; gap:10px}
+.lektion{
+  display:flex; align-items:stretch; gap:0; overflow:hidden; width:100%; text-align:left;
+  background:var(--karte); border:1px solid var(--linie); border-radius:var(--r-gross);
+  transition:transform .16s, border-color .16s, background .16s;
+}
+.lektion.bereit:hover{transform:translateX(3px); border-color:var(--stufe); background:var(--karte-2)}
+.lektion.bald{opacity:.5; border-style:dashed}
+.lek-nr{
+  flex:0 0 58px; display:flex; align-items:center; justify-content:center;
+  font-family:'Archivo Black',sans-serif; font-size:16px;
+  background:var(--karte-2); color:var(--tinte-3); border-right:1px solid var(--linie-2);
+}
+.lektion.bereit .lek-nr{background:var(--stufe); color:var(--beton); border-right-color:transparent}
+.lek-koerper{flex:1 1 auto; padding:15px 18px; min-width:0}
+.lek-titel{font-size:16px; font-weight:600}
+.lek-en{font-size:12.5px; color:var(--tinte-3); margin-top:2px}
+.modi{display:flex; gap:7px; margin-top:11px; font-size:13px; opacity:.85}
+.lek-rechts{flex:0 0 auto; display:flex; align-items:center; padding:0 18px}
+.marke{
+  font-family:'IBM Plex Mono',monospace; font-size:10.5px; font-weight:500; letter-spacing:.1em;
+  text-transform:uppercase; padding:5px 10px; border-radius:100px; white-space:nowrap;
+}
+.marke.los{background:var(--gelb-weich); color:var(--gelb-tief); border:1px solid var(--gelb-rand)}
+.marke.bald{background:var(--karte-2); color:var(--tinte-3); border:1px solid var(--linie)}
+
+footer.site{border-top:1px solid var(--linie); padding:24px 0 48px}
+footer.site .zeile{display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; font-size:12.5px; color:var(--tinte-3)}
+footer.site .mono{color:var(--gelb-tief)}
+
+@media (max-width:640px){
+  .lek-rechts{padding:0 12px}
+  .lek-koerper{padding:13px 14px}
+  .lek-nr{flex-basis:46px; font-size:14px}
+  .stufenkopf{gap:12px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms !important; transition-duration:.01ms !important}
+}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <span class="eyebrow">Interaktive Übungsseiten · Deutsch</span>
+    <div class="wortmarke"><h1>Deutsch <span class="akzent">üben</span></h1></div>
+    <p class="claim">Pick your level, pick a chapter, and practise it six different ways &mdash; cards, quiz, drills, typing, matching and a profile builder. Everything runs offline in your browser.</p>
+    <nav class="leiter" id="leiter" aria-label="Levels"></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="ansicht on" id="ansicht-stufen">
+    <div class="abschnitt-kopf">
+      <h2>Wähle dein Niveau</h2>
+      <span class="hinweis">Choose your level</span>
+    </div>
+    <div class="stufen" id="stufenGitter"></div>
+  </section>
+
+  <section class="ansicht" id="ansicht-lektionen">
+    <a class="zurueck" href="#" id="zurueck">← Alle Niveaus</a>
+    <div class="stufenkopf" id="stufenKopf"></div>
+    <div class="lektionen" id="lektionsListe"></div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap zeile">
+    <span>Deutsch üben · <span class="mono">A1–B2</span></span>
+    <span>Keep every lesson file in this same folder so the links work.</span>
+  </div>
+</footer>
+
+<script>
+/* =============================================================
+   KURSPLAN — edit this to add chapters.
+   Add one line to the right level's `lektionen` array:
+
+     { nr:"02", titel:"Zahlen und Uhrzeit", en:"Numbers and time",
+       datei:"deutsch-02-zahlen.html", fertig:true }
+
+   `fertig:true`  → the card becomes a working link to `datei`
+   `fertig:false` → the card shows as "Bald" and isn't clickable
+   Keep the lesson HTML file in the same folder as this page.
+   ============================================================= */
+const STUFEN = [
+{
+  id:"a1", code:"A1", name:"Anfänger", en:"Beginner", farbe:"var(--a1)",
+  text:"Start with the exam map and the sounds, then first contact: introduce yourself, count, order food, and get the present tense and the accusative under your belt.",
+  lektionen:[
+    {nr:"00", titel:"Die A1-Prüfung",            en:"The official exam syllabus",  datei:"deutsch-00-a1-pruefung.html",    fertig:true},
+    {nr:"01", titel:"Das Alphabet",               en:"Letters, sounds and spelling",datei:"deutsch-01-alphabet.html",       fertig:true},
+    {nr:"02", titel:"Sich vorstellen",            en:"Introducing yourself",        datei:"deutsch-02-sich-vorstellen.html",fertig:true},
+    {nr:"03", titel:"Zahlen und Uhrzeit",         en:"Numbers, time and dates",    fertig:false},
+    {nr:"04", titel:"der, die, das",              en:"Genders and articles",       fertig:false},
+    {nr:"05", titel:"Präsens",                    en:"The present tense",          fertig:false},
+    {nr:"06", titel:"Der Akkusativ",              en:"The accusative case",        fertig:false},
+    {nr:"07", titel:"Essen und Trinken",          en:"Food and drink",             fertig:false},
+    {nr:"08", titel:"Trennbare Verben",           en:"Separable verbs",            fertig:false},
+    {nr:"09", titel:"Modalverben",                en:"Modal verbs",                fertig:false},
+    {nr:"10", titel:"Das Perfekt",                en:"The perfect tense",          fertig:false},
+    {nr:"11", titel:"Wohnen und Wege",            en:"Housing and directions",     fertig:false}
+  ]
+},
+{
+  id:"a2", code:"A2", name:"Grundstufe", en:"Elementary", farbe:"var(--a2)",
+  text:"Start with the exam map, then the cases start talking to each other: dative, two-way prepositions, the past tense and your first subordinate clauses.",
+  lektionen:[
+    {nr:"00", titel:"Die A2-Prüfung",             en:"The official exam syllabus",  datei:"deutsch-00-a2-pruefung.html", fertig:true},
+    {nr:"01", titel:"Der Dativ",                  en:"The dative case",            fertig:false},
+    {nr:"02", titel:"Wechselpräpositionen",       en:"Two-way prepositions",       fertig:false},
+    {nr:"03", titel:"Das Präteritum",             en:"The simple past",            fertig:false},
+    {nr:"04", titel:"Nebensätze: weil, dass",     en:"Subordinate clauses",        fertig:false},
+    {nr:"05", titel:"Komparativ und Superlativ",  en:"Comparing things",           fertig:false},
+    {nr:"06", titel:"Reflexive Verben",           en:"Reflexive verbs",            fertig:false},
+    {nr:"07", titel:"Adjektivendungen",           en:"Adjective endings",          fertig:false},
+    {nr:"08", titel:"Beim Arzt",                  en:"At the doctor's",            fertig:false}
+  ]
+},
+{
+  id:"b1", code:"B1", name:"Mittelstufe", en:"Intermediate", farbe:"var(--b1)",
+  text:"You stop translating in your head. Würde and the subjunctive, the passive, relative clauses, and German that sounds like an adult wrote it.",
+  lektionen:[
+    {nr:"01", titel:"Konjunktiv II",              en:"Would, could, hypotheticals",fertig:false},
+    {nr:"02", titel:"Das Passiv",                 en:"The passive voice",          fertig:false},
+    {nr:"03", titel:"Relativsätze",               en:"Relative clauses",           fertig:false},
+    {nr:"04", titel:"Der Genitiv",                en:"The genitive case",          fertig:false},
+    {nr:"05", titel:"Verben mit Präpositionen",   en:"Verbs with prepositions",    fertig:false},
+    {nr:"06", titel:"Arbeit und Bewerbung",       en:"Work and job applications",  fertig:false},
+    {nr:"07", titel:"Konnektoren",                en:"Linking words",              fertig:false}
+  ]
+},
+{
+  id:"b2", code:"B2", name:"Oberstufe", en:"Upper intermediate", farbe:"var(--b2)",
+  text:"Register and nuance. Reported speech, nominalisation, idioms, and holding your own in an argument.",
+  lektionen:[
+    {nr:"01", titel:"Konjunktiv I",               en:"Reported speech",            fertig:false},
+    {nr:"02", titel:"Partizipialkonstruktionen",  en:"Participle constructions",   fertig:false},
+    {nr:"03", titel:"Nominalisierung",            en:"Nominalisation",             fertig:false},
+    {nr:"04", titel:"Feste Wendungen",            en:"Idioms and fixed phrases",   fertig:false},
+    {nr:"05", titel:"Diskutieren",                en:"Debating and arguing",       fertig:false},
+    {nr:"06", titel:"Zeitungsdeutsch",            en:"The German of the news",     fertig:false}
+  ]
+}
+];
+const MODI = ["📖","🃏","✏️","⚡","⌨️","🔗","🪪"];
+
+/* ------------------------------------------------------------ */
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+const fertigZahl = st => st.lektionen.filter(l=>l.fertig).length;
+
+/* CEFR rail */
+$("#leiter").innerHTML =
+  STUFEN.map(st=>
+    '<button class="sprosse aktiv" data-id="'+st.id+'" style="--stufe:'+st.farbe+'">'+
+      '<span class="code">'+st.code+'</span><span class="wort">'+esc(st.name)+'</span></button>'
+  ).join("") +
+  ['C1','C2'].map(c=>
+    '<div class="sprosse gesperrt"><span class="code">'+c+'</span><span class="wort">bald</span></div>'
+  ).join("");
+
+/* Level cards */
+$("#stufenGitter").innerHTML = STUFEN.map(st=>{
+  const n = fertigZahl(st), g = st.lektionen.length;
+  const meter = st.lektionen.map(l=>'<i class="'+(l.fertig?"voll":"")+'"></i>').join("");
+  return '<button class="stufe" data-id="'+st.id+'" style="--stufe:'+st.farbe+'">'+
+    '<div class="stufe-oben"><div>'+
+      '<span class="code">'+st.code+'</span>'+
+      '<div class="name">'+esc(st.name)+'</div>'+
+      '<div class="en">'+esc(st.en)+'</div>'+
+    '</div></div>'+
+    '<p class="text">'+esc(st.text)+'</p>'+
+    '<div class="messer">'+meter+'</div>'+
+    '<div class="stufe-fuss"><span class="zahlen">'+g+' Lektionen · '+n+' fertig</span>'+
+    '<span class="pfeil">→</span></div>'+
+  '</button>';
+}).join("");
+
+/* Topic list */
+function stufeOeffnen(id){
+  const st = STUFEN.find(s=>s.id===id);
+  if(!st){ uebersicht(); return; }
+  $("#stufenKopf").innerHTML =
+    '<span class="code" style="--stufe:'+st.farbe+'">'+st.code+'</span>'+
+    '<div><h2>'+esc(st.name)+'</h2><div class="en">'+esc(st.en)+' · '+st.lektionen.length+' Lektionen</div></div>';
+  $("#stufenKopf").style.setProperty("--stufe", st.farbe);
+
+  $("#lektionsListe").innerHTML = st.lektionen.map(l=>{
+    const inhalt =
+      '<div class="lek-nr">'+l.nr+'</div>'+
+      '<div class="lek-koerper">'+
+        '<div class="lek-titel">'+esc(l.titel)+'</div>'+
+        '<div class="lek-en">'+esc(l.en)+'</div>'+
+        (l.fertig ? '<div class="modi">'+MODI.join(" ")+'</div>' : '')+
+      '</div>'+
+      '<div class="lek-rechts"><span class="marke '+(l.fertig?"los":"bald")+'">'+
+        (l.fertig?"Üben →":"Bald")+'</span></div>';
+    return l.fertig
+      ? '<a class="lektion bereit" style="--stufe:'+st.farbe+'" href="'+esc(l.datei)+'">'+inhalt+'</a>'
+      : '<div class="lektion bald" style="--stufe:'+st.farbe+'" aria-disabled="true">'+inhalt+'</div>';
+  }).join("");
+
+  $("#ansicht-stufen").classList.remove("on");
+  $("#ansicht-lektionen").classList.add("on");
+  window.scrollTo({top:0, behavior:"smooth"});
+}
+function uebersicht(){
+  $("#ansicht-lektionen").classList.remove("on");
+  $("#ansicht-stufen").classList.add("on");
+  window.scrollTo({top:0, behavior:"smooth"});
+}
+
+document.addEventListener("click", e=>{
+  const b = e.target.closest("[data-id]");
+  if(b){ location.hash = b.dataset.id; stufeOeffnen(b.dataset.id); return; }
+  if(e.target.closest("#zurueck")){
+    e.preventDefault();
+    if(location.hash) location.hash = "";
+    uebersicht();
+  }
+});
+function ausHash(){
+  const id = (location.hash||"").replace("#","");
+  if(id && STUFEN.some(s=>s.id===id)) stufeOeffnen(id);
+  else uebersicht();
+}
+window.addEventListener("hashchange", ausHash);
+ausHash();
+</script>
+</body>
+</html>
