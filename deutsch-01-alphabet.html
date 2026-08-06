@@ -1149,21 +1149,140 @@ function stimmenLaden(){
   deStimme = vs.find(v=>v.lang && v.lang.toLowerCase().indexOf("de")===0) || null;
 }
 if(typeof speechSynthesis !== "undefined"){ stimmenLaden(); speechSynthesis.onvoiceschanged = stimmenLaden; }
-function sprich(text, knopf, tempo){
-  if(typeof speechSynthesis === "undefined" || !text) return;
+/* ============================================================
+   AUDIO — eigene Aufnahmen, sonst Sprachsynthese
+   Jede Äußerung sucht zuerst eine Datei audio/<slug>.mp3.
+   Fehlt sie, spricht die Synthese — die Seite funktioniert
+   also mit null, mit fünf und mit allen Aufnahmen.
+   ============================================================ */
+const AUDIO = {
+  an:      true,      // false → immer Synthese
+  ordner:  "audio/",
+  endung:  ".mp3",
+  dateien: null,      // null = jede Datei versuchen · ["ah","beh"] = nur diese
+  pause:   90         // ms zwischen den Teilen einer Folge
+};
+
+/* Text → Dateiname. Umlaute werden umschrieben, alles andere fällt weg. */
+function slug(text){
+  return String(text).toLowerCase()
+    .replace(/ä/g,"ae").replace(/ö/g,"oe").replace(/ü/g,"ue").replace(/ß/g,"ss")
+    .replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"").slice(0,80);
+}
+
+const audioFehlt = {};
+let laufendesAudio = null;
+
+function audioStop(){
+  if(laufendesAudio){ try{ laufendesAudio.pause(); }catch(e){} laufendesAudio = null; }
+  if(typeof speechSynthesis !== "undefined"){ try{ speechSynthesis.cancel(); }catch(e){} }
+}
+function audioDatei(text){
+  if(!AUDIO.an) return null;
+  const s = slug(text);
+  if(!s || audioFehlt[s]) return null;
+  if(AUDIO.dateien && AUDIO.dateien.indexOf(s) === -1) return null;
+  return {s:s, url:AUDIO.ordner + s + AUDIO.endung};
+}
+
+function synth(text, knopf, tempo, danach){
+  const fertig = ()=>{ if(knopf) knopf.classList.remove("klingt"); if(danach) danach(); };
+  if(typeof speechSynthesis === "undefined"){ fertig(); return; }
   try{
     speechSynthesis.cancel();
     const u = new SpeechSynthesisUtterance(text);
     u.lang = "de-DE"; u.rate = tempo || 0.85;
     if(deStimme) u.voice = deStimme;
-    if(knopf){
-      knopf.classList.add("klingt");
-      u.onend = ()=> knopf.classList.remove("klingt");
-      u.onerror = ()=> knopf.classList.remove("klingt");
-    }
+    u.onend = fertig; u.onerror = fertig;
     speechSynthesis.speak(u);
-  }catch(e){}
+  }catch(e){ fertig(); }
 }
+
+/* Ein einzelner Buchstabe wird nie roh gesprochen — sonst sagen viele
+   deutsche Stimmen „Großbuchstabe V". Gilt auch für die Regelkarten
+   im Kartenstapel, deren Vorderseite nur „v" oder „z" ist. */
+function sagbar(text){
+  const k = String(text).trim();
+  if(k.length === 1 && typeof SPRECH !== "undefined" && SPRECH[k.toUpperCase()]) return SPRECH[k.toUpperCase()];
+  return k;
+}
+
+function sprich(roh, knopf, tempo, danach){
+  const text = sagbar(roh);
+  if(!text){ if(danach) danach(); return; }
+  audioStop();
+  if(knopf) knopf.classList.add("klingt");
+  const d = audioDatei(text);
+  if(!d){ synth(text, knopf, tempo, danach); return; }
+  const a = new Audio(d.url);
+  laufendesAudio = a;
+  let erledigt = false;
+  const zurueck = ()=>{                       // Datei fehlt oder ist kaputt
+    if(erledigt) return; erledigt = true;
+    audioFehlt[d.s] = true; laufendesAudio = null;
+    synth(text, knopf, tempo, danach);
+  };
+  a.addEventListener("ended", ()=>{
+    if(erledigt) return; erledigt = true; laufendesAudio = null;
+    if(knopf) knopf.classList.remove("klingt");
+    if(danach) danach();
+  });
+  a.addEventListener("error", zurueck);
+  const v = a.play();
+  if(v && v.catch) v.catch(zurueck);
+}
+
+/* Mehrere Äußerungen nacheinander — so genügen für das Buchstabieren
+   die 30 Buchstaben-Aufnahmen, statt jedes Wort einzeln zu buchstabieren. */
+function sprichFolge(liste, knopf, tempo){
+  audioStop();
+  let i = 0;
+  if(knopf) knopf.classList.add("klingt");
+  (function weiter(){
+    if(i >= liste.length){ if(knopf) knopf.classList.remove("klingt"); return; }
+    sprich(liste[i++], null, tempo, ()=> setTimeout(weiter, AUDIO.pause));
+  })();
+}
+
+/* audioListe() in der Konsole: alles, was diese Seite sprechen kann,
+   mit dem Dateinamen davor. audioListe(true) lädt es als .txt herunter. */
+function audioListe(alsDatei){
+  const menge = new Set();
+  const add = x => { if(typeof x === "string" && x.trim()) menge.add(sagbar(x)); };
+  if(typeof SPRECH        !== "undefined") Object.keys(SPRECH).forEach(k=>add(SPRECH[k]));
+  if(typeof ALPHABET      !== "undefined") ALPHABET.forEach(L=>{ add(alphaSagText(L)); L.woerter.forEach(w=>add(w.de)); });
+  if(typeof REGELN        !== "undefined") REGELN.forEach(r=>r.beispiele.forEach(b=>add(b.de)));
+  if(typeof FRAGEN        !== "undefined") FRAGEN.forEach(f=>{ add(f.de); f.antworten.forEach(a=>add(a.de)); });
+  if(typeof PHRASEN       !== "undefined") PHRASEN.forEach(p=>add(p.de));
+  if(typeof DRILLS        !== "undefined") DRILLS.forEach(d=>d.items.forEach(i=>add(i[0])));
+  if(typeof TIPPEN        !== "undefined") TIPPEN.forEach(t=>add(t.de));
+  if(typeof BUCHSTABIEREN !== "undefined") BUCHSTABIEREN.forEach(b=>add(b.wort));
+
+  const liste  = [...menge].sort((a,b)=>a.localeCompare(b,"de"));
+  const slugs  = liste.map(slug);
+  const zeilen = liste.map((txt,i)=> slugs[i] + AUDIO.endung + "\t" + txt);
+  const doppelt = [...new Set(slugs.filter((s,i)=>slugs.indexOf(s)!==i))];
+
+  console.log("%c"+liste.length+" Aufnahmen für diese Seite", "font-weight:bold;font-size:13px");
+  console.log(zeilen.join("\n"));
+  if(doppelt.length) console.warn("Gleicher Dateiname für verschiedene Texte:", doppelt);
+  console.log("\n// fertig aufgenommen? Dann in AUDIO.dateien eintragen:\n" + JSON.stringify([...new Set(slugs)]));
+  if(alsDatei){
+    const b = new Blob([zeilen.join("\n")], {type:"text/plain;charset=utf-8"});
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(b); a.download = "aufnahmeliste.txt"; a.click();
+  }
+  return liste.length;
+}
+/* Für die Konsole erreichbar machen — const-Deklarationen landen sonst
+   nicht auf window, und AUDIO will man beim Aufnehmen anfassen können. */
+if(typeof window !== "undefined"){
+  window.AUDIO      = AUDIO;
+  window.audioListe = audioListe;
+  window.audioFehlt = audioFehlt;
+  window.slug       = slug;
+}
+
 function hoerKnopf(text){
   return '<button class="hoeren" data-sprich="'+esc(text)+'" aria-label="Vorlesen" title="Vorlesen">🔊</button>';
 }
@@ -1238,8 +1357,8 @@ $("#alphaGitter").addEventListener("click", e=>{
   alphaZeigen(i);
   sprich(alphaSagText(ALPHABET[i]), null, 0.7);
 });
-$("#alphaAlle").addEventListener("click", ()=>{
-  sprich(ALPHABET.filter(L=>L.b.length===1).map(L=>SPRECH[L.b]||L.b).join(", "), null, 0.8);
+$("#alphaAlle").addEventListener("click", e=>{
+  sprichFolge(ALPHABET.filter(L=>L.b.length===1).map(L=>SPRECH[L.b]||L.b), e.currentTarget, 0.8);
 });
 alphaZeigen(0);
 
@@ -1509,7 +1628,7 @@ function bsEnde(){
 $("#bsPruefen").addEventListener("click", ()=>{ if(!$("#bsPruefen").onclick) bsPruefen(); });
 $("#bsHoeren").addEventListener("click", e=>{
   const t = BUCHSTABIEREN[bs.reihe[bs.i]];
-  sprich(lautReihe(t.wort), e.currentTarget, 0.55);
+  sprichFolge(zeichen(t.wort).map(c=>SPRECH[c]||c), e.currentTarget, 0.7);
 });
 $("#bsFeld").addEventListener("keydown", e=>{ if(e.key==="Enter"){ e.preventDefault(); bsPruefen(); } });
 $("#bsUmlaute").addEventListener("click", e=>{

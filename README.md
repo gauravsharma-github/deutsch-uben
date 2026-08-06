@@ -14,6 +14,7 @@ deutsch/
 ├── deutsch-00-a1-pruefung.html       # A1 · Lektion 00 — The official A1 exam syllabus
 ├── deutsch-01-alphabet.html          # A1 · Lektion 01 — Letters, sounds and spelling
 ├── deutsch-02-sich-vorstellen.html   # A1 · Lektion 02 — Introducing yourself
+├── deutsch-03-personalpronomen.html  # A1 · Lektion 03 — Personal pronouns
 ├── deutsch-00-a2-pruefung.html       # A2 · Lektion 00 — The official A2 exam syllabus
 └── README.md                         # This file
 ```
@@ -118,6 +119,27 @@ Static text in the HTML uses a `data-bi` attribute with the two versions separat
 
 `spracheUmschalten()` swaps both and re-renders. Adding a language means adding a third slot to the pairs and a third button — the engine doesn't care how many there are.
 
+## What's in chapter A1·03 — Personalpronomen
+
+A grammar chapter, so the tab set changes again. Two mechanics are specific to it: a **pronoun palette** of the eight writable forms that you tap instead of typing, and a **dialogue** where gaps are solved in order because the referent shifts from line to line.
+
+| | |
+|---|---|
+| Pronoun table | 3 persons × 2 numbers, 9 clickable entries, each with usage note, verb forms and 4 examples |
+| Teaching cards | 8 rules, 19 notes |
+| Flashcards | 55 across three decks (Pronomen · Verbformen · Sätze) |
+| Lücken | 30 gap-fills, answered from the 8-form palette |
+| Ersetzen | 24 noun→pronoun items, three options only |
+| Drills | 4 rounds, 67 items |
+| Dialoge | 2 conversations, 21 gaps |
+| sie oder Sie? | 12 disambiguation items |
+
+**On the palette having eight buttons, not nine.** German has nine pronoun *meanings* but only eight written *forms*, because `sie` covers both *she* and *they*. So the palette offers `ich du er sie es wir ihr Sie` — and choosing between `sie` and `Sie` is a meaning decision, not a spelling one, which is exactly the skill being drilled.
+
+**One implementation note worth carrying to future chapters.** Never let two DOM keys differ only by case. `sie` and `Sie` as `data-` values look fine but CSS attribute selectors don't reliably match values case-sensitively, so `[data-p="Sie"]` can pick up the `sie` button. The palettes address their buttons by **index** into `PALETTE` instead, and the pronoun table uses distinct keys (`sie3s`, `sie3p`, `hoefl`) rather than relying on capitalisation.
+
+**Exercise sentences are written fresh**, not transcribed from any workbook. The paradigm table itself follows the standard presentation, which is common to every German course.
+
 ## Running it
 
 No build, no install. Either:
@@ -148,7 +170,7 @@ index.html
 
 A chapter is either **ready** (`fertig: true`, renders as a link) or a **placeholder** (`fertig: false`, renders greyed out as "Bald"). Levels are deep-linkable: `index.html#a1`, `#a2`, `#b1`, `#b2`. Browser back/forward works.
 
-Currently **4 of 34** chapters are built. The other 30 are placeholders with a realistic CEFR curriculum already named, so the shape of the course is visible from day one.
+Currently **5 of 35** chapters are built. The other 30 are placeholders with a realistic CEFR curriculum already named, so the shape of the course is visible from day one.
 
 ---
 
@@ -312,7 +334,70 @@ Each chapter page has the same seven tabs:
 
 **Keyboard shortcuts** (Karten tab): <kbd>Space</kbd> flip · <kbd>1</kbd> again · <kbd>2</kbd> got it. <kbd>Enter</kbd> submits in the Tippen tab.
 
-**Audio** — the 🔊 buttons use the browser's built-in speech synthesis with a German voice. Two separate maps drive the alphabet chapter: `BUCHSTABEN_NAMEN` is what you *see* on a tile, transcribed for an English speaker (`bay`, `tsay`, `fow`), while `SPRECH` is what gets *spoken*, written in German orthography (`Beh`, `Zeh`, `Vau`). They must stay separate — a German voice reads "Bay" as /bai/, and handing it a bare capital letter makes many voices announce "Großbuchstabe A" before the sound. Never pass a single character to `sprich()`. Chrome and Edge have the best German voices; Safari and Firefox work but sound flatter. If no German voice is installed the buttons do nothing, which harms nothing else.
+## Using your own recordings
+
+Every 🔊 on the site looks for a recording first and only falls back to the browser voice if there isn't one. So you can record five clips or five hundred — nothing breaks either way.
+
+**1. Make a folder** called `audio/` next to the HTML files.
+
+**2. Name each file after its text.** The rule (`slug()` in the page): lowercase, umlauts spelled out, everything else becomes a hyphen.
+
+| Spoken text | Filename |
+|---|---|
+| `Ah` | `ah.mp3` |
+| `Wie heißt du?` | `wie-heisst-du.mp3` |
+| `Ich komme aus Indien.` | `ich-komme-aus-indien.mp3` |
+| `der Fuß` | `der-fuss.mp3` |
+
+**3. Get the full list.** Open a chapter, open the browser console and run:
+
+```javascript
+audioListe()        // prints every recordable line with its filename
+audioListe(true)    // downloads the same thing as aufnahmeliste.txt
+```
+
+It also warns you if two different texts would land on the same filename, and prints a ready-made array for step 5.
+
+**4. Record and drop the files in.** No code change needed — refresh and they play.
+
+### What to record first
+
+478 files would cover both chapters completely, but the value is very unevenly distributed:
+
+| Priority | What | Files |
+|---|---|---|
+| 1 | The 30 letter names (`ah`, `beh`, `zeh` …) | **30** |
+| 2 | Alphabet example words (Vater, Bahn, Apfel …) | ~120 |
+| 3 | Chapter 02 questions and answers | ~100 |
+| 4 | Everything else — vocabulary, drill items | the rest |
+
+Those first 30 are worth doing on their own: they also cover the **Buchstabieren** tab, which spells words out letter by letter from the same clips, and the **🔊 Das ganze Alphabet** button, which plays them in sequence. Thirty recordings, three features.
+
+### Settings
+
+All on the `AUDIO` object, editable live from the console:
+
+```javascript
+AUDIO.an = false                  // ignore recordings, always use the browser voice
+AUDIO.ordner = "meine-audios/"    // different folder
+AUDIO.endung = ".m4a"             // different format
+AUDIO.pause = 150                 // ms between letters when spelling
+AUDIO.dateien = ["ah","beh"]      // only these exist — stops 404s for the rest
+```
+
+By default the page tries every file and remembers which are missing, so a missing recording costs one failed request per session. Once you've finished a batch, paste the array `audioListe()` prints into `AUDIO.dateien` and there'll be no failed requests at all.
+
+### Two things worth knowing
+
+**The Steckbrief can't be pre-recorded.** It builds sentences from whatever you type, so it will always use the browser voice. That's also why the fallback has to stay.
+
+**Some files are shared, deliberately.** `ei` and `Ei` sound identical, so they use one recording. Likewise the drill sentences with a gap — `Ich bin ___ verheiratet.` — share a file with the complete sentence, which is better audio than reading the underscores aloud.
+
+### Format
+
+MP3, mono, 44.1 kHz is the safest choice and plays everywhere. Trim the silence at both ends tightly — with 30 letters playing in sequence, a third of a second of leading silence each turns into ten seconds of dead air.
+
+**Audio** — where no recording exists, the 🔊 buttons use the browser's built-in speech synthesis with a German voice. Two separate maps drive the alphabet chapter: `BUCHSTABEN_NAMEN` is what you *see* on a tile, transcribed for an English speaker (`bay`, `tsay`, `fow`), while `SPRECH` is what gets *spoken*, written in German orthography (`Beh`, `Zeh`, `Vau`). They must stay separate — a German voice reads "Bay" as /bai/, and handing it a bare capital letter makes many voices announce "Großbuchstabe A" before the sound. Never pass a single character to `sprich()`. Chrome and Edge have the best German voices; Safari and Firefox work but sound flatter. If no German voice is installed the buttons do nothing, which harms nothing else.
 
 ---
 

@@ -1,0 +1,1638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0E1116">
+<title>Personalpronomen · Deutsch A1 · Lektion 03</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --beton:#0E1116;
+  --karte:#171B22;
+  --karte-2:#1E232C;
+  --karte-3:#252B35;
+  --tinte:#E9E7E0;
+  --tinte-2:#A4AAB7;
+  --tinte-3:#767D8B;
+  --linie:rgba(190,208,235,.14);
+  --linie-2:rgba(190,208,235,.075);
+  --gelb:#FFC94A;
+  --gelb-weich:rgba(255,201,74,.13);
+  --gelb-tief:#FFD87A;
+  --gelb-rand:rgba(255,201,74,.34);
+  --rot:#FF6E60;
+  --rot-weich:rgba(255,110,96,.13);
+  --gruen:#4FD08C;
+  --gruen-weich:rgba(79,208,140,.12);
+  --stahl:#7FB4EA;
+  --stahl-weich:rgba(127,180,234,.10);
+  --r:10px;
+  --r-gross:18px;
+  --schatten:0 14px 38px rgba(0,0,0,.44);
+  --schatten-klein:0 6px 18px rgba(0,0,0,.34);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth; -webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:'IBM Plex Sans',system-ui,-apple-system,sans-serif;
+  color:var(--tinte);
+  background-color:var(--beton);
+  background-image:
+    radial-gradient(820px 460px at 6% -6%, rgba(255,201,74,.10), transparent 60%),
+    radial-gradient(900px 520px at 102% 1%, rgba(127,180,234,.09), transparent 55%),
+    linear-gradient(rgba(190,208,235,.030) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(190,208,235,.030) 1px, transparent 1px);
+  background-size:100% 100%, 100% 100%, 24px 24px, 24px 24px;
+  background-repeat:no-repeat, no-repeat, repeat, repeat;
+  min-height:100vh;
+  -webkit-font-smoothing:antialiased;
+  line-height:1.5;
+}
+h1,h2,h3,.display{font-family:'Archivo Black',Impact,sans-serif; font-weight:400; letter-spacing:-.02em; line-height:1.04; margin:0}
+.mono{font-family:'IBM Plex Mono',ui-monospace,monospace}
+button{font-family:inherit; color:inherit; cursor:pointer; border:0; background:none}
+input{font-family:inherit; color:inherit}
+:focus-visible{outline:2px solid var(--gelb); outline-offset:3px; border-radius:6px}
+.wrap{max-width:940px; margin:0 auto; padding:0 18px}
+
+/* ============ eyebrow / label ============ */
+.eyebrow{
+  font-family:'IBM Plex Mono',monospace; font-size:11px; font-weight:500;
+  letter-spacing:.16em; text-transform:uppercase; color:var(--tinte-3);
+}
+.marker{
+  background:linear-gradient(180deg, transparent 44%, var(--gelb) 44%, var(--gelb) 94%, transparent 94%);
+  color:var(--beton); padding:0 3px; font-weight:600;
+}
+
+/* ============ header ============ */
+header.site{padding:36px 0 0}
+.kopf{display:flex; gap:20px; align-items:flex-start; justify-content:space-between; flex-wrap:wrap}
+.titelblock{flex:1 1 340px; min-width:280px; display:flex; flex-direction:column; align-items:flex-start}
+.zurueck{
+  display:inline-flex; align-items:center; gap:8px; margin-bottom:16px; padding:7px 15px;
+  font-size:12.5px; font-weight:500; background:var(--karte-2); border:1px solid var(--linie);
+  border-radius:100px; color:var(--tinte-2); text-decoration:none; transition:all .16s;
+}
+.zurueck:hover{background:var(--karte-3); color:var(--tinte)}
+.lektionsnr{
+  display:inline-flex; align-items:center; gap:10px; margin-bottom:14px;
+  background:var(--gelb-weich); border:1px solid var(--gelb-rand);
+  padding:5px 12px; border-radius:100px;
+}
+.lektionsnr b{font-family:'IBM Plex Mono',monospace; font-size:11px; font-weight:600; letter-spacing:.14em; color:var(--gelb)}
+.lektionsnr .eyebrow{color:var(--tinte-2)}
+h1{font-size:clamp(34px,7.4vw,60px)}
+h1 .zeile2{display:block; color:var(--stahl); opacity:.92}
+.untertitel{margin:14px 0 0; color:var(--tinte-2); font-size:15px; max-width:52ch}
+.untertitel em{color:var(--tinte); font-style:italic}
+.xpbox{
+  flex:0 0 auto; background:var(--karte); border:1px solid var(--linie);
+  border-radius:var(--r-gross); padding:13px 18px; box-shadow:var(--schatten-klein);
+  text-align:right; min-width:112px;
+}
+.xpbox .zahl{font-family:'Archivo Black',sans-serif; font-size:28px; line-height:1; display:block; color:var(--gelb)}
+.xpbox .eyebrow{display:block; margin-top:4px}
+
+/* ============ tabs ============ */
+.tableiste{position:sticky; top:0; z-index:40; margin:28px 0 0; background:rgba(14,17,22,.90); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px)}
+.tabs{display:flex; gap:3px; overflow-x:auto; border-bottom:1px solid var(--linie); padding-top:8px; scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{
+  flex:0 0 auto; padding:11px 15px 12px; font-size:13.5px; font-weight:500; color:var(--tinte-2);
+  border-radius:var(--r) var(--r) 0 0; position:relative;
+  white-space:nowrap; transition:background .16s, color .16s;
+}
+.tabs button::after{
+  content:""; position:absolute; left:12px; right:12px; bottom:0; height:2px;
+  background:var(--gelb); border-radius:2px; transform:scaleX(0); transition:transform .2s ease;
+}
+.tabs button:hover{background:var(--karte); color:var(--tinte)}
+.tabs button.on{background:var(--karte); color:var(--tinte)}
+.tabs button.on::after{transform:scaleX(1)}
+.tabs button .ic{margin-right:7px; opacity:.9}
+.panel{display:none; padding:32px 0 90px; animation:auf .3s ease}
+.panel.on{display:block}
+@keyframes auf{from{opacity:0; transform:translateY(8px)} to{opacity:1; transform:none}}
+
+/* ============ generic bits ============ */
+.abschnitt-kopf{display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; margin:0 0 18px}
+.abschnitt-kopf h2{font-size:clamp(20px,3.4vw,26px)}
+.hinweis{font-size:13.5px; color:var(--tinte-2)}
+.hinweis .mono{color:var(--gelb-tief)}
+.karte{background:var(--karte); border:1px solid var(--linie); border-radius:var(--r-gross); box-shadow:var(--schatten)}
+.knopf{
+  display:inline-flex; align-items:center; gap:8px; padding:10px 17px; font-size:13.5px; font-weight:600;
+  background:var(--karte-2); border:1px solid var(--linie); border-radius:100px;
+  transition:transform .12s, background .16s, border-color .16s;
+}
+.knopf:hover{background:var(--karte-3); border-color:var(--linie); transform:translateY(-1px)}
+.knopf:active{transform:translateY(0)}
+.knopf.voll{background:var(--gelb); border-color:var(--gelb); color:var(--beton)}
+.knopf.voll:hover{background:var(--gelb-tief); border-color:var(--gelb-tief)}
+.knopf.klein{padding:7px 13px; font-size:12.5px}
+.hoeren{
+  flex:0 0 auto; width:30px; height:30px; border-radius:50%; border:1px solid var(--linie);
+  background:var(--karte-2); display:inline-flex; align-items:center; justify-content:center;
+  font-size:13px; line-height:1; transition:background .16s, border-color .16s, transform .14s;
+}
+.hoeren:hover{background:var(--gelb); border-color:var(--gelb); transform:scale(1.1)}
+.hoeren.klingt{background:var(--gelb); border-color:var(--gelb)}
+.chips{display:flex; gap:8px; flex-wrap:wrap}
+.chip{
+  padding:7px 14px; font-size:12.5px; font-weight:500; border:1px solid var(--linie);
+  background:var(--karte); border-radius:100px; color:var(--tinte-2); transition:all .16s;
+}
+.chip:hover{background:var(--karte-2); color:var(--tinte)}
+.chip.on{background:var(--gelb); border-color:var(--gelb); color:var(--beton); font-weight:600}
+
+/* ============ LERNEN ============ */
+.intro-notiz{
+  padding:20px 22px; margin:0 0 28px; border:1px solid var(--linie); border-left:3px solid var(--gelb);
+  background:var(--karte); border-radius:var(--r-gross); box-shadow:var(--schatten-klein);
+}
+.intro-notiz p{margin:9px 0 0; font-size:14.5px; color:var(--tinte-2)}
+.intro-notiz p:first-of-type{margin-top:7px}
+.intro-notiz b{color:var(--tinte)}
+.frageliste{display:flex; flex-direction:column; gap:16px}
+.fragekarte{overflow:hidden; scroll-margin-top:70px; transition:border-color .18s}
+.fragekarte:hover{border-color:rgba(190,208,235,.22)}
+.fk-kopf{display:flex; align-items:stretch; border-bottom:1px solid var(--linie-2); background:var(--karte-2)}
+.fk-nr{
+  flex:0 0 56px; display:flex; align-items:center; justify-content:center;
+  font-family:'Archivo Black',sans-serif; font-size:17px;
+  background:var(--gelb); color:var(--beton);
+}
+.fk-frage{flex:1 1 auto; padding:14px 16px; display:flex; align-items:center; gap:11px; flex-wrap:wrap}
+.fk-frage .de{font-family:'Archivo Black',sans-serif; font-size:clamp(17px,3vw,21px)}
+.fk-frage .en{font-size:13px; color:var(--tinte-2); width:100%; margin-top:-2px}
+.fk-koerper{padding:15px 16px 17px}
+.antwort{display:flex; align-items:flex-start; gap:11px; padding:9px 0; border-bottom:1px solid var(--linie-2)}
+.antwort:last-of-type{border-bottom:0}
+.antwort .txt{flex:1 1 auto}
+.antwort .a-de{font-size:15px; font-weight:500}
+.antwort .a-en{font-size:12.5px; color:var(--tinte-3); margin-top:2px}
+.regel{
+  margin:15px 0 0; padding:14px 16px; background:var(--stahl-weich); border-radius:var(--r);
+  border:1px solid rgba(127,180,234,.18); font-size:13.5px; color:var(--tinte-2); line-height:1.6;
+}
+.regel b{color:var(--tinte)}
+.regel .kopfzeile{display:block; font-family:'IBM Plex Mono',monospace; font-size:10.5px; font-weight:600; letter-spacing:.15em; text-transform:uppercase; color:var(--stahl); margin-bottom:6px}
+.regel code{font-family:'IBM Plex Mono',monospace; background:rgba(255,255,255,.06); color:var(--tinte); padding:2px 6px; border-radius:5px; font-size:12.5px; border:1px solid var(--linie-2)}
+.regel code b{color:var(--gelb-tief)}
+
+/* ============ KARTEN ============ */
+.steuerung{display:flex; gap:9px; flex-wrap:wrap; align-items:center; margin-bottom:16px}
+.fortschritt{height:4px; background:var(--karte-2); border-radius:100px; overflow:hidden; margin:2px 0 18px}
+.fortschritt i{display:block; height:100%; background:var(--gelb); width:0; transition:width .35s}
+.fc-buehne{perspective:1400px; margin:0 auto 18px; max-width:620px}
+.fc-karte{
+  position:relative; width:100%; min-height:248px; cursor:pointer;
+  transform-style:preserve-3d; transition:transform .55s cubic-bezier(.4,.1,.2,1);
+}
+.fc-karte.um{transform:rotateY(180deg)}
+.fc-seite{
+  position:absolute; inset:0; backface-visibility:hidden; -webkit-backface-visibility:hidden;
+  display:flex; flex-direction:column; align-items:center; justify-content:center; gap:12px;
+  padding:28px 26px; text-align:center;
+  background:var(--karte); border:1px solid var(--linie); border-radius:var(--r-gross);
+  box-shadow:var(--schatten);
+}
+.fc-rueck{transform:rotateY(180deg); background:#1D1E18; border-color:var(--gelb-rand)}
+.fc-seite .kat{position:absolute; top:14px; left:16px}
+.fc-seite .tipp{position:absolute; bottom:13px; right:16px; font-size:10.5px; color:var(--tinte-3)}
+.fc-text{font-family:'Archivo Black',sans-serif; font-size:clamp(20px,4.3vw,29px); line-height:1.16}
+.fc-rueck .fc-text{color:var(--gelb-tief)}
+.fc-neben{font-size:13.5px; color:var(--tinte-2); max-width:44ch}
+.fc-note{
+  font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--gelb-tief);
+  background:var(--gelb-weich); border:1px solid var(--gelb-rand); padding:5px 10px; border-radius:6px;
+}
+.bewerten{display:flex; gap:10px; justify-content:center; flex-wrap:wrap}
+.leer{text-align:center; padding:44px 20px; color:var(--tinte-2)}
+
+/* ============ QUIZ ============ */
+.q-karte{padding:24px 22px; max-width:660px; margin:0 auto}
+.q-satz{font-size:clamp(17px,3.2vw,22px); font-weight:600; line-height:1.5; margin:8px 0 5px}
+.q-satz .luecke{
+  display:inline-block; min-width:76px; border-bottom:2px solid var(--gelb);
+  text-align:center; font-family:'IBM Plex Mono',monospace; color:var(--gelb-tief);
+}
+.q-en{font-size:13px; color:var(--tinte-3); margin-bottom:18px}
+.opts{display:grid; gap:9px}
+.opt{
+  text-align:left; padding:13px 15px; font-size:14.5px; font-weight:500;
+  background:var(--karte-2); border:1px solid var(--linie); border-radius:var(--r);
+  display:flex; align-items:center; gap:12px; transition:all .14s;
+}
+.opt:hover:not(.aus){border-color:var(--gelb-rand); background:var(--karte-3)}
+.opt .buchst{
+  flex:0 0 25px; height:25px; border-radius:6px; background:var(--karte-3); border:1px solid var(--linie);
+  display:flex; align-items:center; justify-content:center;
+  font-family:'IBM Plex Mono',monospace; font-size:12px; font-weight:600; color:var(--tinte-2);
+}
+.opt.richtig{background:var(--gruen-weich); border-color:rgba(79,208,140,.45)}
+.opt.richtig .buchst{background:var(--gruen); color:var(--beton); border-color:var(--gruen)}
+.opt.falsch{background:var(--rot-weich); border-color:rgba(255,110,96,.45)}
+.opt.falsch .buchst{background:var(--rot); color:var(--beton); border-color:var(--rot)}
+.opt.aus{cursor:default}
+.rueckmeldung{display:none; margin-top:16px; padding:14px 16px; border-radius:var(--r); font-size:14px; border:1px solid; color:var(--tinte-2); line-height:1.6}
+.rueckmeldung.zeig{display:block}
+.rueckmeldung.gut{background:var(--gruen-weich); border-color:rgba(79,208,140,.32)}
+.rueckmeldung.schlecht{background:var(--rot-weich); border-color:rgba(255,110,96,.32)}
+.rueckmeldung b{color:var(--tinte)}
+.rueckmeldung > b:first-child{display:block; margin-bottom:5px}
+.rueckmeldung code{font-family:'IBM Plex Mono',monospace; background:rgba(255,255,255,.06); color:var(--tinte); padding:2px 6px; border-radius:5px; font-size:12.5px}
+.rueckmeldung code{color:var(--gelb-tief)}
+.fuss{display:flex; justify-content:space-between; align-items:center; gap:12px; margin-top:18px; flex-wrap:wrap}
+.punkte{font-family:'IBM Plex Mono',monospace; font-size:12.5px; color:var(--tinte-3)}
+
+/* ============ DRILL ============ */
+.drillbox{max-width:600px; margin:0 auto; text-align:center}
+.drill-frage{
+  padding:34px 24px; margin-bottom:14px; background:var(--karte);
+  border:1px solid var(--linie); border-radius:var(--r-gross); box-shadow:var(--schatten);
+}
+.drill-frage .satz{font-family:'Archivo Black',sans-serif; font-size:clamp(19px,4vw,27px); line-height:1.2}
+.drill-frage .satz em{font-style:normal; color:var(--gelb); border-bottom:3px solid var(--gelb-rand)}
+.drill-frage .hilf{font-size:13px; color:var(--tinte-3); margin-top:11px}
+.grossopts{display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:10px}
+.grossopt{
+  padding:18px 12px; font-family:'Archivo Black',sans-serif; font-size:16px;
+  background:var(--karte-2); border:1px solid var(--linie); border-radius:var(--r);
+  transition:all .14s;
+}
+.grossopt:hover{background:var(--karte-3); border-color:var(--gelb-rand); transform:translateY(-2px)}
+.grossopt.richtig{background:var(--gruen); border-color:var(--gruen); color:var(--beton); transform:none}
+.grossopt.falsch{background:var(--rot); border-color:var(--rot); color:var(--beton); transform:none}
+.streifen{display:flex; justify-content:center; gap:24px; margin-top:18px; font-family:'IBM Plex Mono',monospace; font-size:12.5px; color:var(--tinte-3)}
+.streifen b{color:var(--gelb); font-size:15px}
+
+/* ============ TIPPEN ============ */
+.tippbox{max-width:640px; margin:0 auto; padding:26px 22px}
+.tipp-en{font-size:clamp(18px,3.4vw,24px); font-weight:600; margin-bottom:6px}
+.tipp-hilf{font-size:12.5px; color:var(--tinte-3); margin-bottom:16px}
+.tippfeld{
+  width:100%; padding:15px 16px; font-size:17px; font-weight:500;
+  background:var(--karte-2); border:1px solid var(--linie); border-radius:var(--r);
+  transition:border-color .16s, background .16s;
+}
+.tippfeld::placeholder{color:var(--tinte-3)}
+.tippfeld:focus{outline:none; border-color:var(--gelb); background:var(--karte-3)}
+.tippfeld.gut{border-color:var(--gruen); background:var(--gruen-weich)}
+.tippfeld.schlecht{border-color:var(--rot); background:var(--rot-weich)}
+.umlaute{display:flex; gap:7px; margin-top:10px; flex-wrap:wrap}
+.umlaute button{
+  width:38px; height:36px; border:1px solid var(--linie); border-radius:var(--r);
+  background:var(--karte-2); font-size:15px; font-weight:600; transition:all .14s;
+}
+.umlaute button:hover{background:var(--gelb); border-color:var(--gelb); color:var(--beton)}
+
+/* ============ ZUORDNEN ============ */
+.matchgitter{display:grid; grid-template-columns:1fr 1fr; gap:12px; max-width:680px; margin:0 auto}
+.spalte{display:flex; flex-direction:column; gap:10px}
+.spalte h3{font-family:'IBM Plex Mono',monospace; font-size:11px; font-weight:500; letter-spacing:.15em; text-transform:uppercase; color:var(--tinte-3); text-align:center; margin-bottom:2px}
+.kachel{
+  padding:14px 13px; font-size:14px; font-weight:500; text-align:left; line-height:1.35;
+  background:var(--karte); border:1px solid var(--linie); border-radius:var(--r);
+  transition:all .14s; min-height:54px;
+}
+.kachel:hover:not(.weg){background:var(--karte-2); border-color:var(--gelb-rand)}
+.kachel.gewaehlt{background:var(--gelb); border-color:var(--gelb); color:var(--beton); font-weight:600}
+.kachel.weg{opacity:.22; cursor:default; border-style:dashed}
+.kachel.wackel{animation:wackel .34s}
+@keyframes wackel{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+
+/* ============ STECKBRIEF ============ */
+.sb-lauf{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:24px; align-items:start}
+.sb-blatt{
+  background:var(--karte); border:1px solid var(--linie); border-radius:var(--r-gross);
+  box-shadow:var(--schatten); overflow:hidden;
+}
+.sb-kopf{background:var(--karte-2); border-bottom:1px solid var(--linie); padding:15px 20px; display:flex; align-items:center; justify-content:space-between; gap:10px}
+.sb-kopf .display{font-size:19px; color:var(--gelb); letter-spacing:.04em}
+.sb-felder{padding:18px 20px 22px}
+.feld{display:flex; align-items:baseline; gap:12px; padding:8px 0; border-bottom:1px solid var(--linie-2)}
+.feld:last-child{border-bottom:0}
+.feld label{
+  flex:0 0 108px; font-family:'IBM Plex Mono',monospace; font-size:10.5px; font-weight:500;
+  letter-spacing:.1em; text-transform:uppercase; color:var(--tinte-3);
+}
+.feld input{
+  flex:1 1 auto; min-width:0; border:0; border-bottom:1px solid transparent; background:transparent;
+  font-size:15px; font-weight:500; padding:4px 3px; border-radius:3px 3px 0 0;
+}
+.feld input:hover{border-bottom-color:var(--linie)}
+.feld input:focus{outline:none; border-bottom-color:var(--gelb); background:var(--gelb-weich)}
+.sb-ausgabe{
+  background:var(--karte); border:1px solid var(--linie); border-radius:var(--r-gross);
+  padding:22px; box-shadow:var(--schatten); position:sticky; top:80px;
+}
+.sb-ausgabe .eyebrow{margin-bottom:12px; display:block}
+#sbText{font-size:16px; line-height:1.85; color:var(--tinte-2)}
+#sbText .h{background:var(--gelb-weich); color:var(--gelb-tief); border-bottom:1px solid var(--gelb-rand); padding:1px 3px; border-radius:3px}
+#sbText p{margin:0}
+.sb-aktionen{display:flex; gap:10px; flex-wrap:wrap; margin-top:18px; padding-top:16px; border-top:1px solid var(--linie-2)}
+.sb-tipp{margin-top:16px; font-size:12.5px; color:var(--tinte-3); line-height:1.6}
+
+/* ============ footer ============ */
+footer.site{border-top:1px solid var(--linie); padding:24px 0 48px; margin-top:20px}
+footer.site .zeile{display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; font-size:12.5px; color:var(--tinte-3)}
+footer.site em{color:var(--tinte-2)}
+footer.site .mono{color:var(--gelb-tief)}
+
+@media (max-width:760px){
+  .sb-lauf{grid-template-columns:1fr}
+  .sb-ausgabe{position:static}
+  .matchgitter{gap:9px}
+  .kachel{font-size:13px; padding:12px 11px; min-height:50px}
+  .fk-nr{flex-basis:44px; font-size:15px}
+  .xpbox{min-width:0; padding:10px 14px}
+  .xpbox .zahl{font-size:23px}
+  .feld{flex-wrap:wrap; gap:2px}
+  .feld label{flex-basis:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms !important; transition-duration:.01ms !important}
+}
+
+
+/* ============ Beispielwörter (wie in Kapitel 01) ============ */
+.beispiel-gitter{display:grid; grid-template-columns:repeat(auto-fill,minmax(272px,1fr)); gap:0 26px}
+.beispiel-gitter .antwort{border-bottom:1px solid var(--linie-2)}
+.laut-tag{
+  flex:0 0 auto; align-self:center;
+  font-family:'IBM Plex Mono',monospace; font-size:10.5px; font-weight:500; letter-spacing:.05em;
+  color:var(--gelb-tief); background:var(--gelb-weich); border:1px solid var(--gelb-rand);
+  padding:3px 9px; border-radius:100px; white-space:nowrap;
+}
+
+/* ============ Pronomentafel ============ */
+.tafel{margin-bottom:20px}
+.tf-kopf,.tf-zeile{display:grid; grid-template-columns:104px 1fr 1fr; gap:8px; align-items:center}
+.tf-kopf{padding:0 4px 8px}
+.tf-kopf span{font-family:'IBM Plex Mono',monospace; font-size:10.5px; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:var(--tinte-3)}
+.tf-zeile{padding:9px 4px; border-top:1px solid var(--linie-2)}
+.tf-person{font-family:'IBM Plex Mono',monospace; font-size:11px; color:var(--tinte-3)}
+.tf-zelle{display:flex; gap:7px; flex-wrap:wrap}
+.pron-chip{
+  padding:10px 18px; font-family:'Archivo Black',sans-serif; font-size:17px;
+  background:var(--karte); border:1px solid var(--linie); border-radius:var(--r); transition:all .14s;
+}
+.pron-chip:hover{background:var(--karte-2); border-color:var(--gelb-rand); transform:translateY(-2px)}
+.pron-chip.on{background:var(--gelb); border-color:var(--gelb); color:var(--beton)}
+
+.pron-detail{background:var(--karte); border:1px solid var(--linie); border-radius:var(--r-gross); padding:20px 22px; box-shadow:var(--schatten)}
+.pd-kopf{display:flex; align-items:center; gap:16px; padding-bottom:13px; border-bottom:1px solid var(--linie-2)}
+.pd-wort{flex:0 0 auto; font-family:'Archivo Black',sans-serif; font-size:32px; line-height:1; color:var(--gelb); min-width:76px}
+.pd-text{flex:1 1 auto; min-width:0}
+.pd-en{font-size:15.5px; font-weight:600}
+.pd-person{font-family:'IBM Plex Mono',monospace; font-size:11px; color:var(--tinte-3); margin-top:3px; letter-spacing:.06em}
+.pd-wann{margin:13px 0 0; font-size:14px; color:var(--tinte-2); line-height:1.6}
+.pd-verb{margin:8px 0 0; font-family:'IBM Plex Mono',monospace; font-size:12.5px; color:var(--gelb-tief)}
+.pd-saetze{display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:8px; margin-top:15px}
+.pd-satz{
+  display:flex; flex-direction:column; align-items:flex-start; gap:2px; padding:10px 13px; text-align:left;
+  background:var(--karte-2); border:1px solid var(--linie); border-radius:var(--r); transition:all .14s;
+}
+.pd-satz:hover{background:var(--karte-3); border-color:var(--gelb-rand)}
+.pd-satz b{font-size:14px; font-weight:600; line-height:1.35}
+.pd-satz span{font-size:11.5px; color:var(--tinte-3)}
+
+/* ============ Pronomen-Palette ============ */
+.palette{display:grid; grid-template-columns:repeat(auto-fit,minmax(84px,1fr)); gap:8px; margin-top:16px}
+.palette.aus{opacity:.35; pointer-events:none}
+.pron-btn{
+  padding:13px 8px; font-family:'Archivo Black',sans-serif; font-size:16px;
+  background:var(--karte-2); border:1px solid var(--linie); border-radius:var(--r); transition:all .13s;
+}
+.pron-btn:hover:not(.aus){background:var(--karte-3); border-color:var(--gelb-rand); transform:translateY(-2px)}
+.pron-btn.richtig{background:var(--gruen); border-color:var(--gruen); color:var(--beton); transform:none}
+.pron-btn.falsch{background:var(--rot); border-color:var(--rot); color:var(--beton); transform:none}
+.pron-btn.aus{cursor:default}
+
+/* ============ Ersetzen ============ */
+.er-nomen{
+  display:inline-block; font-family:'IBM Plex Mono',monospace; font-size:12.5px;
+  color:var(--gelb-tief); background:var(--gelb-weich); border:1px solid var(--gelb-rand);
+  padding:4px 11px; border-radius:100px; margin-bottom:12px;
+}
+
+/* ============ Dialog ============ */
+.dg-zeilen{display:flex; flex-direction:column; gap:2px; margin-bottom:16px}
+.dg-zeile{display:grid; grid-template-columns:104px 1fr; gap:12px; padding:9px 12px; border-radius:var(--r); transition:background .18s}
+.dg-zeile.fest{opacity:.62}
+.dg-zeile.geloest{background:rgba(79,208,140,.05)}
+.dg-wer{font-family:'IBM Plex Mono',monospace; font-size:11px; color:var(--tinte-3); padding-top:3px; letter-spacing:.04em}
+.dg-text{font-size:15px; line-height:1.65}
+.dg-luecke{
+  display:inline-block; min-width:56px; text-align:center; font-family:'IBM Plex Mono',monospace;
+  color:var(--tinte-3); border-bottom:2px solid var(--linie); padding:0 6px;
+}
+.dg-luecke.aktiv{border-bottom-color:var(--gelb); color:var(--gelb); background:var(--gelb-weich); border-radius:4px 4px 0 0}
+.dg-luecke.gut{border-bottom-color:var(--gruen); color:var(--gruen); font-weight:600; background:transparent}
+.dg-luecke.wackel{animation:wackel .34s}
+@media (max-width:600px){
+  .dg-zeile{grid-template-columns:1fr; gap:2px}
+  .tf-kopf,.tf-zeile{grid-template-columns:80px 1fr 1fr; gap:6px}
+  .pron-chip{padding:9px 13px; font-size:15px}
+}
+
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap kopf">
+    <div class="titelblock">
+      <a class="zurueck" href="index.html">← Alle Lektionen</a>
+      <div class="lektionsnr"><b>LEKTION 03</b><span class="eyebrow">Deutsch A1</span></div>
+      <h1>Personalpronomen<span class="zeile2">ich, du, er, sie, es, wir, ihr, sie und Sie</span></h1>
+      <p class="untertitel">Eight little words that carry more information than their English equivalents &mdash; including which of three ways to say &bdquo;you&ldquo;, and why a table can be <em>he</em>.</p>
+    </div>
+    <div class="xpbox">
+      <span class="zahl" id="xpZahl">0</span>
+      <span class="eyebrow">Punkte</span>
+    </div>
+  </div>
+</header>
+
+<div class="tableiste">
+  <div class="wrap">
+    <nav class="tabs" id="tabs" role="tablist">
+      <button class="on" data-tab="lernen" role="tab"><span class="ic">📖</span>Lernen</button>
+      <button data-tab="karten" role="tab"><span class="ic">🃏</span>Karten</button>
+      <button data-tab="luecken" role="tab"><span class="ic">✏️</span>Lücken</button>
+      <button data-tab="ersetzen" role="tab"><span class="ic">🔄</span>Ersetzen</button>
+      <button data-tab="drill" role="tab"><span class="ic">⚡</span>Drill</button>
+      <button data-tab="dialog" role="tab"><span class="ic">💬</span>Dialog</button>
+      <button data-tab="siesie" role="tab"><span class="ic">🔍</span>sie oder Sie?</button>
+    </nav>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <section class="panel on" id="panel-lernen">
+    <div class="abschnitt-kopf">
+      <h2>Die Pronomentafel</h2>
+      <span class="hinweis">Tap any pronoun to hear it and see when it's used.</span>
+    </div>
+    <div class="tafel" id="tafel"></div>
+    <div class="pron-detail" id="pronDetail"></div>
+
+    <div class="trenner"></div>
+
+    <div class="abschnitt-kopf">
+      <h2>Die Regeln</h2>
+      <span class="hinweis">Eight cards, in the order they build on each other.</span>
+    </div>
+    <div class="intro-notiz">
+      <span class="eyebrow">Warum das früh kommt · Why this comes early</span>
+      <p>You can't conjugate a verb without a pronoun, so this chapter sits underneath every tense you'll ever learn. Three things here have no English equivalent and need conscious work: the <b>du / ihr / Sie</b> split, the fact that <b>der / die / das</b> decide whether a thing is <i>er</i>, <i>sie</i> or <i>es</i>, and the triple life of <b>sie</b>.</p>
+    </div>
+    <div class="frageliste" id="regelListe"></div>
+  </section>
+
+  <section class="panel" id="panel-karten">
+    <div class="abschnitt-kopf">
+      <h2>Karten</h2>
+      <span class="hinweis">Click the card to flip &middot; <span class="mono">Space</span> flip &middot; <span class="mono">1</span> again &middot; <span class="mono">2</span> got it</span>
+    </div>
+    <div class="steuerung">
+      <div class="chips" id="fcRichtung">
+        <button class="chip on" data-dir="de-en">DE → EN</button>
+        <button class="chip" data-dir="en-de">EN → DE</button>
+        <button class="chip" data-dir="mix">Gemischt</button>
+      </div>
+    </div>
+    <div class="steuerung"><div class="chips" id="fcKat"></div></div>
+    <div class="fortschritt"><i id="fcBalken"></i></div>
+    <div class="fc-buehne">
+      <div class="fc-karte" id="fcKarte" tabindex="0" role="button" aria-label="Flip card">
+        <div class="fc-seite fc-vorn">
+          <span class="eyebrow kat" id="fcKat1"></span>
+          <div class="fc-text" id="fcVornText"></div>
+          <span class="tipp mono">click / space</span>
+        </div>
+        <div class="fc-seite fc-rueck">
+          <span class="eyebrow kat" id="fcKat2"></span>
+          <div class="fc-text" id="fcRueckText"></div>
+          <div class="fc-note" id="fcNote" style="display:none"></div>
+        </div>
+      </div>
+    </div>
+    <div class="bewerten">
+      <button class="knopf klein" id="fcHoeren">🔊 Hören</button>
+      <button class="knopf" id="fcNochmal">↺ Nochmal</button>
+      <button class="knopf voll" id="fcKann">✓ Kann ich</button>
+    </div>
+    <p class="hinweis" style="text-align:center; margin-top:14px" id="fcStand"></p>
+  </section>
+
+  <section class="panel" id="panel-luecken">
+    <div class="abschnitt-kopf">
+      <h2>Lücken</h2>
+      <span class="hinweis">Read the verb first &mdash; it usually gives the answer away.</span>
+    </div>
+    <div class="karte q-karte">
+      <span class="eyebrow" id="lkZaehler"></span>
+      <div class="q-satz" id="lkSatz"></div>
+      <div class="q-en" id="lkEn"></div>
+      <div class="pd-verb" id="lkHilf" style="margin-bottom:6px"></div>
+      <div class="palette" id="lkPalette"></div>
+      <div class="rueckmeldung" id="lkFeed"></div>
+      <div class="fuss">
+        <span class="punkte" id="lkPunkte"></span>
+        <button class="knopf voll" id="lkWeiter">Weiter →</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="panel-ersetzen">
+    <div class="abschnitt-kopf">
+      <h2>Ersetzen</h2>
+      <span class="hinweis">der → er &middot; die → sie &middot; das → es &middot; every plural → sie</span>
+    </div>
+    <div class="karte q-karte">
+      <span class="eyebrow" id="erZaehler"></span>
+      <div class="er-nomen" id="erNomen"></div>
+      <div class="q-satz" id="erSatz"></div>
+      <div class="q-en" id="erEn" style="margin-bottom:16px"></div>
+      <div class="grossopts" id="erOpts"></div>
+      <div class="rueckmeldung" id="erFeed"></div>
+      <div class="fuss">
+        <span class="punkte" id="erPunkte"></span>
+        <button class="knopf voll" id="erWeiter">Weiter →</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="panel-drill">
+    <div class="abschnitt-kopf">
+      <h2>Drill</h2>
+      <span class="hinweis">Fast rounds. Don't think — react.</span>
+    </div>
+    <div class="steuerung" style="justify-content:center"><div class="chips" id="drillWahl"></div></div>
+    <div class="drillbox">
+      <div class="drill-frage">
+        <div class="satz" id="drillSatz"></div>
+        <div class="hilf" id="drillHilf"></div>
+      </div>
+      <div class="grossopts" id="drillOpts"></div>
+      <div class="streifen">
+        <span>Serie <b id="drillSerie">0</b></span>
+        <span>Beste <b id="drillBest">0</b></span>
+        <span>Richtig <b id="drillRichtig">0</b>/<b id="drillGesamt" style="font-size:12.5px; color:var(--tinte-2)">0</b></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="panel-dialog">
+    <div class="abschnitt-kopf">
+      <h2>Dialog</h2>
+      <span class="hinweis">Fill the gaps in order. Who's being talked about changes from line to line.</span>
+    </div>
+    <div class="steuerung"><div class="chips" id="dgWahl"></div></div>
+    <div class="karte" style="padding:20px 22px">
+      <span class="eyebrow" id="dgEn"></span>
+      <div class="dg-zeilen" id="dgZeilen" style="margin-top:14px"></div>
+      <div class="palette" id="dgPalette"></div>
+      <div class="rueckmeldung" id="dgFeed"></div>
+      <div class="fuss">
+        <span class="punkte" id="dgStand"></span>
+        <button class="knopf" id="dgNeu">↺ Neu starten</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="panel-siesie">
+    <div class="abschnitt-kopf">
+      <h2>sie oder Sie?</h2>
+      <span class="hinweis">Who or what does the marked word refer to?</span>
+    </div>
+    <div class="karte q-karte">
+      <span class="eyebrow" id="ssZaehler"></span>
+      <div class="q-satz" id="ssSatz" style="margin-bottom:18px"></div>
+      <div class="opts" id="ssOpts"></div>
+      <div class="rueckmeldung" id="ssFeed"></div>
+      <div class="fuss">
+        <span class="punkte" id="ssPunkte"></span>
+        <button class="knopf voll" id="ssWeiter">Weiter →</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap zeile">
+    <span>Lektion 03 · Personalpronomen · <span class="mono">A1</span></span>
+    <span>Übungssätze eigens geschrieben; das Paradigma folgt der üblichen Darstellung.</span>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   DATEN — Personalpronomen
+   Übungssätze sind eigens geschrieben, nicht aus dem Lehrbuch
+   übernommen; das Paradigma selbst ist Allgemeingut.
+   ============================================================ */
+
+/* ---------- Die Pronomentafel ---------- */
+const TAFEL = [
+ {person:"1. Person", sg:["ich"],            pl:["wir"]},
+ {person:"2. Person", sg:["du","hoefl"],     pl:["ihr","hoefl"]},
+ {person:"3. Person", sg:["er","sie3s","es"], pl:["sie3p"]}
+];
+
+const PRONOMEN = {
+ ich:{p:"ich", en:"I", person:"1. Person Singular",
+  wann:"Die Person, die gerade spricht — also Sie selbst.",
+  verb:"ich bin · ich habe · ich wohn<b>e</b>",
+  beispiele:[{de:"Ich heiße Anna.",en:"My name is Anna."},{de:"Ich komme aus Indien.",en:"I'm from India."},
+             {de:"Ich lerne Deutsch.",en:"I'm learning German."},{de:"Ich habe keine Zeit.",en:"I don't have time."}]},
+ du:{p:"du", en:"you — one person, informal", person:"2. Person Singular",
+  wann:"Freunde, Familie, Kinder, Kollegen, mit denen Sie sich duzen.",
+  verb:"du bist · du hast · du wohn<b>st</b>",
+  beispiele:[{de:"Wie heißt du?",en:"What's your name?"},{de:"Woher kommst du?",en:"Where are you from?"},
+             {de:"Hast du Zeit?",en:"Do you have time?"},{de:"Du sprichst gut Deutsch.",en:"You speak good German."}]},
+ er:{p:"er", en:"he — or „it\" for der-words", person:"3. Person Singular",
+  wann:"Ein Mann oder Junge — und jedes Ding mit <b>der</b>.",
+  verb:"er ist · er hat · er wohn<b>t</b>",
+  beispiele:[{de:"Das ist Herr Gupta. Er kommt aus Indien.",en:"That's Mr Gupta. He's from India."},
+             {de:"Er ist Programmierer.",en:"He's a programmer."},
+             {de:"Der Löffel? Er liegt rechts.",en:"The spoon? It's on the right."},
+             {de:"Der Tisch ist schön, aber er ist klein.",en:"The table is nice, but it's small."}]},
+ sie3s:{p:"sie", en:"she — or „it\" for die-words", person:"3. Person Singular",
+  wann:"Eine Frau oder ein Mädchen — und jedes Ding mit <b>die</b>.",
+  verb:"sie ist · sie hat · sie wohn<b>t</b>",
+  beispiele:[{de:"Das ist Frau Kioka. Sie kommt aus Japan.",en:"That's Mrs Kioka. She's from Japan."},
+             {de:"Sie ist Ärztin.",en:"She's a doctor."},
+             {de:"Die Lampe ist neu. Sie ist modern.",en:"The lamp is new. It's modern."},
+             {de:"Die Gabel? Sie liegt links.",en:"The fork? It's on the left."}]},
+ es:{p:"es", en:"it — for das-words", person:"3. Person Singular",
+  wann:"Jedes Ding mit <b>das</b> — und das Wetter.",
+  verb:"es ist · es hat · es regn<b>et</b>",
+  beispiele:[{de:"Das Messer ist neu. Es ist sehr scharf.",en:"The knife is new. It's very sharp."},
+             {de:"Das Kind spielt. Es ist drei Jahre alt.",en:"The child is playing. He/she is three."},
+             {de:"Es regnet seit Montag.",en:"It's been raining since Monday."},
+             {de:"Wie geht es dir?",en:"How are you?"}]},
+ wir:{p:"wir", en:"we", person:"1. Person Plural",
+  wann:"Sie und mindestens eine weitere Person. Sobald Sie dabei sind: wir.",
+  verb:"wir sind · wir haben · wir wohn<b>en</b>",
+  beispiele:[{de:"Wir lernen zusammen Deutsch.",en:"We're learning German together."},
+             {de:"Wir wohnen in Berlin.",en:"We live in Berlin."},
+             {de:"Wir nehmen zwei Kaffee.",en:"We'll have two coffees."},
+             {de:"Wir sind seit zwei Jahren hier.",en:"We've been here for two years."}]},
+ ihr:{p:"ihr", en:"you — several people, informal", person:"2. Person Plural",
+  wann:"Mehrere Personen, die Sie alle duzen — du + du.",
+  verb:"ihr seid · ihr habt · ihr wohn<b>t</b>",
+  beispiele:[{de:"Woher kommt ihr?",en:"Where are you (all) from?"},
+             {de:"Habt ihr Zeit?",en:"Do you (all) have time?"},
+             {de:"Kinder, was macht ihr da?",en:"Children, what are you doing?"},
+             {de:"Ihr sprecht gut Deutsch.",en:"You (all) speak good German."}]},
+ sie3p:{p:"sie", en:"they", person:"3. Person Plural",
+  wann:"Mehrere Personen oder Dinge — er + sie + es.",
+  verb:"sie sind · sie haben · sie wohn<b>en</b>",
+  beispiele:[{de:"Peter und Paul haben Ferien. Sie fahren nach Spanien.",en:"Peter and Paul are on holiday. They're going to Spain."},
+             {de:"Sie wohnen in Frankfurt.",en:"They live in Frankfurt."},
+             {de:"Die Stühle kosten 100 Euro. Sie sind günstig.",en:"The chairs cost 100 euros. They're cheap."},
+             {de:"Meine Eltern sind in Italien. Sie machen Urlaub.",en:"My parents are in Italy. They're on holiday."}]},
+ hoefl:{p:"Sie", en:"you — formal, one person or several", person:"2. Person · Singular und Plural",
+  wann:"Fremde, Ältere, Vorgesetzte, Ämter, Geschäfte. Immer mit großem S.",
+  verb:"Sie sind · Sie haben · Sie wohn<b>en</b>",
+  beispiele:[{de:"Wie heißen Sie?",en:"What is your name?"},
+             {de:"Woher kommen Sie?",en:"Where are you from?"},
+             {de:"Frau Meier, wo arbeiten Sie?",en:"Mrs Meier, where do you work?"},
+             {de:"Entschuldigung, sprechen Sie Englisch?",en:"Excuse me, do you speak English?"}]}
+};
+
+/* ---------- Lernen ---------- */
+const REGELN = [
+{n:"01", de:"Acht Wörter, neun Bedeutungen", en:"The system at a glance",
+ beispiele:[
+  {de:"ich", en:"the one speaking", tag:"1. Pers. Sg."},
+  {de:"du", en:"the one you're speaking to", tag:"2. Pers. Sg."},
+  {de:"er / sie / es", en:"the one you're speaking about", tag:"3. Pers. Sg."},
+  {de:"wir", en:"me and someone else", tag:"1. Pers. Pl."},
+  {de:"ihr", en:"the several you're speaking to", tag:"2. Pers. Pl."},
+  {de:"sie", en:"the several you're speaking about", tag:"3. Pers. Pl."},
+  {de:"Sie", en:"the one or several you address formally", tag:"Höflichkeitsform"}
+ ],
+ regeln:[
+  {kopf:"Person und Zahl", html:"German sorts pronouns on two axes. <b>Person</b>: who is speaking (1st), who is being spoken to (2nd), who is being spoken about (3rd). <b>Zahl</b>: one or several. That gives six boxes &mdash; and then <b>Sie</b> sits outside the grid, because the polite form covers one person and several at once."},
+  {kopf:"Nur acht Formen zum Schreiben", html:"There are nine meanings but only <b>eight written words</b>, because <code>sie</code> does triple duty: <i>she</i>, <i>they</i>, and &mdash; capitalised as <code>Sie</code> &mdash; <i>you</i>. That overlap is the single biggest source of confusion at A1, and the rest of this chapter is largely about resolving it."}
+ ]},
+
+{n:"02", de:"ich und wir", en:"The first person",
+ beispiele:[
+  {de:"Ich lerne Deutsch.", en:"I'm learning German.", tag:"ich allein"},
+  {de:"Anna und ich lernen Deutsch.", en:"Anna and I are learning German.", tag:"→ wir"},
+  {de:"Wir lernen Deutsch.", en:"We're learning German.", tag:"ich + du"},
+  {de:"Wir nehmen zwei Kaffee.", en:"We'll have two coffees.", tag:"ich + er"}
+ ],
+ regeln:[
+  {kopf:"Sobald Sie dabei sind: wir", html:"Any group that includes you is <b>wir</b>, no matter who else is in it: <code>ich + du = wir</code>, <code>ich + ihr = wir</code>, <code>ich + sie = wir</code>. There's no separate word for \"you and I\" versus \"they and I\" &mdash; German collapses them all into one."},
+  {kopf:"Und die Verbendung folgt", html:"<b>wir</b> takes the infinitive ending <b>&#8209;en</b>, exactly like the infinitive itself: <code>wir wohn<b>en</b></code>, <code>wir lern<b>en</b></code>, <code>wir sind</code>. So if a sentence has <code>wohnen</code> and no visible subject, the subject is <b>wir</b>, <b>sie</b> or <b>Sie</b> &mdash; never <i>ich</i> or <i>du</i>."}
+ ]},
+
+{n:"03", de:"du, ihr oder Sie?", en:"Three ways to say „you\"",
+ beispiele:[
+  {de:"Anna, was machst du?", en:"Anna, what are you doing?", tag:"eine Person, vertraut"},
+  {de:"Kinder, was macht ihr?", en:"Children, what are you doing?", tag:"mehrere, vertraut"},
+  {de:"Frau Schmidt, was machen Sie?", en:"Mrs Schmidt, what are you doing?", tag:"eine Person, förmlich"},
+  {de:"Herr Meyer und Frau Schmidt, was machen Sie?", en:"Mr Meyer and Mrs Schmidt, what are you doing?", tag:"mehrere, förmlich"}
+ ],
+ regeln:[
+  {kopf:"Zwei Fragen, eine Antwort", html:"Ask yourself two things. <b>Wie viele?</b> and <b>Wie vertraut?</b> One person you're familiar with → <b>du</b>. Several people you're familiar with → <b>ihr</b>. Anyone you're formal with, one or a hundred → <b>Sie</b>. English has one word for all four boxes, which is why this needs conscious practice."},
+  {kopf:"du + du = ihr", html:"<b>ihr</b> is simply the plural of <b>du</b> &mdash; it never mixes with formality. If you'd say <i>du</i> to each person separately, say <b>ihr</b> to them together. Getting it wrong isn't rude so much as audible; when in doubt use <b>Sie</b> and let the other person offer the <i>du</i>."},
+  {kopf:"Vorsicht: ihr hat zwei Jobs", html:"<code>ihr</code> is also the possessive <i>her/their</i>: <code><b>Ihr</b> Vater</code> = her father, <code>Wo wohnt <b>ihr</b>?</code> = where do you live? The verb tells you which: a possessive sits in front of a noun, a pronoun sits next to a verb."}
+ ]},
+
+{n:"04", de:"er, sie, es für Personen", en:"Third person, people",
+ beispiele:[
+  {de:"Das ist Herr Gupta. Er kommt aus Indien.", en:"That's Mr Gupta. He's from India.", tag:"ein Mann → er"},
+  {de:"Das ist Frau Kioka. Sie kommt aus Japan.", en:"That's Mrs Kioka. She's from Japan.", tag:"eine Frau → sie"},
+  {de:"Das ist mein Kind. Es ist zwei Jahre alt.", en:"That's my child. He/she is two.", tag:"das Kind → es"},
+  {de:"Das ist Anna. Sie ist meine Schwester.", en:"That's Anna. She's my sister.", tag:"eine Frau → sie"}
+ ],
+ regeln:[
+  {kopf:"Die Grammatik schlägt die Biologie", html:"For people the pronoun usually follows the obvious sense &mdash; but not always, because the <b>article wins</b>. <code>das Kind</code> and <code>das Mädchen</code> are grammatically neuter, so strictly they take <b>es</b>: <code>Das Mädchen spielt. <b>Es</b> ist fünf.</code> In everyday speech people often switch to <i>sie</i> for a girl they know, but the written form is <b>es</b>."},
+  {kopf:"Der Trick fürs Zuhören", html:"When someone says <code>Er kommt später</code>, they've already told you the subject is masculine. Pronouns carry information English pronouns don't &mdash; use them to track who is being discussed across a conversation."}
+ ]},
+
+{n:"05", de:"Pronomen für Sachen", en:"der = er · die = sie · das = es",
+ beispiele:[
+  {de:"der Löffel → er", en:"the spoon → he/it", tag:"maskulin"},
+  {de:"die Gabel → sie", en:"the fork → she/it", tag:"feminin"},
+  {de:"das Messer → es", en:"the knife → it", tag:"neutrum"},
+  {de:"die Tassen → sie", en:"the cups → they", tag:"Plural"},
+  {de:"Der Tisch ist schön, aber er ist klein.", en:"The table is nice, but it's small.", tag:"der → er"},
+  {de:"Die Lampe ist neu. Sie ist modern.", en:"The lamp is new. It's modern.", tag:"die → sie"}
+ ],
+ regeln:[
+  {kopf:"Die größte Falle für Englischsprachige", html:"English has one pronoun for every object: <i>it</i>. German has three, and it picks by the noun's article, not by what the thing is. <code><b>der</b> Schrank</code> → <b>er</b>, <code><b>die</b> Lampe</code> → <b>sie</b>, <code><b>das</b> Regal</code> → <b>es</b>. So <code>Er kommt aus Italien</code> is a perfectly ordinary way to talk about a wardrobe."},
+  {kopf:"Der Reim, der alles trägt", html:"<code><b>der</b> = er</code> · <code><b>die</b> = sie</code> · <code><b>das</b> = es</code>. Say it out loud a few times &mdash; the endings rhyme deliberately. And because every plural is <code>die</code>, every plural pronoun is <b>sie</b>: <code>die Stühle → sie</code>."},
+  {kopf:"Warum das Genus jetzt wichtig wird", html:"Up to now you could get by knowing a noun without its article. From here you can't: without knowing that it's <i>die</i> Tür, you can't say <i>it's open</i>. Learn every new noun with its article attached &mdash; not <i>Tür</i> but <b>die Tür</b>."}
+ ]},
+
+{n:"06", de:"sie, sie oder Sie?", en:"One word, three meanings",
+ beispiele:[
+  {de:"Woher kommt sie?", en:"Where is she from?", tag:"sie = eine Frau"},
+  {de:"Woher kommen sie?", en:"Where are they from?", tag:"sie = mehrere"},
+  {de:"Woher kommen Sie?", en:"Where are you from?", tag:"Sie = förmlich"},
+  {de:"Sie ist Ärztin.", en:"She's a doctor.", tag:"Verb im Singular"},
+  {de:"Sie sind Ärzte.", en:"They are doctors.", tag:"Verb im Plural"}
+ ],
+ regeln:[
+  {kopf:"Das Verb entscheidet zuerst", html:"Singular verb → <i>she</i>: <code>sie <b>ist</b></code>, <code>sie <b>kommt</b></code>, <code>sie <b>hat</b></code>. Plural verb → <i>they</i> or formal <i>you</i>: <code>sie <b>sind</b></code>, <code>sie <b>kommen</b></code>, <code>sie <b>haben</b></code>. That one check resolves half the ambiguity instantly."},
+  {kopf:"Der große Buchstabe entscheidet den Rest", html:"In writing, <b>Sie</b> with a capital S in the middle of a sentence always means the polite <i>you</i>: <code>Woher kommen <b>Sie</b>?</code> versus <code>Woher kommen <b>sie</b>?</code> At the start of a sentence that clue disappears, because every sentence starts with a capital &mdash; there only the context helps."},
+  {kopf:"Im Gespräch hilft die Situation", html:"Spoken aloud, <i>sie</i> and <i>Sie</i> sound identical. Germans resolve it from who's in the room: if the sentence is addressed <i>to</i> you it's <b>Sie</b>, if it's <i>about</i> someone it's <b>sie</b>. Being asked <code>Kommen Sie mit?</code> while looking at you needs no further analysis."}
+ ]},
+
+{n:"07", de:"Wie Pronomen sich addieren", en:"Adding pronouns together",
+ beispiele:[
+  {de:"ich + du = wir", en:"me + you = we", tag:"1. Pers. Pl."},
+  {de:"ich + ihr = wir", en:"me + you all = we", tag:"1. Pers. Pl."},
+  {de:"du + du = ihr", en:"you + you = you all", tag:"2. Pers. Pl."},
+  {de:"Sie + Sie = Sie", en:"you + you = you (formal)", tag:"bleibt Sie"},
+  {de:"er + sie = sie", en:"he + she = they", tag:"3. Pers. Pl."},
+  {de:"er + sie + es = sie", en:"he + she + it = they", tag:"3. Pers. Pl."}
+ ],
+ regeln:[
+  {kopf:"Die Rangfolge", html:"When you combine people, the lowest person number wins. If <b>ich</b> is in the group, the result is always <b>wir</b>. If not, but <b>du</b> is, the result is <b>ihr</b>. If neither, it's <b>sie</b>. That single rule generates every line above."},
+  {kopf:"Sie bleibt sich treu", html:"The polite <b>Sie</b> is the exception that doesn't change: one person or twenty, formal stays <b>Sie</b> with a plural verb. That's why <code>Herr Meyer und Frau Schmidt, was machen <b>Sie</b>?</code> looks exactly like the singular version."}
+ ]},
+
+{n:"08", de:"Das Verb verrät das Pronomen", en:"How to solve any gap",
+ beispiele:[
+  {de:"___ wohne", en:"only ich", tag:"-e"},
+  {de:"___ wohnst", en:"only du", tag:"-st"},
+  {de:"___ wohnt", en:"er, sie, es — or ihr", tag:"-t"},
+  {de:"___ wohnen", en:"wir, sie — or Sie", tag:"-en"},
+  {de:"___ bist", en:"only du", tag:"sein"},
+  {de:"___ seid", en:"only ihr", tag:"sein"}
+ ],
+ regeln:[
+  {kopf:"Vier Endungen, fast eindeutig", html:"<b>&#8209;e</b> → <b>ich</b>. <b>&#8209;st</b> → <b>du</b>. <b>&#8209;en</b> → <b>wir</b>, <b>sie</b> or <b>Sie</b>. Only <b>&#8209;t</b> is genuinely ambiguous, covering <b>er/sie/es</b> and <b>ihr</b> &mdash; and there the context tells you whether someone is being addressed or described."},
+  {kopf:"So löst man jede Lücke", html:"Read the verb first, not the gap. <code>___ sprichst gut Deutsch</code> can only be <b>du</b>, whatever the rest of the sentence says. <b>sein</b> is the most helpful verb of all, because five of its six forms are unique: <code>bin</code>, <code>bist</code>, <code>ist</code>, <code>sind</code>, <code>seid</code>."}
+ ]}
+];
+
+/* ---------- Karten ---------- */
+const PHRASEN = [
+ {de:"ich", en:"I", kat:"Pronomen"},
+ {de:"du", en:"you — one person, informal", kat:"Pronomen"},
+ {de:"er", en:"he — or „it\" for der-words", kat:"Pronomen"},
+ {de:"sie (+ ist, kommt, hat)", en:"she — or „it\" for die-words", kat:"Pronomen", note:"singular verb → she"},
+ {de:"es", en:"it — for das-words", kat:"Pronomen"},
+ {de:"wir", en:"we", kat:"Pronomen"},
+ {de:"ihr", en:"you — several people, informal", kat:"Pronomen"},
+ {de:"sie (+ sind, kommen, haben)", en:"they", kat:"Pronomen", note:"plural verb → they"},
+ {de:"Sie (immer groß)", en:"you — formal, one or several", kat:"Pronomen", note:"capital S mid-sentence = polite you"},
+ {de:"der Löffel → er", en:"masculine noun → er", kat:"Pronomen"},
+ {de:"die Gabel → sie", en:"feminine noun → sie", kat:"Pronomen"},
+ {de:"das Messer → es", en:"neuter noun → es", kat:"Pronomen"},
+ {de:"die Tassen → sie", en:"any plural → sie", kat:"Pronomen"},
+ {de:"ich + du", en:"= wir", kat:"Pronomen"},
+ {de:"du + du", en:"= ihr", kat:"Pronomen"},
+ {de:"er + sie", en:"= sie", kat:"Pronomen"},
+ // Verbformen
+ {de:"ich bin", en:"I am", kat:"Verbformen"},
+ {de:"du bist", en:"you are", kat:"Verbformen"},
+ {de:"er / sie / es ist", en:"he / she / it is", kat:"Verbformen"},
+ {de:"wir sind", en:"we are", kat:"Verbformen"},
+ {de:"ihr seid", en:"you (all) are", kat:"Verbformen"},
+ {de:"sie / Sie sind", en:"they are / you are (formal)", kat:"Verbformen"},
+ {de:"ich habe", en:"I have", kat:"Verbformen"},
+ {de:"du hast", en:"you have", kat:"Verbformen"},
+ {de:"er / sie / es hat", en:"he / she / it has", kat:"Verbformen"},
+ {de:"wir haben", en:"we have", kat:"Verbformen"},
+ {de:"ihr habt", en:"you (all) have", kat:"Verbformen"},
+ {de:"sie / Sie haben", en:"they have / you have (formal)", kat:"Verbformen"},
+ {de:"ich wohne", en:"I live", kat:"Verbformen", note:"-e"},
+ {de:"du wohnst", en:"you live", kat:"Verbformen", note:"-st"},
+ {de:"er / sie / es wohnt", en:"he / she / it lives", kat:"Verbformen", note:"-t"},
+ {de:"wir wohnen", en:"we live", kat:"Verbformen", note:"-en"},
+ {de:"ihr wohnt", en:"you (all) live", kat:"Verbformen", note:"-t, same as er"},
+ {de:"sie / Sie wohnen", en:"they live / you live (formal)", kat:"Verbformen", note:"-en"},
+ {de:"ich spreche", en:"I speak", kat:"Verbformen"},
+ {de:"du sprichst", en:"you speak", kat:"Verbformen", note:"e → i"},
+ {de:"er spricht", en:"he speaks", kat:"Verbformen", note:"e → i"},
+ {de:"ihr sprecht", en:"you (all) speak", kat:"Verbformen", note:"no vowel change"},
+ // Sätze
+ {de:"Wie heißt du?", en:"What's your name?", kat:"Sätze"},
+ {de:"Wie heißen Sie?", en:"What is your name?  (formal)", kat:"Sätze"},
+ {de:"Woher kommt ihr?", en:"Where are you (all) from?", kat:"Sätze"},
+ {de:"Wir lernen zusammen Deutsch.", en:"We're learning German together.", kat:"Sätze"},
+ {de:"Er ist Programmierer.", en:"He's a programmer.", kat:"Sätze"},
+ {de:"Sie ist Ärztin.", en:"She's a doctor.", kat:"Sätze"},
+ {de:"Sie wohnen in Frankfurt.", en:"They live in Frankfurt.", kat:"Sätze"},
+ {de:"Frau Meier, wo arbeiten Sie?", en:"Mrs Meier, where do you work?", kat:"Sätze"},
+ {de:"Kinder, was macht ihr da?", en:"Children, what are you doing?", kat:"Sätze"},
+ {de:"Das Kind spielt. Es ist drei.", en:"The child is playing. He/she is three.", kat:"Sätze"},
+ {de:"Die Lampe ist neu. Sie ist modern.", en:"The lamp is new. It's modern.", kat:"Sätze"},
+ {de:"Der Tisch ist schön, aber er ist klein.", en:"The table is nice, but it's small.", kat:"Sätze"},
+ {de:"Es regnet seit Montag.", en:"It's been raining since Monday.", kat:"Sätze"},
+ {de:"Habt ihr Zeit?", en:"Do you (all) have time?", kat:"Sätze"},
+ {de:"Entschuldigung, sprechen Sie Englisch?", en:"Excuse me, do you speak English?", kat:"Sätze"},
+ {de:"Wir nehmen zwei Kaffee.", en:"We'll have two coffees.", kat:"Sätze"}
+];
+
+/* ---------- Die Palette: acht schreibbare Formen ---------- */
+const PALETTE = ["ich","du","er","sie","es","wir","ihr","Sie"];
+
+/* ---------- Lücken ---------- */
+const LUECKEN = [
+ {vor:"", nach:" heiße Anna und komme aus Wien.", a:"ich", en:"My name is Anna and I'm from Vienna.",
+  hilf:"heiße endet auf -e", erklaer:"<b>&#8209;e</b> gibt es nur bei <b>ich</b>."},
+ {vor:"Woher kommst ", nach:"?", a:"du", en:"Where are you from?",
+  hilf:"kommst endet auf -st", erklaer:"<b>&#8209;st</b> gibt es nur bei <b>du</b>."},
+ {vor:"Das ist Herr Gupta. ", nach:" kommt aus Indien.", a:"er", en:"That's Mr Gupta. He's from India.",
+  erklaer:"Ein Mann → <b>er</b>."},
+ {vor:"Das ist Frau Kioka. ", nach:" kommt aus Japan.", a:"sie", en:"That's Mrs Kioka. She's from Japan.",
+  erklaer:"Eine Frau → <b>sie</b>. Groß geschrieben nur, weil der Satz hier beginnt — gemeint ist nicht die Höflichkeitsform."},
+ {vor:"Anna und ich wohnen in Berlin. ", nach:" lernen zusammen Deutsch.", a:"wir", en:"Anna and I live in Berlin. We learn German together.",
+  erklaer:"Sobald <i>ich</i> in der Gruppe steckt: <b>wir</b>."},
+ {vor:"Herr Gupta und Frau Kioka sind neu hier. ", nach:" lernen Deutsch.", a:"sie", en:"Mr Gupta and Mrs Kioka are new here. They're learning German.",
+  erklaer:"Über mehrere Personen wird mit <b>sie</b> gesprochen."},
+ {vor:"Frau Meier, wo arbeiten ", nach:"?", a:"Sie", en:"Mrs Meier, where do you work?",
+  hilf:"Anrede mit Frau + Nachname", erklaer:"Anrede mit <i>Frau</i> oder <i>Herr</i> → immer die Höflichkeitsform <b>Sie</b>."},
+ {vor:"Kinder, was macht ", nach:" da?", a:"ihr", en:"Children, what are you doing there?",
+  erklaer:"Mehrere Personen, die man duzt → <b>ihr</b>."},
+ {vor:"Das Kind spielt im Garten. ", nach:" ist vier Jahre alt.", a:"es", en:"The child is playing in the garden. He/she is four.",
+  hilf:"das Kind", erklaer:"<b>das</b> Kind → <b>es</b>. Das Genus schlägt hier die Biologie."},
+ {vor:"Marie kommt später. ", nach:" hat noch einen Termin.", a:"sie", en:"Marie is coming later. She has another appointment.",
+  erklaer:"Eine Frau → <b>sie</b>, dazu das Verb im Singular: <i>hat</i>."},
+ {vor:"Hallo Tom, hast ", nach:" heute Zeit?", a:"du", en:"Hi Tom, do you have time today?",
+  erklaer:"<i>hast</i> passt nur zu <b>du</b>."},
+ {vor:"Mein Bruder ist Lehrer. ", nach:" arbeitet in Köln.", a:"er", en:"My brother is a teacher. He works in Cologne.",
+  erklaer:"Ein Mann → <b>er</b>."},
+ {vor:"Tom und Lisa, wohnt ", nach:" noch in Hamburg?", a:"ihr", en:"Tom and Lisa, do you still live in Hamburg?",
+  erklaer:"Zwei Personen mit Vornamen angesprochen → <b>ihr</b>."},
+ {vor:"Ich bin müde, aber ", nach:" habe noch viel Arbeit.", a:"ich", en:"I'm tired, but I still have a lot of work.",
+  erklaer:"<i>habe</i> mit <b>&#8209;e</b> → <b>ich</b>."},
+ {vor:"Meine Eltern sind in Italien. ", nach:" machen dort Urlaub.", a:"sie", en:"My parents are in Italy. They're on holiday there.",
+  erklaer:"<i>die Eltern</i> ist Plural → <b>sie</b>."},
+ {vor:"Frau Schmidt und Herr Meyer, kommen ", nach:" mit?", a:"Sie", en:"Mrs Schmidt and Mr Meyer, are you coming along?",
+  erklaer:"Förmliche Anrede, auch bei mehreren Personen → <b>Sie</b>."},
+ {vor:"Das Wetter ist schlecht. ", nach:" regnet seit Montag.", a:"es", en:"The weather is bad. It's been raining since Monday.",
+  erklaer:"Wetterverben stehen immer mit <b>es</b>."},
+ {vor:"Anna, kommst ", nach:" bitte?", a:"du", en:"Anna, are you coming, please?",
+  erklaer:"Vorname + <i>kommst</i> → <b>du</b>."},
+ {vor:"Nein, ", nach:" habe leider keine Zeit.", a:"ich", en:"No, unfortunately I don't have time.",
+  erklaer:"Antwort auf eine du-Frage: die Person spricht über sich → <b>ich</b>."},
+ {vor:"Wo sind die Kinder? ", nach:" spielen draußen.", a:"sie", en:"Where are the children? They're playing outside.",
+  erklaer:"<i>spielen</i> im Plural, über mehrere gesprochen → <b>sie</b>."},
+ {vor:"Susanne und ich sind Kollegen. ", nach:" arbeiten zusammen.", a:"wir", en:"Susanne and I are colleagues. We work together.",
+  erklaer:"<i>ich</i> ist dabei → <b>wir</b>."},
+ {vor:"Du und Tom, seid ", nach:" Brüder?", a:"ihr", en:"You and Tom, are you brothers?",
+  erklaer:"<i>seid</i> gibt es nur bei <b>ihr</b>."},
+ {vor:"Ich habe eine Schwester. ", nach:" heißt Nina.", a:"sie", en:"I have a sister. She's called Nina.",
+  erklaer:"Eine Frau → <b>sie</b>."},
+ {vor:"Das ist mein Sohn. ", nach:" ist zwei Jahre alt.", a:"er", en:"This is my son. He's two years old.",
+  erklaer:"<b>der</b> Sohn → <b>er</b>."},
+ {vor:"Das ist mein Kind. ", nach:" ist zwei Jahre alt.", a:"es", en:"This is my child. He/she is two years old.",
+  hilf:"Vergleichen Sie mit dem Satz davor", erklaer:"<b>das</b> Kind → <b>es</b>. Gleiche Person, anderes Nomen, anderes Pronomen."},
+ {vor:"Herr und Frau Klein wohnen nebenan. ", nach:" sind sehr nett.", a:"sie", en:"Mr and Mrs Klein live next door. They're very nice.",
+  erklaer:"Über zwei Personen gesprochen → <b>sie</b>."},
+ {vor:"Entschuldigung, sprechen ", nach:" Englisch?", a:"Sie", en:"Excuse me, do you speak English?",
+  erklaer:"Eine fremde Person ansprechen → <b>Sie</b>."},
+ {vor:"Wir sind zu zweit. ", nach:" nehmen zwei Kaffee.", a:"wir", en:"There are two of us. We'll have two coffees.",
+  erklaer:"Der Satz davor sagt es schon: <b>wir</b>."},
+ {vor:"Die Wohnung ist klein, aber ", nach:" ist hell.", a:"sie", en:"The flat is small, but it's bright.",
+  hilf:"die Wohnung", erklaer:"<b>die</b> Wohnung → <b>sie</b>. Auf Englisch wäre das <i>it</i>."},
+ {vor:"Wie geht ", nach:" dir?", a:"es", en:"How are you?",
+  hilf:"feste Wendung", erklaer:"Feste Wendung mit <b>es</b> — am besten als Block lernen."}
+];
+
+/* ---------- Ersetzen: Nomen → Pronomen ---------- */
+const ERSETZEN = [
+ {satz:"Der Schrank ist teuer. ___ kommt aus Italien.", nomen:"der Schrank", a:"er", en:"The wardrobe is expensive. It comes from Italy."},
+ {satz:"Das Regal ist praktisch. ___ kostet nur 49 Euro.", nomen:"das Regal", a:"es", en:"The shelf is practical. It only costs 49 euros."},
+ {satz:"Die Lampe ist neu. ___ ist sehr modern.", nomen:"die Lampe", a:"sie", en:"The lamp is new. It's very modern."},
+ {satz:"Das sind vier Stühle. ___ kosten 100 Euro.", nomen:"die Stühle", a:"sie", en:"Those are four chairs. They cost 100 euros."},
+ {satz:"Der Tisch ist schön, aber ___ ist klein.", nomen:"der Tisch", a:"er", en:"The table is nice, but it's small."},
+ {satz:"Die Sessel sind bequem und ___ sind günstig.", nomen:"die Sessel", a:"sie", en:"The armchairs are comfortable and they're cheap."},
+ {satz:"Das Messer ist neu. ___ ist sehr scharf.", nomen:"das Messer", a:"es", en:"The knife is new. It's very sharp."},
+ {satz:"Die Gabel liegt links. ___ ist aus Metall.", nomen:"die Gabel", a:"sie", en:"The fork is on the left. It's made of metal."},
+ {satz:"Der Löffel ist klein. ___ ist für den Kaffee.", nomen:"der Löffel", a:"er", en:"The spoon is small. It's for the coffee."},
+ {satz:"Die Tassen sind neu. ___ waren im Angebot.", nomen:"die Tassen", a:"sie", en:"The cups are new. They were on offer."},
+ {satz:"Das Auto ist alt, aber ___ fährt noch gut.", nomen:"das Auto", a:"es", en:"The car is old, but it still drives well."},
+ {satz:"Der Computer ist langsam. ___ ist zehn Jahre alt.", nomen:"der Computer", a:"er", en:"The computer is slow. It's ten years old."},
+ {satz:"Die Wohnung ist hell. ___ hat drei Zimmer.", nomen:"die Wohnung", a:"sie", en:"The flat is bright. It has three rooms."},
+ {satz:"Das Fenster ist offen. ___ ist sehr groß.", nomen:"das Fenster", a:"es", en:"The window is open. It's very big."},
+ {satz:"Der Kaffee ist heiß. ___ schmeckt gut.", nomen:"der Kaffee", a:"er", en:"The coffee is hot. It tastes good."},
+ {satz:"Die Blumen sind schön. ___ kommen aus dem Garten.", nomen:"die Blumen", a:"sie", en:"The flowers are lovely. They come from the garden."},
+ {satz:"Das Buch ist interessant. ___ hat 300 Seiten.", nomen:"das Buch", a:"es", en:"The book is interesting. It has 300 pages."},
+ {satz:"Der Schlüssel ist weg. ___ liegt nicht auf dem Tisch.", nomen:"der Schlüssel", a:"er", en:"The key is gone. It isn't on the table."},
+ {satz:"Die Tür ist zu. ___ ist aus Holz.", nomen:"die Tür", a:"sie", en:"The door is closed. It's made of wood."},
+ {satz:"Das Handy ist neu. ___ war ein Geschenk.", nomen:"das Handy", a:"es", en:"The mobile is new. It was a present."},
+ {satz:"Die Bücher sind schwer. ___ liegen im Regal.", nomen:"die Bücher", a:"sie", en:"The books are heavy. They're on the shelf."},
+ {satz:"Der Zug hat Verspätung. ___ kommt erst um acht.", nomen:"der Zug", a:"er", en:"The train is delayed. It won't come until eight."},
+ {satz:"Die Milch ist alt. ___ steht seit Montag im Kühlschrank.", nomen:"die Milch", a:"sie", en:"The milk is old. It's been in the fridge since Monday."},
+ {satz:"Das Kind ist müde. ___ geht jetzt ins Bett.", nomen:"das Kind", a:"es", en:"The child is tired. He/she is going to bed now."}
+];
+
+/* ---------- Drills ---------- */
+const DRILLS = [
+ {titel:"du, ihr oder Sie?", hilf:"Wen sprechen Sie an?",
+  opts:["du","ihr","Sie"],
+  items:[
+   ["Anna, eine Freundin",0],["Frau Schmidt",2],["Daniel und Anna, zwei Freunde",1],
+   ["Herr Meyer und Frau Schmidt",2],["dein Bruder",0],["deine Eltern",1],
+   ["der Chef",2],["zwei Kinder auf dem Spielplatz",1],["ein Polizist",2],
+   ["deine Freunde",1],["die Lehrerin deiner Tochter",2],["ein kleines Kind",0],
+   ["zwei Professorinnen",2],["dein Kollege Tom, den du duzt",0],["Oma und Opa",1]
+  ]},
+ {titel:"der, die, das → er, sie, es", hilf:"Welches Pronomen ersetzt das Nomen?",
+  opts:["er","sie","es"],
+  items:[
+   ["der Tisch",0],["die Lampe",1],["das Buch",2],["der Stuhl",0],["die Tür",1],
+   ["das Fenster",2],["der Schlüssel",0],["die Wohnung",1],["das Auto",2],
+   ["die Bücher",1],["der Kaffee",0],["das Kind",2],["die Milch",1],
+   ["der Zug",0],["das Handy",2],["die Tassen",1],["die Blumen",1],["das Messer",2]
+  ]},
+ {titel:"sie, sie oder Sie?", hilf:"Wer ist gemeint?",
+  opts:["eine Frau","mehrere","förmliches Sie"],
+  items:[
+   ["Woher kommt sie?",0],["Woher kommen sie?",1],["Woher kommen Sie?",2],
+   ["Sie ist Ärztin.",0],["Wo wohnen Sie, Frau Meier?",2],["Die Kinder? Sie spielen draußen.",1],
+   ["Meine Schwester? Sie arbeitet in Köln.",0],["Entschuldigung, sprechen Sie Deutsch?",2],
+   ["Peter und Paul? Sie haben Ferien.",1],["Die Lampe? Sie ist neu.",0],
+   ["Herr Berger, kommen Sie mit?",2],["Anna und Lisa? Sie wohnen in Bonn.",1],
+   ["Frau Kioka? Sie kommt aus Japan.",0],["Die Stühle? Sie kosten 100 Euro.",1]
+  ]},
+ {titel:"Welches Pronomen passt?", hilf:"Achten Sie nur auf die Verbform.",
+  opts:["ich","du","er/sie/es","wir/sie/Sie","ihr"],
+  items:[
+   ["___ bin",0],["___ bist",1],["___ ist",2],["___ sind",3],["___ seid",4],
+   ["___ habe",0],["___ hast",1],["___ hat",2],["___ haben",3],["___ habt",4],
+   ["___ spreche",0],["___ sprichst",1],["___ spricht",2],["___ sprechen",3],["___ sprecht",4],
+   ["___ fahre",0],["___ fährst",1],["___ fährt",2],["___ fahren",3],["___ fahrt",4]
+  ]}
+];
+
+/* ---------- Dialoge ---------- */
+const DIALOGE = [
+{titel:"Im Café", en:"Elena and Mario are waiting for friends",
+ zeilen:[
+  {wer:"Elena",   vor:"Hallo Mario! Wo ist Marie?", nach:"", a:null},
+  {wer:"Mario",   vor:"", nach:" kommt später. Sie hat noch einen Termin.", a:"sie", erklaer:"Marie ist eine Frau → <b>sie</b>."},
+  {wer:"Elena",   vor:"Und Peter? Kommt ", nach:" auch?", a:"er", erklaer:"Peter ist ein Mann → <b>er</b>."},
+  {wer:"Mario",   vor:"Nein, ", nach:" hat heute keine Lust.", a:"er", erklaer:"Weiter über Peter → <b>er</b>, dazu das Verb im Singular: <i>hat</i>."},
+  {wer:"Elena",   vor:"Schade. Dann gehen ", nach:" zu zweit ins Café.", a:"wir", erklaer:"Elena und Mario, also mit ihr selbst → <b>wir</b>."},
+  {wer:"Kellner", vor:"Guten Tag. Was möchten ", nach:"?", a:"Sie", erklaer:"Der Kellner siezt die Gäste → <b>Sie</b>."},
+  {wer:"Mario",   vor:"", nach:" nehmen zwei Kaffee, bitte.", a:"wir", erklaer:"Mario spricht für beide → <b>wir</b>."},
+  {wer:"Kellner", vor:"Gern. Und der Kuchen? ", nach:" ist heute sehr gut.", a:"er", erklaer:"<b>der</b> Kuchen → <b>er</b>."},
+  {wer:"Elena",   vor:"Nein danke, ", nach:" möchte keinen Kuchen.", a:"ich", erklaer:"Elena spricht über sich → <b>ich</b>."},
+  {wer:"Mario",   vor:"", nach:" auch nicht. Nur den Kaffee.", a:"ich", erklaer:"Mario spricht über sich → <b>ich</b>."}
+ ]},
+{titel:"Zu Besuch", en:"Frau Peneva visits the Klein family",
+ zeilen:[
+  {wer:"Herr Klein",   vor:"Guten Abend, Frau Peneva. Kommen ", nach:" bitte herein.", a:"Sie", erklaer:"Anrede mit <i>Frau</i> + Nachname → <b>Sie</b>."},
+  {wer:"Frau Peneva",  vor:"Vielen Dank. Die Blumen sind für Sie.", nach:"", a:null},
+  {wer:"Frau Klein",   vor:"Oh, ", nach:" sind wunderschön!", a:"sie", erklaer:"<i>die Blumen</i> ist Plural → <b>sie</b>. Auf Englisch <i>they</i>, obwohl es Dinge sind."},
+  {wer:"Herr Klein",   vor:"Das ist meine Frau Karina. ", nach:" arbeitet bei einer Bank.", a:"sie", erklaer:"Eine Frau, Verb im Singular: <i>arbeitet</i> → <b>sie</b>."},
+  {wer:"Frau Peneva",  vor:"Freut mich. Und das sind Ihre Kinder?", nach:"", a:null},
+  {wer:"Frau Klein",   vor:"Ja. Das ist Anne, ", nach:" ist zwei Jahre alt.", a:"sie", erklaer:"Anne ist ein Mädchen. <i>Das Mädchen</i> wäre streng genommen <b>es</b>, mit dem Namen sagt man <b>sie</b>."},
+  {wer:"Frau Klein",   vor:"Und das ist Lukas, ", nach:" ist drei.", a:"er", erklaer:"Ein Junge → <b>er</b>."},
+  {wer:"Frau Peneva",  vor:"Oh, ", nach:" sind wirklich süß!", a:"sie", erklaer:"Beide Kinder zusammen → <b>sie</b>, Verb im Plural: <i>sind</i>."},
+  {wer:"Herr Klein",   vor:"Setzen ", nach:" sich doch bitte.", a:"Sie", erklaer:"Weiter förmlich → <b>Sie</b>."},
+  {wer:"Herr Klein",   vor:"Möchten ", nach:" etwas trinken?", a:"Sie", erklaer:"Immer noch die Höflichkeitsform → <b>Sie</b>."},
+  {wer:"Frau Peneva",  vor:"Ja gern, ", nach:" nehme einen Tee.", a:"ich", erklaer:"<i>nehme</i> mit <b>&#8209;e</b> → <b>ich</b>."}
+ ]}
+];
+
+/* ---------- sie oder Sie? ---------- */
+const SIESIE = [
+ {satz:"Frau Peneva, kommen <b>Sie</b> bitte herein.", opts:["Frau Peneva","eine dritte Person","mehrere Kinder"], a:0,
+  erklaer:"Großes S mitten im Satz und eine direkte Anrede → die Höflichkeitsform. Gemeint ist die angesprochene Person."},
+ {satz:"Das ist Karina. <b>Sie</b> arbeitet bei einer Bank.", opts:["Karina","die Zuhörerin","mehrere Personen"], a:0,
+  erklaer:"<i>arbeitet</i> steht im Singular, also keine Mehrzahl. Und es wird <i>über</i> Karina gesprochen, nicht <i>zu</i> ihr."},
+ {satz:"Anne und Lukas spielen im Garten. <b>Sie</b> sind sehr laut.", opts:["die beiden Kinder","die Gäste","eine Frau"], a:0,
+  erklaer:"<i>sind</i> ist Plural, und der Satz davor nennt zwei Personen → <b>sie</b> = they."},
+ {satz:"Die Blumen sind für dich. <b>Sie</b> kommen aus dem Garten.", opts:["die Blumen","die Gastgeberin","mehrere Personen"], a:0,
+  erklaer:"Auch Dinge im Plural bekommen <b>sie</b>. Auf Englisch wäre das <i>they</i>."},
+ {satz:"Die Lampe ist neu. <b>Sie</b> kostet 49 Euro.", opts:["die Lampe","eine Frau","die Verkäuferin"], a:0,
+  erklaer:"<b>die</b> Lampe → <b>sie</b>, obwohl es ein Ding ist. Das Verb steht im Singular: <i>kostet</i>."},
+ {satz:"Herr Meyer und Frau Schmidt, was machen <b>Sie</b> hier?", opts:["die beiden Angesprochenen","zwei andere Leute","eine Kollegin"], a:0,
+  erklaer:"Förmliche Anrede an zwei Personen. <b>Sie</b> bleibt <b>Sie</b>, egal wie viele."},
+ {satz:"Meine Schwester ist Ärztin. <b>Sie</b> arbeitet in Köln.", opts:["meine Schwester","die Zuhörerin","mehrere Ärztinnen"], a:0,
+  erklaer:"Verb im Singular und ein weiblicher Bezug im Satz davor → <i>she</i>."},
+ {satz:"Die Kinder haben Ferien. <b>Sie</b> fahren nach Spanien.", opts:["die Kinder","die Eltern","die Angesprochenen"], a:0,
+  erklaer:"<i>fahren</i> ist Plural, und der Satz davor nennt die Kinder."},
+ {satz:"Entschuldigung, sprechen <b>Sie</b> Deutsch?", opts:["die angesprochene Person","eine dritte Person","mehrere Fremde"], a:0,
+  erklaer:"Eine fremde Person direkt angesprochen → Höflichkeitsform."},
+ {satz:"Die Tassen waren im Angebot. <b>Sie</b> sind aus Japan.", opts:["die Tassen","die Verkäuferinnen","die Kundinnen"], a:0,
+  erklaer:"Plural von Dingen → <b>sie</b>, Verb im Plural: <i>sind</i>."},
+ {satz:"Frau Kioka kommt aus Japan. <b>Sie</b> lernt seit einem Jahr Deutsch.", opts:["Frau Kioka","die Lehrerin","mehrere Japanerinnen"], a:0,
+  erklaer:"<i>lernt</i> im Singular, weiblicher Bezug davor."},
+ {satz:"Setzen <b>Sie</b> sich bitte und warten <b>Sie</b> einen Moment.", opts:["die angesprochene Person","zwei Kolleginnen","eine dritte Person"], a:0,
+  erklaer:"Zwei Imperative in der Höflichkeitsform. Aufforderungen richten sich immer an die angesprochene Person."}
+];
+
+/* ============================================================
+   LOGIK
+   ============================================================ */
+const $ = (s,r)=> (r||document).querySelector(s);
+const $$ = (s,r)=> Array.from((r||document).querySelectorAll(s));
+const mischen = a => { const b=a.slice(); for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1)); [b[i],b[j]]=[b[j],b[i]];} return b; };
+const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+
+let xp = 0;
+function punkte(n){ xp += n; const el=$("#xpZahl"); if(el) el.textContent = xp; }
+
+let deStimme = null;
+function stimmenLaden(){
+  if(typeof speechSynthesis === "undefined") return;
+  const vs = speechSynthesis.getVoices() || [];
+  deStimme = vs.find(v=>v.lang && v.lang.toLowerCase().indexOf("de")===0) || null;
+}
+if(typeof speechSynthesis !== "undefined"){ stimmenLaden(); speechSynthesis.onvoiceschanged = stimmenLaden; }
+
+/* ============================================================
+   AUDIO — eigene Aufnahmen, sonst Sprachsynthese
+   Jede Äußerung sucht zuerst eine Datei audio/<slug>.mp3.
+   Fehlt sie, spricht die Synthese — die Seite funktioniert
+   also mit null, mit fünf und mit allen Aufnahmen.
+   ============================================================ */
+const AUDIO = {
+  an:      true,      // false → immer Synthese
+  ordner:  "audio/",
+  endung:  ".mp3",
+  dateien: null,      // null = jede Datei versuchen · ["ah","beh"] = nur diese
+  pause:   90         // ms zwischen den Teilen einer Folge
+};
+
+/* Text → Dateiname. Umlaute werden umschrieben, alles andere fällt weg. */
+function slug(text){
+  return String(text).toLowerCase()
+    .replace(/ä/g,"ae").replace(/ö/g,"oe").replace(/ü/g,"ue").replace(/ß/g,"ss")
+    .replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"").slice(0,80);
+}
+
+const audioFehlt = {};
+let laufendesAudio = null;
+
+function audioStop(){
+  if(laufendesAudio){ try{ laufendesAudio.pause(); }catch(e){} laufendesAudio = null; }
+  if(typeof speechSynthesis !== "undefined"){ try{ speechSynthesis.cancel(); }catch(e){} }
+}
+function audioDatei(text){
+  if(!AUDIO.an) return null;
+  const s = slug(text);
+  if(!s || audioFehlt[s]) return null;
+  if(AUDIO.dateien && AUDIO.dateien.indexOf(s) === -1) return null;
+  return {s:s, url:AUDIO.ordner + s + AUDIO.endung};
+}
+
+function synth(text, knopf, tempo, danach){
+  const fertig = ()=>{ if(knopf) knopf.classList.remove("klingt"); if(danach) danach(); };
+  if(typeof speechSynthesis === "undefined"){ fertig(); return; }
+  try{
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = "de-DE"; u.rate = tempo || 0.85;
+    if(deStimme) u.voice = deStimme;
+    u.onend = fertig; u.onerror = fertig;
+    speechSynthesis.speak(u);
+  }catch(e){ fertig(); }
+}
+
+/* Ein einzelner Buchstabe wird nie roh gesprochen — sonst sagen viele
+   deutsche Stimmen „Großbuchstabe V". Gilt auch für die Regelkarten
+   im Kartenstapel, deren Vorderseite nur „v" oder „z" ist. */
+function sagbar(text){
+  const k = String(text).trim();
+  if(k.length === 1 && typeof SPRECH !== "undefined" && SPRECH[k.toUpperCase()]) return SPRECH[k.toUpperCase()];
+  return k;
+}
+
+function sprich(roh, knopf, tempo, danach){
+  const text = sagbar(roh);
+  if(!text){ if(danach) danach(); return; }
+  audioStop();
+  if(knopf) knopf.classList.add("klingt");
+  const d = audioDatei(text);
+  if(!d){ synth(text, knopf, tempo, danach); return; }
+  const a = new Audio(d.url);
+  laufendesAudio = a;
+  let erledigt = false;
+  const zurueck = ()=>{                       // Datei fehlt oder ist kaputt
+    if(erledigt) return; erledigt = true;
+    audioFehlt[d.s] = true; laufendesAudio = null;
+    synth(text, knopf, tempo, danach);
+  };
+  a.addEventListener("ended", ()=>{
+    if(erledigt) return; erledigt = true; laufendesAudio = null;
+    if(knopf) knopf.classList.remove("klingt");
+    if(danach) danach();
+  });
+  a.addEventListener("error", zurueck);
+  const v = a.play();
+  if(v && v.catch) v.catch(zurueck);
+}
+
+/* Mehrere Äußerungen nacheinander — so genügen für das Buchstabieren
+   die 30 Buchstaben-Aufnahmen, statt jedes Wort einzeln zu buchstabieren. */
+function sprichFolge(liste, knopf, tempo){
+  audioStop();
+  let i = 0;
+  if(knopf) knopf.classList.add("klingt");
+  (function weiter(){
+    if(i >= liste.length){ if(knopf) knopf.classList.remove("klingt"); return; }
+    sprich(liste[i++], null, tempo, ()=> setTimeout(weiter, AUDIO.pause));
+  })();
+}
+
+/* audioListe() in der Konsole: alles, was diese Seite sprechen kann,
+   mit dem Dateinamen davor. audioListe(true) lädt es als .txt herunter. */
+function audioListe(alsDatei){
+  const menge = new Set();
+  const add = x => { if(typeof x === "string" && x.trim()) menge.add(sagbar(x)); };
+  if(typeof SPRECH        !== "undefined") Object.keys(SPRECH).forEach(k=>add(SPRECH[k]));
+  if(typeof ALPHABET      !== "undefined") ALPHABET.forEach(L=>{ add(alphaSagText(L)); L.woerter.forEach(w=>add(w.de)); });
+  if(typeof REGELN        !== "undefined") REGELN.forEach(r=>r.beispiele.forEach(b=>add(b.de)));
+  if(typeof FRAGEN        !== "undefined") FRAGEN.forEach(f=>{ add(f.de); f.antworten.forEach(a=>add(a.de)); });
+  if(typeof PHRASEN       !== "undefined") PHRASEN.forEach(p=>add(p.de));
+  if(typeof DRILLS        !== "undefined") DRILLS.forEach(d=>d.items.forEach(i=>add(i[0])));
+  if(typeof TIPPEN        !== "undefined") TIPPEN.forEach(t=>add(t.de));
+  if(typeof BUCHSTABIEREN !== "undefined") BUCHSTABIEREN.forEach(b=>add(b.wort));
+
+  const liste  = [...menge].sort((a,b)=>a.localeCompare(b,"de"));
+  const slugs  = liste.map(slug);
+  const zeilen = liste.map((txt,i)=> slugs[i] + AUDIO.endung + "\t" + txt);
+  const doppelt = [...new Set(slugs.filter((s,i)=>slugs.indexOf(s)!==i))];
+
+  console.log("%c"+liste.length+" Aufnahmen für diese Seite", "font-weight:bold;font-size:13px");
+  console.log(zeilen.join("\n"));
+  if(doppelt.length) console.warn("Gleicher Dateiname für verschiedene Texte:", doppelt);
+  console.log("\n// fertig aufgenommen? Dann in AUDIO.dateien eintragen:\n" + JSON.stringify([...new Set(slugs)]));
+  if(alsDatei){
+    const b = new Blob([zeilen.join("\n")], {type:"text/plain;charset=utf-8"});
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(b); a.download = "aufnahmeliste.txt"; a.click();
+  }
+  return liste.length;
+}
+/* Für die Konsole erreichbar machen — const-Deklarationen landen sonst
+   nicht auf window, und AUDIO will man beim Aufnehmen anfassen können. */
+if(typeof window !== "undefined"){
+  window.AUDIO      = AUDIO;
+  window.audioListe = audioListe;
+  window.audioFehlt = audioFehlt;
+  window.slug       = slug;
+}
+
+
+
+function hoerKnopf(text){
+  return '<button class="hoeren" data-sprich="'+esc(text)+'" aria-label="Vorlesen" title="Vorlesen">🔊</button>';
+}
+document.addEventListener("click", e=>{
+  const b = e.target.closest("[data-sprich]");
+  if(b){ e.stopPropagation(); sprich(b.getAttribute("data-sprich"), b); }
+});
+
+/* Ein Satz, in dem die Lücke gefüllt ist — am Satzanfang groß. */
+function fuellen(vor, wort, nach){
+  const anfang = !vor.trim();
+  const w = anfang ? wort.charAt(0).toUpperCase()+wort.slice(1) : wort;
+  return (vor + w + nach).replace(/\s+/g," ").trim();
+}
+
+/* ---------- Tabs ---------- */
+$("#tabs").addEventListener("click", e=>{
+  const b = e.target.closest("button[data-tab]"); if(!b) return;
+  $$("#tabs button").forEach(x=>x.classList.remove("on"));
+  b.classList.add("on");
+  $$(".panel").forEach(p=>p.classList.remove("on"));
+  const p = document.getElementById("panel-"+b.dataset.tab);
+  if(p) p.classList.add("on");
+  window.scrollTo({top:0, behavior:"smooth"});
+});
+
+/* ============================================================
+   PRONOMENTAFEL
+   ============================================================ */
+(function tafelBauen(){
+  const zelle = liste => liste.map(k=>
+    '<button class="pron-chip" data-pron="'+k+'">'+esc(PRONOMEN[k].p)+'</button>').join("");
+  $("#tafel").innerHTML =
+    '<div class="tf-kopf"><span></span><span>Singular</span><span>Plural</span></div>'+
+    TAFEL.map(r=>
+      '<div class="tf-zeile"><span class="tf-person">'+esc(r.person)+'</span>'+
+        '<span class="tf-zelle">'+zelle(r.sg)+'</span>'+
+        '<span class="tf-zelle">'+zelle(r.pl)+'</span></div>').join("");
+})();
+function pronZeigen(k){
+  const P = PRONOMEN[k];
+  $$("#tafel .pron-chip").forEach(x=>x.classList.toggle("on", x.dataset.pron===k));
+  $("#pronDetail").innerHTML =
+    '<div class="pd-kopf">'+
+      '<span class="pd-wort">'+esc(P.p)+'</span>'+
+      '<div class="pd-text"><div class="pd-en">'+esc(P.en)+'</div>'+
+        '<div class="pd-person">'+esc(P.person)+'</div></div>'+
+      hoerKnopf(P.beispiele[0].de)+
+    '</div>'+
+    '<p class="pd-wann">'+P.wann+'</p>'+
+    '<p class="pd-verb">'+P.verb+'</p>'+
+    '<div class="pd-saetze">'+P.beispiele.map(b=>
+      '<button class="pd-satz" data-sprich="'+esc(b.de)+'"><b>'+esc(b.de)+'</b><span>'+esc(b.en)+'</span></button>').join("")+'</div>';
+}
+$("#tafel").addEventListener("click", e=>{
+  const b = e.target.closest("[data-pron]"); if(!b) return;
+  pronZeigen(b.dataset.pron);
+  sprich(PRONOMEN[b.dataset.pron].beispiele[0].de);
+});
+pronZeigen("ich");
+
+/* ---------- Lernen ---------- */
+$("#regelListe").innerHTML = REGELN.map(f=>{
+  const bsp = '<div class="beispiel-gitter">'+f.beispiele.map(w=>
+    '<div class="antwort">'+hoerKnopf(w.de)+
+      '<div class="txt"><div class="a-de">'+esc(w.de)+'</div><div class="a-en">'+esc(w.en)+'</div></div>'+
+      (w.tag ? '<span class="laut-tag">'+esc(w.tag)+'</span>' : '')+
+    '</div>').join("")+'</div>';
+  const regeln = f.regeln.map(r=>
+    '<div class="regel"><span class="kopfzeile">'+r.kopf+'</span>'+r.html+'</div>').join("");
+  return '<article class="karte fragekarte" id="r'+f.n+'">'+
+    '<div class="fk-kopf"><div class="fk-nr">'+f.n+'</div>'+
+      '<div class="fk-frage"><span class="de">'+esc(f.de)+'</span><span class="en">'+esc(f.en)+'</span></div></div>'+
+    '<div class="fk-koerper">'+bsp+regeln+'</div></article>';
+}).join("");
+
+/* ============================================================
+   KARTEN
+   ============================================================ */
+const fc = { dir:"de-en", kats:new Set(), stapel:[], i:0, um:false, fertig:0 };
+(function katChips(){
+  const kats = [...new Set(PHRASEN.map(p=>p.kat))];
+  kats.forEach(k=>fc.kats.add(k));
+  $("#fcKat").innerHTML = kats.map(k=>'<button class="chip on" data-kat="'+k+'">'+k+'</button>').join("");
+})();
+function fcStapelBauen(){
+  fc.stapel = mischen(PHRASEN.filter(p=>fc.kats.has(p.kat)));
+  fc.i=0; fc.um=false; fc.fertig=0; fcZeigen();
+}
+function fcSeite(){ return fc.stapel[fc.i]; }
+function fcZeigen(){
+  $("#fcKarte").classList.remove("um"); fc.um=false;
+  const p = fcSeite(), balken = $("#fcBalken");
+  if(!p){ $("#fcVornText").textContent="Stapel leer"; $("#fcRueckText").textContent="";
+    $("#fcNote").style.display="none"; $("#fcStand").textContent=""; balken.style.width="0%"; return; }
+  const deZuerst = fc.dir==="de-en" ? true : fc.dir==="en-de" ? false : (fc.i % 2 === 0);
+  $("#fcVornText").textContent = deZuerst ? p.de : p.en;
+  $("#fcRueckText").textContent = deZuerst ? p.en : p.de;
+  $("#fcKat1").textContent = p.kat; $("#fcKat2").textContent = p.kat;
+  const note = $("#fcNote");
+  if(p.note){ note.textContent=p.note; note.style.display=""; } else note.style.display="none";
+  $("#fcStand").textContent = "Karte "+(fc.i+1)+" von "+fc.stapel.length+" · "+fc.fertig+" gekonnt";
+  balken.style.width = (fc.stapel.length ? (fc.fertig/fc.stapel.length*100) : 0)+"%";
+}
+function fcDrehen(){ fc.um=!fc.um; $("#fcKarte").classList.toggle("um", fc.um); }
+function fcWeiter(ok){
+  const p=fcSeite(); if(!p) return;
+  if(ok){ fc.fertig++; punkte(2); fc.stapel.splice(fc.i,1); }
+  else { fc.stapel.splice(fc.i,1); fc.stapel.push(p); fc.i++; }
+  if(fc.i>=fc.stapel.length) fc.i=0;
+  fcZeigen();
+}
+$("#fcKarte").addEventListener("click", fcDrehen);
+$("#fcKarte").addEventListener("keydown", e=>{ if(e.key==="Enter"){ e.preventDefault(); fcDrehen(); } });
+$("#fcNochmal").addEventListener("click", ()=>fcWeiter(false));
+$("#fcKann").addEventListener("click", ()=>fcWeiter(true));
+$("#fcHoeren").addEventListener("click", ()=>{ const p=fcSeite(); if(p) sprich(p.de); });
+$("#fcRichtung").addEventListener("click", e=>{
+  const b=e.target.closest("button[data-dir]"); if(!b) return;
+  $$("#fcRichtung .chip").forEach(x=>x.classList.remove("on")); b.classList.add("on");
+  fc.dir=b.dataset.dir; fcZeigen();
+});
+$("#fcKat").addEventListener("click", e=>{
+  const b=e.target.closest("button[data-kat]"); if(!b) return;
+  const k=b.dataset.kat;
+  if(fc.kats.has(k)){ if(fc.kats.size>1){ fc.kats.delete(k); b.classList.remove("on"); } }
+  else { fc.kats.add(k); b.classList.add("on"); }
+  fcStapelBauen();
+});
+document.addEventListener("keydown", e=>{
+  if(!$("#panel-karten").classList.contains("on")) return;
+  if(e.target.tagName==="INPUT") return;
+  if(e.code==="Space"){ e.preventDefault(); fcDrehen(); }
+  if(e.key==="1") fcWeiter(false);
+  if(e.key==="2") fcWeiter(true);
+});
+fcStapelBauen();
+
+/* ============================================================
+   LÜCKEN — Palette mit acht Formen
+   ============================================================ */
+const lk = { reihe:[], i:0, richtig:0, offen:true };
+$("#lkPalette").innerHTML = PALETTE.map((p,i)=>'<button class="pron-btn" data-i="'+i+'">'+esc(p)+'</button>').join("");
+function lkStart(){ lk.reihe = mischen(LUECKEN.map((_,i)=>i)); lk.i=0; lk.richtig=0; lkZeigen(); }
+function lkZeigen(){
+  const q = LUECKEN[lk.reihe[lk.i]];
+  lk.offen = true;
+  $("#lkZaehler").textContent = "Satz "+(lk.i+1)+" / "+lk.reihe.length;
+  $("#lkSatz").innerHTML = esc(q.vor)+'<span class="luecke">?</span>'+esc(q.nach);
+  $("#lkEn").textContent = q.en;
+  $("#lkHilf").textContent = q.hilf || "";
+  $$("#lkPalette .pron-btn").forEach(b=>{ b.className="pron-btn"; });
+  const feed=$("#lkFeed"); feed.className="rueckmeldung"; feed.innerHTML="";
+  $("#lkPunkte").textContent = lk.richtig+" richtig von "+lk.i;
+  $("#lkWeiter").style.visibility="hidden";
+}
+$("#lkPalette").addEventListener("click", e=>{
+  const b=e.target.closest("[data-i]"); if(!b || !lk.offen) return;
+  lk.offen=false;
+  const q = LUECKEN[lk.reihe[lk.i]], ok = PALETTE[+b.dataset.i] === q.a;
+  $$("#lkPalette .pron-btn").forEach(x=>{
+    if(PALETTE[+x.dataset.i]===q.a) x.classList.add("richtig");
+    x.classList.add("aus");
+  });
+  if(!ok) b.classList.add("falsch");
+  const satz = fuellen(q.vor, q.a, q.nach);
+  $("#lkSatz").innerHTML = esc(q.vor)+'<span class="luecke" style="color:'+(ok?"var(--gruen)":"var(--rot)")+'">'+
+    esc(q.vor.trim()? q.a : q.a.charAt(0).toUpperCase()+q.a.slice(1))+'</span>'+esc(q.nach);
+  const feed=$("#lkFeed");
+  feed.className = "rueckmeldung zeig "+(ok?"gut":"schlecht");
+  feed.innerHTML = "<b>"+(ok?"Richtig! ✓":"Nicht ganz — richtig ist: "+esc(q.a))+"</b>"+q.erklaer;
+  if(ok){ lk.richtig++; punkte(3); }
+  $("#lkPunkte").textContent = lk.richtig+" richtig von "+(lk.i+1);
+  $("#lkWeiter").style.visibility="visible";
+  sprich(satz);
+});
+$("#lkWeiter").addEventListener("click", ()=>{
+  lk.i++;
+  if(lk.i>=lk.reihe.length){
+    $("#lkSatz").innerHTML = "Runde fertig — "+lk.richtig+" von "+lk.reihe.length+" richtig.";
+    $("#lkEn").textContent=""; $("#lkHilf").textContent="";
+    $("#lkFeed").className="rueckmeldung";
+    $("#lkWeiter").textContent="↺ Neue Runde";
+    $("#lkWeiter").onclick=()=>{ $("#lkWeiter").textContent="Weiter →"; $("#lkWeiter").onclick=null; lkStart(); };
+    return;
+  }
+  lkZeigen();
+});
+lkStart();
+
+/* ============================================================
+   ERSETZEN — nur er, sie, es
+   ============================================================ */
+const er = { reihe:[], i:0, richtig:0, offen:true };
+$("#erOpts").innerHTML = ["er","sie","es"].map(p=>'<button class="grossopt" data-p="'+p+'">'+p+'</button>').join("");
+function erStart(){ er.reihe = mischen(ERSETZEN.map((_,i)=>i)); er.i=0; er.richtig=0; erZeigen(); }
+function erZeigen(){
+  const q = ERSETZEN[er.reihe[er.i]];
+  er.offen = true;
+  $("#erZaehler").textContent = "Satz "+(er.i+1)+" / "+er.reihe.length;
+  $("#erSatz").innerHTML = esc(q.satz).replace(/___/, '<em>___</em>');
+  $("#erNomen").textContent = q.nomen;
+  $("#erEn").textContent = q.en;
+  $$("#erOpts .grossopt").forEach(b=>b.className="grossopt");
+  const feed=$("#erFeed"); feed.className="rueckmeldung"; feed.innerHTML="";
+  $("#erPunkte").textContent = er.richtig+" richtig von "+er.i;
+  $("#erWeiter").style.visibility="hidden";
+}
+$("#erOpts").addEventListener("click", e=>{
+  const b=e.target.closest("[data-p]"); if(!b || !er.offen) return;
+  er.offen=false;
+  const q = ERSETZEN[er.reihe[er.i]], ok = b.dataset.p===q.a;
+  $$("#erOpts .grossopt").forEach(x=>{ if(x.dataset.p===q.a) x.classList.add("richtig"); });
+  if(!ok) b.classList.add("falsch");
+  const satz = q.satz.replace("___", q.a.charAt(0).toUpperCase()+q.a.slice(1));
+  $("#erSatz").innerHTML = esc(satz);
+  const art = q.nomen.split(" ")[0];
+  const feed=$("#erFeed");
+  feed.className="rueckmeldung zeig "+(ok?"gut":"schlecht");
+  feed.innerHTML = "<b>"+(ok?"Richtig! ✓":"Richtig ist: "+q.a)+"</b>"+
+    "<code>"+esc(q.nomen)+"</code> — <b>"+esc(art)+"</b> wird zu <b>"+esc(q.a)+"</b>.";
+  if(ok){ er.richtig++; punkte(2); }
+  $("#erPunkte").textContent = er.richtig+" richtig von "+(er.i+1);
+  $("#erWeiter").style.visibility="visible";
+  sprich(satz);
+});
+$("#erWeiter").addEventListener("click", ()=>{
+  er.i++;
+  if(er.i>=er.reihe.length){
+    $("#erSatz").innerHTML = "Runde fertig — "+er.richtig+" von "+er.reihe.length+" richtig.";
+    $("#erNomen").textContent=""; $("#erEn").textContent="";
+    $("#erFeed").className="rueckmeldung";
+    $("#erWeiter").textContent="↺ Neue Runde";
+    $("#erWeiter").onclick=()=>{ $("#erWeiter").textContent="Weiter →"; $("#erWeiter").onclick=null; erStart(); };
+    return;
+  }
+  erZeigen();
+});
+erStart();
+
+/* ============================================================
+   DRILL
+   ============================================================ */
+const dr = { nr:0, reihe:[], i:0, serie:0, best:0, richtig:0, gesamt:0, offen:true };
+$("#drillWahl").innerHTML = DRILLS.map((d,i)=>
+  '<button class="chip'+(i===0?' on':'')+'" data-drill="'+i+'">'+esc(d.titel)+'</button>').join("");
+function drillStart(nr){
+  dr.nr=nr; dr.reihe=mischen(DRILLS[nr].items.map((_,i)=>i));
+  dr.i=0; dr.serie=0; dr.richtig=0; dr.gesamt=0; drillZeigen();
+}
+function drillZeigen(){
+  const d = DRILLS[dr.nr];
+  if(dr.i>=dr.reihe.length){ dr.reihe=mischen(d.items.map((_,i)=>i)); dr.i=0; }
+  const it = d.items[dr.reihe[dr.i]];
+  dr.offen = true;
+  $("#drillSatz").innerHTML = esc(it[0]).replace(/___/g,'<em>___</em>');
+  $("#drillHilf").textContent = d.hilf;
+  $("#drillOpts").innerHTML = d.opts.map((o,i)=>'<button class="grossopt" data-i="'+i+'">'+esc(o)+'</button>').join("");
+  $("#drillSerie").textContent=dr.serie; $("#drillBest").textContent=dr.best;
+  $("#drillRichtig").textContent=dr.richtig; $("#drillGesamt").textContent=dr.gesamt;
+}
+$("#drillOpts").addEventListener("click", e=>{
+  const b=e.target.closest(".grossopt"); if(!b || !dr.offen) return;
+  dr.offen=false;
+  const d=DRILLS[dr.nr], it=d.items[dr.reihe[dr.i]], ok = +b.dataset.i===it[1];
+  dr.gesamt++;
+  if(ok){ b.classList.add("richtig"); dr.richtig++; dr.serie++; punkte(1); if(dr.serie>dr.best) dr.best=dr.serie; }
+  else { b.classList.add("falsch"); dr.serie=0; const r=$$("#drillOpts .grossopt")[it[1]]; if(r) r.classList.add("richtig"); }
+  $("#drillSerie").textContent=dr.serie; $("#drillBest").textContent=dr.best;
+  $("#drillRichtig").textContent=dr.richtig; $("#drillGesamt").textContent=dr.gesamt;
+  setTimeout(()=>{ dr.i++; drillZeigen(); }, ok?450:1100);
+});
+$("#drillWahl").addEventListener("click", e=>{
+  const b=e.target.closest("button[data-drill]"); if(!b) return;
+  $$("#drillWahl .chip").forEach(x=>x.classList.remove("on")); b.classList.add("on");
+  dr.best=0; drillStart(+b.dataset.drill);
+});
+drillStart(0);
+
+/* ============================================================
+   DIALOG
+   ============================================================ */
+const dg = { nr:0, offen:0, fertig:0 };
+$("#dgWahl").innerHTML = DIALOGE.map((d,i)=>
+  '<button class="chip'+(i===0?' on':'')+'" data-dg="'+i+'">'+esc(d.titel)+'</button>').join("");
+$("#dgPalette").innerHTML = PALETTE.map((p,i)=>'<button class="pron-btn" data-i="'+i+'">'+esc(p)+'</button>').join("");
+function dgStart(nr){
+  dg.nr = nr; dg.fertig = 0;
+  const d = DIALOGE[nr];
+  dg.offen = d.zeilen.filter(z=>z.a).length;
+  $("#dgEn").textContent = d.en;
+  $("#dgZeilen").innerHTML = d.zeilen.map((z,i)=>{
+    const inhalt = z.a
+      ? esc(z.vor)+'<span class="dg-luecke" data-i="'+i+'">?</span>'+esc(z.nach)
+      : esc(z.vor)+esc(z.nach);
+    return '<div class="dg-zeile'+(z.a?"":" fest")+'" id="dgz'+i+'">'+
+      '<span class="dg-wer">'+esc(z.wer)+'</span>'+
+      '<span class="dg-text">'+inhalt+'</span></div>';
+  }).join("");
+  dgNaechste();
+}
+function dgNaechste(){
+  const d = DIALOGE[dg.nr];
+  const idx = d.zeilen.findIndex((z,i)=> z.a && !$("#dgz"+i).classList.contains("geloest"));
+  $$("#dgZeilen .dg-luecke").forEach(x=>x.classList.remove("aktiv"));
+  if(idx === -1){
+    $("#dgFeed").className="rueckmeldung zeig gut";
+    $("#dgFeed").innerHTML="<b>Dialog komplett ✓</b>"+dg.fertig+" von "+d.zeilen.filter(z=>z.a).length+" auf Anhieb richtig.";
+    $("#dgPalette").classList.add("aus");
+    return;
+  }
+  $("#dgPalette").classList.remove("aus");
+  const l = $('#dgz'+idx+' .dg-luecke'); if(l) l.classList.add("aktiv");
+  $("#dgStand").textContent = "Lücke "+(d.zeilen.filter((z,i)=>z.a && $("#dgz"+i).classList.contains("geloest")).length+1)+
+    " von "+d.zeilen.filter(z=>z.a).length;
+}
+$("#dgPalette").addEventListener("click", e=>{
+  const b=e.target.closest("[data-i]"); if(!b) return;
+  const l = $("#dgZeilen .dg-luecke.aktiv"); if(!l) return;
+  const d = DIALOGE[dg.nr], i = +l.dataset.i, z = d.zeilen[i];
+  const ok = PALETTE[+b.dataset.i] === z.a;
+  const feed = $("#dgFeed");
+  if(ok){
+    const anfang = !z.vor.trim();
+    l.textContent = anfang ? z.a.charAt(0).toUpperCase()+z.a.slice(1) : z.a;
+    l.classList.remove("aktiv"); l.classList.add("gut");
+    $("#dgz"+i).classList.add("geloest");
+    dg.fertig++; punkte(3);
+    feed.className="rueckmeldung zeig gut";
+    feed.innerHTML="<b>Richtig ✓</b>"+z.erklaer;
+    sprich(fuellen(z.vor, z.a, z.nach));
+    dgNaechste();
+  } else {
+    l.classList.add("wackel");
+    setTimeout(()=>l.classList.remove("wackel"), 340);
+    feed.className="rueckmeldung zeig schlecht";
+    feed.innerHTML="<b>Noch nicht.</b>Sehen Sie sich an, über wen gerade gesprochen wird — und welche Endung das Verb hat.";
+  }
+});
+$("#dgWahl").addEventListener("click", e=>{
+  const b=e.target.closest("[data-dg]"); if(!b) return;
+  $$("#dgWahl .chip").forEach(x=>x.classList.remove("on")); b.classList.add("on");
+  $("#dgFeed").className="rueckmeldung"; $("#dgFeed").innerHTML="";
+  dgStart(+b.dataset.dg);
+});
+$("#dgNeu").addEventListener("click", ()=>{ $("#dgFeed").className="rueckmeldung"; $("#dgFeed").innerHTML=""; dgStart(dg.nr); });
+dgStart(0);
+
+/* ============================================================
+   sie oder Sie?
+   ============================================================ */
+const ss = { reihe:[], i:0, richtig:0, offen:true };
+function ssStart(){ ss.reihe = mischen(SIESIE.map((_,i)=>i)); ss.i=0; ss.richtig=0; ssZeigen(); }
+function ssZeigen(){
+  const q = SIESIE[ss.reihe[ss.i]];
+  ss.offen = true;
+  $("#ssZaehler").textContent = "Satz "+(ss.i+1)+" / "+ss.reihe.length;
+  $("#ssSatz").innerHTML = q.satz;
+  const reihenfolge = mischen(q.opts.map((o,i)=>i));
+  $("#ssOpts").innerHTML = reihenfolge.map((oi,pos)=>
+    '<button class="opt" data-oi="'+oi+'"><span class="buchst">'+["A","B","C","D"][pos]+'</span><span>'+esc(q.opts[oi])+'</span></button>').join("");
+  const feed=$("#ssFeed"); feed.className="rueckmeldung"; feed.innerHTML="";
+  $("#ssPunkte").textContent = ss.richtig+" richtig von "+ss.i;
+  $("#ssWeiter").style.visibility="hidden";
+}
+$("#ssOpts").addEventListener("click", e=>{
+  const b=e.target.closest(".opt"); if(!b || !ss.offen) return;
+  ss.offen=false;
+  const q = SIESIE[ss.reihe[ss.i]], ok = +b.dataset.oi===q.a;
+  $$("#ssOpts .opt").forEach(o=>{ o.classList.add("aus"); if(+o.dataset.oi===q.a) o.classList.add("richtig"); });
+  if(!ok) b.classList.add("falsch");
+  const feed=$("#ssFeed");
+  feed.className="rueckmeldung zeig "+(ok?"gut":"schlecht");
+  feed.innerHTML="<b>"+(ok?"Richtig! ✓":"Richtig ist: "+esc(q.opts[q.a]))+"</b>"+q.erklaer;
+  if(ok){ ss.richtig++; punkte(3); }
+  $("#ssPunkte").textContent = ss.richtig+" richtig von "+(ss.i+1);
+  $("#ssWeiter").style.visibility="visible";
+  sprich(q.satz.replace(/<[^>]+>/g,""));
+});
+$("#ssWeiter").addEventListener("click", ()=>{
+  ss.i++;
+  if(ss.i>=ss.reihe.length){
+    $("#ssSatz").innerHTML = "Runde fertig — "+ss.richtig+" von "+ss.reihe.length+" richtig.";
+    $("#ssOpts").innerHTML=""; $("#ssFeed").className="rueckmeldung";
+    $("#ssWeiter").textContent="↺ Neue Runde";
+    $("#ssWeiter").onclick=()=>{ $("#ssWeiter").textContent="Weiter →"; $("#ssWeiter").onclick=null; ssStart(); };
+    return;
+  }
+  ssZeigen();
+});
+ssStart();
+
+/* ---------- Für Konsole und Tests erreichbar ---------- */
+if(typeof window !== "undefined"){
+  window.LUECKEN=LUECKEN; window.ERSETZEN=ERSETZEN; window.DIALOGE=DIALOGE; window.SIESIE=SIESIE;
+  window.PRONOMEN=PRONOMEN; window.PALETTE=PALETTE;
+  window.lk=lk; window.er=er; window.dg=dg; window.ss=ss; window.dr=dr; window.fc=fc;
+}
+
+</script>
+</body>
+</html>
